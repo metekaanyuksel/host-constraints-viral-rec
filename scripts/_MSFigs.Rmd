@@ -1,0 +1,1241 @@
+---
+title: "Figures for 'Elevated viral recombination in short-lived hosts'"
+---
+
+### Data analysis
+
+Define the working directory and load packages. Get session info.
+
+```{r, setup, include=FALSE}
+knitr::opts_knit$set(root.dir = '/Users/meteyuksel/host-constraints-rec-paper-REVISION')
+
+require(seqinr)
+require(xml2)
+require(XML)
+require(parallel)
+require(tracerer)
+require(Biostatistics)
+require(tidyverse)
+require(patchwork)
+require(cowplot)
+require(data.table)
+require(foreach)
+require(xtable)
+require(lhs)
+require(ggtext)
+require(ggtree)
+require(ggret)
+require(scales)
+require(deSolve)
+require(rootSolve)
+
+theme_set(theme_classic())
+
+path="/Users/meteyuksel/host-constraints-rec-paper-REVISION"
+
+sessionInfo()
+```
+
+Define color palette.
+
+```{r}
+all_host_species <- sort(c(
+  "Anas platyrhynchos",
+  "Anser caerulescens",
+  "Anser rossii",
+  "Branta canadensis",
+  "Bubo virginianus",
+  "Buteo jamaicensis",
+  "Coragyps atratus",
+  "Corvus brachyrhynchos",
+  "Gallus gallus",
+  "Haliaeetus leucocephalus"
+))
+
+host_colors <- setNames(
+  scales::hue_pal()(length(all_host_species)),
+  all_host_species
+)
+```
+
+Read in LDs for SNP combinations on segment pairs, calculated using custom scripts.
+
+```{r}
+read.table("/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/SpeciesWithEnoughObs.txt", 
+           header=F, sep="\t") -> Species
+Species <- as.data.frame(Species)
+names(Species) <- c("name")
+  
+read.csv("/Users/meteyuksel/host-constraints-rec-paper-REVISION/data/_LHNorthAmericanBirds.csv",
+         header=T) |> as.data.frame() -> allSpeciesLH
+# from https://zenodo.org/records/7884472
+  
+allSpeciesLH |> subset(name %in% Species$name | 
+                         name == "Chen caerulescens" | # pseudo for snow goose, Anser caerulescens
+                         name == "Chen rossii" | # pseudo for Ross's goose,  Anser rossii
+                         name == "Anas americana" # pseudo for American wigeon, Mareca americana
+                       ) -> LH_data
+  
+data.frame(name = LH_data$name, syn = LH_data$synonyms, 
+           size = as.numeric(LH_data$bmass)) -> allLHs
+  
+allLHs |> mutate(host = case_when(name %in% Species[,1] ~ name, ! name %in% Species[,1] ~ syn)) |>
+  select(! c(name, syn))  -> allLHs
+
+longevity |> subset(class == "Aves") |> subset(species == "Gallus_gallus") -> Gallus
+cbind(size = Gallus$mass_g, host = "Gallus gallus") -> GallusLH
+
+rbind(allLHs, GallusLH) -> allLHs
+
+seg_combos <- read.table("/Users/meteyuksel/host-constraints-rec-paper-REVISION/data/_distinct_seg_pairs.txt")
+do.call(rbind, str_split(seg_combos[,1], "/")) -> seg_combos
+  
+read.csv(file.path(path, "analysis/allLDs.txt"), header=F) |> as.data.frame() -> LDs
+names(LDs) <- c("file")
+  
+LD <- NULL
+  
+for (i in 1:dim(LDs)[1]){
+  cbind(fread(LDs[i,]), host = str_split(LDs[i,], "/")[[1]][6], 
+        Flyway = str_split(str_split(LDs[i,], "_")[[1]][2], "LD")[[1]][2],
+        seg_combo = paste(
+          str_split(LDs[i,], "_")[[1]][3], "+",
+          seg2 = str_split(str_split(LDs[i,], "_")[[1]][4], ".txt")[[1]][1],
+          sep = "")
+  ) -> LD[[i]]
+}
+
+LD <- do.call(rbind, LD)
+
+POULTRY <- c("Anas platyrhynchos - poultry", "Gallus gallus - poultry")
+Dat <- LD |> 
+    mutate(poultry = case_when(
+      host %in% POULTRY ~ 1,
+      ! host %in% POULTRY ~ 0
+    )) |>
+    mutate(host = 
+             case_when(poultry == 0 ~ host,
+                       poultry == 1 & host == "Anas platyrhynchos - poultry" ~ "Anas platyrhynchos",
+                       poultry == 1 &  host == "Gallus gallus - poultry" ~ "Gallus gallus")) |>
+    merge(allLHs, by = "host") |>
+    group_by(host, size, seg_combo, Flyway, poultry) |>
+    summarise(MeanAbsLD = mean(abs(LD)),
+              SdAbsLD = sd(abs(LD)), 
+              SeAbsLD = SdAbsLD/sqrt(length(LD)),
+              MeanAbsLDprime = mean(abs(LDprime)),
+              SdAbsLDprime = sd(abs(LDprime)), 
+              SeAbsLDprime = SdAbsLD/sqrt(length(LDprime)),
+              MeanAbsr2 = mean(abs(r2)),
+              SdAbsr2 = sd(abs(r2)), 
+              SeAbsr2 = SdAbsLD/sqrt(length(r2)),
+              MeanAbsLambda = mean(abs(Lambda)),
+              SdAbsLambda = sd(abs(Lambda)), 
+              SeAbsLambda = SdAbsLD/sqrt(length(Lambda))
+    ) |>
+    ungroup()
+```
+
+Regress mean absolute LD' and Lambda on host body size.
+
+```{r}
+model <- glm(MeanAbsLDprime~as.numeric(size), data = Dat, family = "gaussian")
+summary(model) -> LDprimeRegression
+  
+latex_table <- xtable(LDprimeRegression, digits = 10)
+print(latex_table, type = "latex")
+
+###
+
+model <- glm(MeanAbsLambda~as.numeric(size), data = Dat, family = "gaussian")
+summary(model) -> LamdaRegression
+  
+latex_table <- xtable(LamdaRegression, digits = 10)
+print(latex_table, type = "latex")
+```
+
+Plot regressions.
+
+```{r}
+Dat |>
+  select(size, host, seg_combo, MeanAbsLambda, MeanAbsLDprime) |>
+  pivot_longer(MeanAbsLambda:MeanAbsLDprime) |>
+      ggplot(aes(x = as.numeric(size),
+                 color = as.factor(host),
+                 label = as.factor(seg_combo),
+                 y = value, 
+      )) + 
+  facet_wrap(
+  ~name, 
+  scales = "free_y",
+  labeller = as_labeller(c(
+    "MeanAbsLambda" = "italic(Lambda)", 
+    "MeanAbsLDprime" = "italic(\"D'\")"
+  ), label_parsed)
+) +
+      geom_smooth(method="lm", formula = y ~ x, color = "black") +
+      geom_point(size = 2) +
+      labs(y = "mean value of the focal statistic over \n SNP combinations on a segment pair", 
+           x = "host body size (g)", 
+           color = "host species",
+      ) +
+  scale_color_manual(
+    values = host_colors,
+    labels = c(
+      "Anas platyrhynchos"      = expression(italic("Anas platyrhynchos")),
+      "Anser caerulescens"      = expression(italic("Anser caerulescens")),
+      "Anser rossii"            = expression(italic("Anser rossii")),
+      "Bubo virginianus"        = expression(italic("Bubo virginianus")),
+      "Buteo jamaicensis"       = expression(italic("Buteo jamaicensis")),
+      "Coragyps atratus"        = expression(italic("Coragyps atratus")),
+      "Gallus gallus"           = expression(italic("Gallus gallus")),
+      "Haliaeetus leucocephalus" = expression(italic("Haliaeetus leucocephalus"))
+    )
+  ) -> Fig4
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig4.pdf", width = 7, height = 4)
+```
+
+Plot values of LD stats for each segment pair.
+
+```{r}
+DatLambda <- 
+  Dat |>
+  mutate(seg_combo = reorder(seg_combo, MeanAbsLambda, mean)) |> 
+  group_by(seg_combo) |> 
+  mutate(MeanAbsLambda_over_hosts = mean(MeanAbsLambda))
+
+levels_ordered <- levels(DatLambda$seg_combo)
+highlight_x <- which(levels_ordered == "HA+NA")
+
+ggplot(DatLambda, aes(x =  reorder(seg_combo, MeanAbsLambda, mean), y = MeanAbsLambda)) +
+  annotate("rect",
+           xmin = highlight_x - 0.5,
+           xmax = highlight_x + 0.5,
+           ymin = -Inf,
+           ymax = Inf,
+           fill = "orange", alpha = 0.2) +
+  geom_point(color = "grey", size = 3) +
+  geom_point(aes(y = MeanAbsLambda_over_hosts),
+             color = "red", size = 5) +
+  geom_hline(color = "darkgrey", 
+             yintercept =  Dat |> select(MeanAbsLambda) |> colMeans() |> as.numeric()
+             ) +
+  theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)) +
+  labs(x = "segment combination") +
+  ylab(expression(Lambda)) -> pLambda
+
+###
+
+DatLDprime <- Dat |> 
+  mutate(seg_combo = reorder(seg_combo, MeanAbsLDprime, mean)) |> 
+  group_by(seg_combo) |> 
+  mutate(MeanAbsLDprime_over_hosts = mean(MeanAbsLDprime))
+
+levels_ordered <- levels(DatLDprime$seg_combo)
+highlight_x <- which(levels_ordered == "HA+NA")
+
+ggplot(DatLDprime, aes(x = reorder(seg_combo, MeanAbsLDprime, mean), y = MeanAbsLDprime)) +
+  annotate("rect",
+           xmin = highlight_x - 0.5,
+           xmax = highlight_x + 0.5,
+           ymin = -Inf,
+           ymax = Inf,
+           fill = "orange", alpha = 0.2) +
+
+  geom_point(color = "grey", size = 3) +
+  geom_point(aes(y = MeanAbsLDprime_over_hosts),
+             color = "red", size = 5) +
+  geom_hline(color = "darkgrey", 
+             yintercept = Dat |> select(MeanAbsLDprime) |> colMeans() |> as.numeric()
+             ) +
+  theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)) +
+  labs(x = "segment combination", y = "|D'|") -> pLDprime
+
+plots <- list(pLDprime, pLambda)
+plots <- lapply(plots, function(p) p +
+  theme(axis.title.x = element_blank()))
+
+combined_plot <- (plots[[1]] + plots[[2]]) + plot_layout(nrow = 2)
+
+final_plot <- plot_grid(
+  combined_plot,
+  ggdraw() + draw_label("segment combination", size = 12),
+  ncol = 1,
+  rel_heights = c(1, 0.05)
+)
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS6.pdf", 
+       final_plot, width = 7, height = 5)
+```
+
+Analyze reassortment network analyses.
+
+```{r}
+fread("~/host-constraints-rec-paper-REVISION/beast-log-files/results.csv") -> dataaaa
+
+ess_cols <- grep("^ess", colnames(dataaaa), value = TRUE)
+filtered_data <- dataaaa[rowSums(dataaaa[, ..ess_cols] > 200) == length(ess_cols)]
+
+lm(mean_rec_rate~as.numeric(size), 
+   filtered_data |>  mutate(host = str_remove(host, " - poultry")) |> merge(allLHs, by = "host")
+) -> model
+  
+latex_table <- xtable(summary(model), digits = 10)
+print(latex_table, type = "latex")
+
+###
+###
+
+p_lhs <-
+  filtered_data |>
+  mutate(host = str_remove(host, " - poultry")) |>
+  merge(allLHs, by = "host") |>
+  ggplot(
+    aes(
+      x = as.numeric(size),
+      y = mean_rec_rate,
+      color = host
+    )
+  ) +
+  geom_point(size = 3) +
+  stat_smooth(method = "lm", color = "black") +
+  labs(
+    x = "body size (g)",
+    y = "posterior mean reassortment rate",
+    color = "host species"
+  ) +
+  scale_color_manual(values = host_colors) +
+  theme_bw() +
+  theme(
+    legend.position = "right",
+    legend.text = element_text(face = "italic")
+  )
+
+
+circle_pts <- data.frame(
+  host = c(
+    "Corvus brachyrhynchos",
+    "Haliaeetus leucocephalus"
+  ),
+  flyway = c(
+    "East",
+    "East"
+  ),
+  seg_pair = c(
+    "MPPA",
+    "MPPA"
+  )
+) # MPPA, NAMP, HAPA, HAMP
+
+p_lhs +
+  geom_point(
+    data =
+      filtered_data |>
+      mutate(host = str_remove(host, " - poultry")) |>
+      merge(allLHs, by = "host") |>
+      semi_join(
+        circle_pts,
+        by = c("host", "flyway", "seg_pair")
+      ),
+    aes(x = as.numeric(size), y = mean_rec_rate),
+    shape = 1,        # open circle
+    size = 3,
+    stroke = 1.5,
+    color = "black",
+    inherit.aes = FALSE
+  ) + guides(
+    color = guide_legend(
+      override.aes = list(
+        stroke = 0
+      )
+    )
+  ) + theme(
+    legend.position = c(0.98, 0.98),
+    legend.justification = c("right", "top"),
+    legend.text = element_text(face = "italic"),
+    legend.title = element_text(face = "plain"),
+    legend.background = element_rect(
+      fill  = "white",
+      color = "grey70",
+      linewidth = 0.5
+    ),
+    legend.key = element_blank(),
+    legend.key.height = unit(10, "pt"),
+    legend.spacing.y  = unit(2, "pt")
+) -> Fig5a
+
+## from SummarizeNetworksLocally
+
+visualize_networks <- function(network_to_viz){
+  tryCatch(
+    {
+      file <- readLines(network_to_viz)
+      network <- 
+        ape::read.evonet(
+          text = grep("^tree", file, value = TRUE)
+        )
+      print("yipppe - reassortment!")
+      return(network)
+    },
+    error = function(e) {
+      print("no retriculations! :O")
+      file <- readLines(network_to_viz)
+      network <- ape::read.tree(text = grep("^tree", file, value = TRUE))
+      return(network)
+    }
+  )
+}
+
+mcc_networks <- list.files("~/host-constraints-rec-paper-REVISION/beast-network-files", 
+                           pattern = "^mcc", full.names = T)
+all_networks_to_viz <- NULL
+
+for (i in 1:length(mcc_networks)){
+  visualize_networks(mcc_networks[i]) -> all_networks_to_viz[[i]]
+}
+
+segments <- c("PB1", "PB2", "PA", "HA", "NP", "NA", "MP", "NS")
+
+split_segments <- function(x) {
+  matches <- unlist(
+    regmatches(
+      x,
+      gregexpr(paste(segments, collapse = "|"), x)
+    )
+  )
+  paste(matches, collapse = "+")
+}
+
+networks_to_plot <- 
+  tibble(
+    mcc_networks = mcc_networks,
+    network = all_networks_to_viz
+  ) |>
+  mutate(
+    host = str_replace_all(
+      str_extract(mcc_networks, "(?<=mccsubset_).*?(?=_East|_West)"),
+      "_", " "
+    ),
+    flyway = str_extract(mcc_networks, "East|West"),
+    segment_pair = str_match(mcc_networks, "(?:East|West)(.*?)network\\.trees")[,2],
+    segment_pair_plus = map_chr(segment_pair, split_segments)
+  )
+
+networks_to_plot <- networks_to_plot |>
+  mutate(
+    NetworkType = purrr::map_chr(
+      network,
+      function(x) {
+        if ("evonet" %in% class(x)) "evonet" else "phylo"
+      }
+    )
+  )
+
+plotz <- networks_to_plot |>
+  mutate(
+    plot = map2(
+      network, 
+      NetworkType, 
+      ~ if (.y == "phylo") {
+        ggtree(.x, ignore.negative.edge=TRUE)
+      } else {
+        ggret(.x, retcol = "blue", retlinetype = 1)
+      }
+    )
+  )
+
+make_grid_from_plotz <- function(
+    plotz,
+    col_title_size = 9,
+    row_title_size = 9,
+    row_title_angle = 90
+) {
+  
+  plotz2 <- plotz |>
+    mutate(
+      host_flyway = paste0(str_remove(host, " - poultry"), " -- ", flyway)
+    ) |>
+    arrange(host_flyway, segment_pair_plus)
+  
+  row_titles <- unique(plotz2$host_flyway)
+  col_titles <- unique(plotz2$segment_pair_plus)
+  
+  plots <- plotz2 |>
+    group_by(host_flyway, segment_pair_plus) |>
+    group_split() |>
+    map(~ .x$plot[[1]])
+  
+  ## column headers
+  col_plots <- lapply(col_titles, function(title) {
+    ggplot() +
+      geom_text(
+        aes(0.5, 0.5, label = title),
+        size = col_title_size, 
+        fontface = "bold"
+      ) +
+      theme_void() +
+      theme(plot.margin = margin(0, 0, 0, 0))
+  })
+  
+  ## row headers
+  row_plots <- lapply(row_titles, function(title) {
+    
+    host_part   <- str_split(title, " -- ")[[1]][1]
+    flyway_part <- str_split(title, " -- ")[[1]][2]
+    
+    row_color <- plotz2 |>
+      filter(host == host_part) |>
+      pull(color) |>
+      unique()
+    
+    label <- paste0(
+      "<span style='color:", row_color, ";'><b><i>",
+      host_part,
+      "</i></b> -- <b>",
+      flyway_part,
+      "</b></span>"
+    )
+    
+    ggplot() +
+      geom_richtext(
+        aes(0.5, 0.5, label = label),
+        size = row_title_size,
+        angle = row_title_angle,
+        fill = NA,
+        label.color = NA
+      ) +
+      theme_void() +
+      theme(plot.margin = margin(0, 0, 0, 0))
+  })
+  
+  ## assemble layout
+  layout_list <- list(ggplot() + theme_void())
+  layout_list <- c(layout_list, col_plots)
+  
+  ncol <- length(col_titles) + 1
+  
+  for (row_i in seq_along(row_titles)) {
+    layout_list <- c(layout_list, row_plots[[row_i]])
+    
+    for (col_i in seq_along(col_titles)) {
+      plot_index <- (row_i - 1) * length(col_titles) + col_i
+      layout_list <- c(layout_list, plots[[plot_index]])
+    }
+  }
+  
+  wrap_plots(layout_list, ncol = ncol) +
+    plot_layout(
+      widths  = c(1, rep(5, length(col_titles))),
+      heights = c(1, rep(5, length(row_titles)))
+    )
+}
+
+# conbine mean posterior networks and reassortment rate v size plots:
+
+pb <- ggplot_build(Fig5a)
+
+scale_obj <- pb$plot$scales$get_scales("colour")
+
+host_levels <- scale_obj$get_limits()
+
+host_col_df <- tibble(
+  host  = host_levels,
+  color = scale_obj$map(host_levels)
+)
+
+host_col_df
+
+plotz_colored <- plotz |>
+  mutate(host = str_remove(host, " - poultry")) |>
+  left_join(host_col_df, by = "host")
+
+plotz_colored |>
+  subset(
+    (host == "Corvus brachyrhynchos" &
+       flyway == "East" &
+       segment_pair == "MPPA") |
+      (host == "Haliaeetus leucocephalus" &
+         flyway == "East" &
+         segment_pair == "MPPA")
+  ) -> plotz_to_plot
+
+Fig5b <- make_grid_from_plotz(
+  plotz = plotz_to_plot, col_title_size = 3, row_title_size = 3
+  )
+
+Fig5 <- Fig5a + Fig5b +
+  plot_layout(
+    ncol = 2,
+    widths = c(5, 2.5)  # adjust relative widths as needed
+  )
+
+Fig5_annotated <- ggdraw(Fig5) +
+  draw_label(
+    label = "posterior mean \n reassortment rate \n = 0.187",
+    x = 0.75,
+    y = 0.7,
+    size = 7,
+    color = "grey30",
+    fontface = "italic",
+    hjust = 0
+  ) +
+  draw_label(
+    label = "posterior mean \n reassortment rate \n = 0.056",
+    x = 0.75,
+    y = 0.2,   # lower panel
+    size = 7,
+    color = "grey30",
+    fontface = "italic",
+    hjust = 0
+  )
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig5.pdf", 
+       Fig5_annotated, width = 6, height = 6)
+```
+
+### Model
+
+Change the working directory. All model output will be written to /figures.
+
+```{r, setup, include=FALSE}
+knitr::opts_knit$set(root.dir = '/Users/meteyuksel/host-constraints-rec-paper-REVISION/figures')
+
+theme_set(theme_classic())
+```
+
+Define the model.
+
+```{r}
+model <- function(time, state, parms){
+  with(as.list(c(state,parms)),{
+    
+    dS <- b*(S+IG00+IG01+IG10+IG11+R)*(1-alpha*(S+IG00+IG01+IG10+IG11+R)) -
+      (rho*(S+IG00+IG01+IG10+IG11+R)+d)*S + delta*R - 
+      S*(betaG00*IG00+betaG00*(1-c2)*IG01+betaG00*(1-c2)*IG10+betaG00*(1-c1-c2+e)*IG11)
+    
+    dR <- gamma*(IG00+IG01+IG10+IG11) - (rho*(S+IG00+IG01+IG10+IG11+R)+d)*R - delta*R
+    
+    dIG00 <- betaG00*S*IG00 - mu1*IG00 - mu2*IG00 + nu1*IG10 + nu2*IG01 - gamma*IG00 - 
+      (rho*(S+IG00+IG01+IG10+IG11+R)+d)*IG00 - sigma*IG00*IG11 + sigma*IG01*IG10
+    
+    dIG01 <- betaG00*(1-c2)*S*IG01 - nu2*IG01 - mu1*IG01 + nu1*IG11 + mu2*IG00 - gamma*IG01 - 
+      (rho*(S+IG00+IG01+IG10+IG11+R)+d)*IG01 - sigma*IG01*IG10 + sigma*IG00*IG11
+    
+    dIG10 <- betaG00*(1-c1)*S*IG10 - mu2*IG10 - nu1*IG10 + mu1*IG00 + nu2*IG11 - gamma*IG10 - 
+      (rho*(S+IG00+IG01+IG10+IG11+R)+d)*IG10 - sigma*IG10*IG01 + sigma*IG11*IG00
+    
+    dIG11 <- betaG00*(1-c1-c2+e)*S*IG11 - nu1*IG11 - nu2*IG11 + mu1*IG01 + mu2*IG10 - gamma*IG11 - 
+      (rho*(S+IG00+IG01+IG10+IG11+R)+d)*IG11 - sigma*IG11*IG00 + sigma*IG10*IG01
+    
+    return(list(c(dS, dR, dIG00, dIG01, dIG10, dIG11)))
+  })
+}
+```
+
+Plot population size (and # of infections) through time for representative set of parameter values.
+
+```{r}
+time_max <- 365*100
+
+lifespan <- 30
+R0 <- 3
+turnover <- 1/lifespan
+
+params <-
+  data.frame(c1 = 0.5, c2 = 0.5, e = 0.1,
+             gamma = 1/30, delta = 1/90,
+             b = 1/365, d = 1/(3*365),
+             mu1 = 0.0001, nu1 = 0.000001,
+             mu2 = 0.0001, nu2 = 0.000001,
+             sigma = 0.1)
+
+Neq <- 250 # equilibrium population size
+
+params |> mutate(alpha = (b-turnover)/(b*Neq),
+                 rho = (turnover-d)/Neq, betaG00 = R0*(rho*(b+gamma)+alpha*b*(gamma+d))/(b-d)) -> params
+
+out_example <- as.data.frame(ode(
+  y = c(S = 99, R = 0, IG00 = 1, IG01 = 0, IG10 = 0, IG11 = 0), 
+  times = seq(0, time_max, 0.1), func = model, parms = params))
+```
+
+```{r}
+lseq <- function(from, to, length.out) {
+  exp(seq(log(from), log(to), length.out = length.out))
+}
+
+params <- data.frame(lifespan = 30, R0 = 5, Gamma = 25, Delta = 1,
+                     b = 2/365, d = 1/(10*365), alpha = -0.01, rho = 0.0001,
+                     c1 = 0.2, c2 = 0.4, e = 0.5,
+                     mu1 = 10**-5,  nu1 = 10**-7, mu2 = 10**-5, nu2 = 10**-7, sigma = 10**-5)
+
+loop_over_parameter_combos <- function(Params){
+  
+  turnover <- 1/Params$lifespan
+  
+  if (turnover < Params$d){
+    print("warning: turnover < d")
+    return(NA)
+  }
+  
+  params_to_use <-  data.frame(c1 = Params$c1,
+                               c2 = Params$c2, 
+                               e = Params$e, 
+                               b = Params$b, 
+                               d = Params$d,
+                               rho = Params$rho,
+                               mu1 = Params$mu1, 
+                               nu1 = Params$nu1, 
+                               mu2 = Params$mu2, 
+                               nu2 = Params$nu2,
+                               sigma = Params$sigma)
+  
+  Neq = (turnover-params_to_use$d)/params_to_use$rho
+  
+  params_to_use |> mutate(alpha = (1-(turnover/b))/Neq,
+                          gamma = Params$Gamma*turnover,
+                          delta = Params$Delta*turnover,
+                          betaG00 = Params$R0*(rho*(b+gamma)+alpha*b*(gamma+d))/(b-d)
+                          ) -> params_to_use
+  
+  if (params_to_use$betaG00 < 0){
+    print("warning: betaG00 < 0")
+    return(NA)
+  }
+  
+  state <- c(S = Neq*0.99, R = 0, IG00 = Neq*0.01, IG01 = 0, IG10 = 0, IG11 = 0)
+  times <- seq(0, time_max, length = 1000)
+  out <- ode(y = state, time = times, func = model, parms = params_to_use)
+  out <- out |> tail(1) |> as.data.frame()
+
+  return(data.frame(c(out,Params)))
+  
+}
+
+QLE <- function(Params){
+  
+  turnover <- 1/Params$lifespan
+  Neq = (turnover-Params$d)/Params$rho
+  
+  gamma <- Params$Gamma*turnover
+  delta <- Params$Delta*turnover
+  alpha <- (Params$b - turnover) / (Params$b * Neq)
+  
+  betaG00 <- Params$R0*(Params$rho*(Params$b+gamma)+alpha*Params$b*(gamma+Params$d))/(Params$b-Params$d)
+  Seq <- turnover*(1+Params$Gamma)/betaG00
+
+  Ieq <- (((Params$Delta+1)*(Params$Gamma+1)*(Params$R0-1)*turnover)
+          /((1+Params$Gamma+Params$Delta)*betaG00))
+  
+  p1 <- Params$mu1/(betaG00*Params$c1*Seq)
+  p2 <- Params$mu2/(betaG00*Params$c2*Seq)
+  
+  DQLE <- (betaG00*Params$e*Seq*p1*p2*(1-p1)*(1-p2))/(Params$sigma*Ieq)
+  
+  return(data.frame(data.frame(p1 = p1, 
+                               p2 = p2, 
+                               D = DQLE, 
+                               I = Ieq, 
+                               S = Seq,
+                               N = Neq,
+                               beta = betaG00,
+                               Params))
+         )
+  
+}
+```
+
+Loop over lifespan and recombination rate values.
+
+```{r}
+combos <- expand.grid(lifespan = lseq(1/365,365*10-1,50),
+                      sigma = c(10**-5,10**-3,10**-1),
+                      R0 = params$R0,
+                      Delta = params$Delta,
+                      Gamma = params$Gamma,
+                      b = params$b,
+                      d = params$d,
+                      alpha = params$alpha,
+                      rho = params$rho,
+                      c1 = params$c1,
+                      c2 = params$c2,
+                      e = params$e,
+                      mu1 = params$mu1,
+                      mu2 = params$mu2,
+                      nu1 = params$nu1,
+                      nu2 = params$nu2
+                      )
+
+data <- NULL
+QLEs <- NULL
+
+for (j in 1:nrow(combos)){
+
+  # print(j)
+
+  data[[j]] <- loop_over_parameter_combos(combos[j,])
+  QLEs[[j]] <- QLE(combos[j,])
+}
+
+do.call(rbind, data) |> mutate(I = IG00+IG10+IG01+IG11, 
+                               p1 = (IG10+IG11)/I, 
+                               p2 = (IG01+IG11)/I,
+                               x00 = IG00/I, 
+                               x01 = IG01/I, 
+                               x10 = IG10/I, 
+                               x11 = IG11/I, 
+                               D = x11-p1*p2
+                               ) |> 
+  mutate(approx = 0) |>
+  mutate(N = S+I+R, 
+         beta = R0*(rho*(b+lifespan*Gamma)+alpha*b*(lifespan*Gamma+d))/(b-d)
+         ) |>
+  select(p1, p2, D, I, S, N, beta, lifespan, sigma, approx) -> DAT
+
+cbind(do.call(rbind, QLEs), approx = 1) |> 
+  select(p1, p2, D, I, S, N, beta, lifespan, sigma, approx) -> APPROX
+
+rbind(DAT, APPROX) |>
+  ggplot(aes(x = sigma*I, y = D)) +
+  geom_line(data = ~ subset(.x, approx == 1), 
+            linewidth = 1.5, 
+            color = "gray"
+            ) +
+  geom_line(data = ~ subset(.x, approx == 0), 
+            linewidth = 1.5, 
+            color = "black", lty = "dotted"
+            ) +
+  scale_x_log10(limits = c(1e-7,1e5)) +
+  scale_y_log10() +
+  facet_wrap(
+    ~sigma,
+    labeller = as_labeller(
+      function(x) {
+        sapply(as.numeric(as.character(x)), function(val) {
+          exp <- log10(val)
+          as.expression(substitute(sigma == 10^e, list(e = exp)))
+        })
+      },
+      label_parsed
+    )
+  ) +
+  xlab(bquote(sigma*I[T]^"*")) -> QLE_vs_I
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS2.pdf", QLE_vs_I, 
+       width = 7, height = 3)
+
+rbind(DAT,APPROX) |>
+  dplyr::mutate(sigma = factor(sigma, levels = rev(sort(unique(sigma))))) |>
+  ggplot(aes(x = lifespan, y = D)) +
+  geom_line(data = ~ subset(.x, approx == 1), 
+            linewidth = 1.5, 
+            color = "gray"
+            ) +
+  geom_line(data = ~ subset(.x, approx == 0), 
+            linewidth = 1.5, 
+            color = "black", lty = "dotted"
+            ) +
+  facet_wrap(
+  ~sigma,
+  labeller = as_labeller(
+    function(x) {
+      sapply(as.numeric(as.character(x)), function(val) {
+        exp <- log10(val)
+        as.expression(substitute(sigma == 10^e, list(e = exp)))
+      })
+    },
+    label_parsed
+  )
+  ) +
+  scale_x_log10() +
+  scale_y_log10() + 
+  theme(legend.position = "none") + 
+  ylab("linkage disequilibrium") +
+  xlab("") -> QLE_vs_sims
+
+rbind(DAT,APPROX) |>
+  dplyr::mutate(sigma = factor(sigma, levels = rev(sort(unique(sigma))))) |>
+  ggplot(aes(x = lifespan, y = I)) +
+  geom_line(data = ~ subset(.x, approx == 1), 
+            linewidth = 1.5, 
+            color = "gray"
+            ) +
+  geom_line(data = ~ subset(.x, approx == 0), 
+            linewidth = 1.5, 
+            color = "black", lty = "dotted"
+            ) +
+  facet_wrap(
+  ~sigma,
+  labeller = as_labeller(
+    function(x) {
+      sapply(as.numeric(as.character(x)), function(val) {
+        exp <- log10(val)
+        as.expression(substitute(sigma == 10^e, list(e = exp)))
+      })
+    },
+    label_parsed
+  )
+  ) +
+  scale_x_log10() +
+  scale_y_log10() +
+  theme(legend.position = "none") + 
+  ylab("density of infections") + 
+  xlab("mean lifespan") -> QLE_infections
+
+QLE_vs_sims / QLE_infections -> p
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig3.pdf", p, width = 7, height = 4)
+```
+
+```{r}
+combos <- expand.grid(lifespan = lseq(1/365,365*3-1,length=25),
+                      sigma = lseq(1e-4, 1e-2, length=25),
+                      R0 = params$R0,
+                      Delta = params$Delta,
+                      Gamma = params$Gamma,
+                      b = params$b,
+                      d = params$d,
+                      alpha = params$alpha,
+                      rho = params$rho,
+                      c1 = params$c1,
+                      c2 = params$c2,
+                      e = params$e,
+                      mu1 = params$mu1,
+                      mu2 = params$mu2,
+                      nu1 = params$nu1,
+                      nu2 = params$nu2
+                      )
+
+data <- NULL
+QLEs <- NULL
+
+for (j in 1:nrow(combos)){
+
+  # print(j)
+
+  data[[j]] <- loop_over_parameter_combos(combos[j,])
+  QLEs[[j]] <- QLE(combos[j,])
+}
+
+do.call(rbind, data) |> mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) |> mutate(approx = 0) |>
+  mutate(N = S+I+R, 
+         beta = R0*(rho*(b+lifespan*Gamma)+alpha*b*(lifespan*Gamma+d))/(b-d)) |>
+  select(p1, p2, D, I, S, N, beta, lifespan, sigma, approx) -> DAT
+
+cbind(do.call(rbind, QLEs), approx = 1) |> 
+  select(p1, p2, D, I, S, N, beta, lifespan, sigma, approx) -> APPROX
+
+rbind(DAT, APPROX) |>
+  subset(approx == 0) |>
+  ggplot(aes(x = lifespan, y = sigma, fill = log(abs(D)))) +
+  geom_raster(interpolate = TRUE) +
+  geom_contour(aes(z = log(abs(D))), color = "grey70", bins = 10) +
+  scale_fill_gradient(
+    low = "white", high = "red",
+    name = "log(|D|)"
+  ) +
+  guides(fill = guide_colorbar(
+    barwidth = unit(1, "cm"),
+    barheight = unit(8, "cm")
+  )) +
+  scale_x_log10() +
+  scale_y_log10() +
+  theme_minimal() +
+  labs(
+    x = "lifespan",
+    y = expression(sigma)
+  ) -> heatmap_turnover_sigma
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1a.pdf", 
+       heatmap_turnover_sigma, width = 5, height = 4)
+```
+
+Loop over Gamma, Delta, and recombination rate values.
+
+```{r}
+combos <- expand.grid(lifespan = 365,
+                      sigma = c(10**-5, 10**-3, 10**-1),
+                      R0 = params$R0,
+                      Delta = seq(0,25,length=51),
+                      Gamma = seq(0,25,length=51),
+                      b = params$b,
+                      d = params$d,
+                      alpha = params$alpha,
+                      rho = params$rho,
+                      c1 = params$c1,
+                      c2 = params$c2,
+                      e = params$e,
+                      mu1 = params$mu1,
+                      mu2 = params$mu2,
+                      nu1 = params$nu1,
+                      nu2 = params$nu2
+                      )
+
+data <- NULL
+QLEs <- NULL
+
+for (j in 1:nrow(combos)){
+
+  # print(j)
+
+  data[[j]] <- loop_over_parameter_combos(combos[j,])
+  QLEs[[j]] <- QLE(combos[j,])
+}
+
+do.call(rbind, data) |> mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) |> mutate(approx = 0) |>
+  mutate(N = S+I+R, 
+         beta = R0*(rho*(b+lifespan*Gamma)+alpha*b*(lifespan*Gamma+d))/(b-d)) |>
+  select(p1, p2, D, I, S, N, beta, Gamma, Delta, sigma, approx) -> DAT
+
+cbind(do.call(rbind, QLEs), approx = 1) |> 
+  select(p1, p2, D, I, S, N, beta, Gamma, Delta, sigma, approx) -> APPROX
+
+rbind(DAT, APPROX) |>
+  subset(approx == 0) |>
+  subset(sigma == 10**-3) |>
+  ggplot(aes(x = Gamma, y = Delta, fill = log(abs(D)))) +
+  geom_raster(interpolate = TRUE) +
+  geom_contour(aes(z = log(abs(D))), color = "grey70", bins = 10) +
+  scale_fill_gradient(
+    low = "white", high = "red",
+    name = "log(|D|)"
+  ) +
+  guides(fill = guide_colorbar(
+    barwidth = unit(1, "cm"),
+    barheight = unit(8, "cm")
+  )) +
+  theme_minimal() +
+  labs(
+    x = expression(Gamma),
+    y = expression(Delta)
+  ) -> heatmap_Gamma_Delta
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1b.pdf", 
+       heatmap_Gamma_Delta, width = 5, height = 4)
+
+###
+
+rbind(DAT, APPROX) |>
+  dplyr::mutate(sigma = factor(sigma, levels = rev(sort(unique(sigma))))) |>
+  subset(Delta == 1) |>
+  ggplot(aes(x = Gamma, y = D)) +
+  geom_line(data = ~ subset(.x, approx == 1), 
+            linewidth = 1.5, 
+            color = "gray"
+            ) +
+  geom_line(data = ~ subset(.x, approx == 0), 
+            linewidth = 1.5, 
+            color = "black", lty = "dotted"
+            ) +
+  facet_wrap(
+    ~sigma,
+    labeller = as_labeller(
+      function(x) {
+        sapply(as.numeric(as.character(x)), function(val) {
+          exp <- log10(val)
+          as.expression(substitute(sigma == 10^e, list(e = exp)))
+        })
+      },
+      label_parsed
+    )
+  ) +
+  scale_x_log10() +
+  scale_y_log10() + 
+  theme(legend.position = "none", plot.margin = unit(c(1, 2, 1, 1), "lines")) +
+  xlab(bquote(Gamma)) -> QLE_vs_sims_Gamma
+
+rbind(DAT, APPROX) |>
+  dplyr::mutate(sigma = factor(sigma, levels = rev(sort(unique(sigma))))) |>
+  subset(Gamma == 25) |>
+  ggplot(aes(x = Delta, y = D)) +
+  geom_line(data = ~ subset(.x, approx == 1), 
+            linewidth = 1.5, 
+            color = "gray"
+            ) +
+  geom_line(data = ~ subset(.x, approx == 0), 
+            linewidth = 1.5, 
+            color = "black", lty = "dotted"
+            ) +
+  facet_wrap(
+    ~sigma,
+    labeller = as_labeller(
+      function(x) {
+        sapply(as.numeric(as.character(x)), function(val) {
+          exp <- log10(val)
+          as.expression(substitute(sigma == 10^e, list(e = exp)))
+        })
+      },
+      label_parsed
+    )
+  ) +
+  scale_x_log10() +
+  scale_y_log10() + 
+  theme(legend.position = "none", plot.margin = unit(c(1, 2, 1, 1), "lines")) +
+  xlab(bquote(Delta)) -> QLE_vs_sims_Delta
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3a.pdf", 
+       QLE_vs_sims_Gamma, width = 7, height = 3)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3b.pdf", 
+       QLE_vs_sims_Delta, width = 7, height = 3)
+```
+
+Robustness check using Latin Hypercube Sampling, regressing absolute LD on lifespan and checking that the regression coefficient is 1) negative and 2) has a p value < 0.05. Restrictions are that d such that e not too large (so that transmission coefficients are >0 and no change in the sign of selection on 11), R0 > 1, turnover - d > 0, betaG00 > 0. Last two conditions implemented in loop_over_parameter_combos().
+
+```{r}
+set.seed(859)
+
+lhs<-maximinLHS(1000,15)
+
+R0.max <- 20
+Delta.max <- 50
+Gamma.max <- 50
+b.max <- 10/365
+d.max <- 1/(365*10)
+rho.min <- 10**-5
+rho.max <- 10**-3
+c1.max <- 0.99
+c2.max <- 0.99
+e.max <- 0.99
+e.min <- -0.99
+mu1.max <- 10**-2
+mu2.max <- 10**-2
+nu1.max <- 10**-2
+nu2.max <- 10**-2
+sigma.max <- 1
+
+data.frame(R0 = lhs[,1]*R0.max,
+           Delta = lhs[,2]*Delta.max,
+           Gamma = lhs[,3]*Gamma.max,
+           b = lhs[,4]*b.max,
+           d = lhs[,5]*d.max,
+           rho = lhs[,6]*(rho.max-rho.min)+rho.min,
+           c1 = lhs[,7]*c1.max,
+           c2 = lhs[,8]*c2.max,
+           e = lhs[,9]*(e.max-e.min)+e.min,
+           mu1 = lhs[,10]*mu1.max,
+           mu2 = lhs[,11]*mu2.max,
+           nu1 = lhs[,12]*nu1.max,
+           nu2 = lhs[,13]*nu2.max,
+           sigma = lhs[,14]*sigma.max
+           ) -> 
+  params_robustness_check
+
+params_robustness_check |> 
+  subset(1 - c1 - c2 + e > 0 & 
+           e < c1+c2 & R0 > 1) -> params_robustness_check
+
+data <- NULL
+data_ALL <- NULL
+regression_output <- NULL
+
+lifespans <- lseq(1,365*10-1,100)
+
+for (j in 1:nrow(params_robustness_check)){
+  
+  # print(j)
+  
+  for (i in 1:length(lifespans)) {
+    data[[i]] <- loop_over_parameter_combos(data.frame(lifespan = lifespans[i], params_robustness_check[j,]))
+  }
+  
+  data_ALL[[j]] <- do.call(rbind, data)
+  
+  data_ALL[[j]] |> mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) -> Dat
+  
+  Dat |> drop_na() |> mutate(logabsD = log(abs(D)), log_lifespan = log(lifespan)) |>
+    subset(is.finite(logabsD), is.finite(log_lifespan)) -> Dat
+  
+  c(beta = summary(lm(logabsD~log_lifespan, Dat))$coeff[2,1], 
+    beta_lowerCI = confint(lm(logabsD~log_lifespan, Dat))[2,1],
+    beta_upperCI = confint(lm(logabsD~log_lifespan, Dat))[2,2],
+    p = summary(lm(logabsD~log_lifespan, Dat))$coeff[2,4]) -> regression_output[[j]]
+  
+}
+
+Datttt <- do.call(rbind, data_ALL) |> 
+  mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) |>
+  group_by(R0) |>
+  summarise(Dmin = min(abs(D)))
+
+Datttt2 <- do.call(rbind, data_ALL) |> 
+  mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) |>
+  group_by(R0) |>
+  summarise(tmin = min(time))
+
+sims_keep_lowD <- which(! abs(Datttt$Dmin) < 1e-16)
+sims_keep_notEq <- which(! Datttt2$tmin < 3650)
+
+unique(sims_keep_lowD, sims_keep_notEq) -> sims_keep
+
+do.call(rbind, regression_output)[sims_keep,] |> 
+  ggplot(aes(x = p, y = beta)) + 
+  geom_point(size = 3) + geom_pointrange(aes(ymin = beta_lowerCI, ymax = beta_upperCI)) +
+  scale_x_log10(breaks = c(0,1e-200,1e-100,0.05)) +
+  scale_y_continuous(trans = pseudo_log_trans(base = 10),
+                     breaks = c(-100, -10, -1, 0, 1, 10, 100)
+                     ) +
+  geom_hline(yintercept = 0, color = "red") +
+  geom_vline(xintercept = 0.05, color = "blue") +
+  labs(x = "p-value of regression", y = "effect of log lifespan on log absolute LD") -> p
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS4.pdf", p, width = 7, height = 5)
+
+do.call(rbind, data_ALL) |> 
+  mutate(I = IG00+IG10+IG01+IG11, 
+         p1 = (IG10+IG11)/I, 
+         p2 = (IG01+IG11)/I,
+         x00 = IG00/I, 
+         x01 = IG01/I, 
+         x10 = IG10/I, 
+         x11 = IG11/I, 
+         D = x11-p1*p2
+         ) |> 
+  subset(time == time_max) |>
+  subset(abs(D) > 1e-16) |>
+  group_by(R0) |>
+  ggplot(aes(x = lifespan, y = abs(D), group = R0)) + geom_line(color = "grey") +
+  scale_x_log10() +
+  scale_y_log10() + labs(y = "|D| at equilibrium", x = "lifespan") -> q
+
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS5.pdf", q,  width = 7, height = 5)
+```

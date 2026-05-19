@@ -1,0 +1,9 @@
+Anas platyrhynchos        9
+Anser caerulescens       19
+Anser rossii        1
+Branta canadensis       41
+Bubo virginianus       32
+Buteo jamaicensis       30
+Coragyps atratus        0
+Corvus brachyrhynchos       15
+Haliaeetus leucocephalus       17

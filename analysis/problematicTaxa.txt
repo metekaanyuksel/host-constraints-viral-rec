@@ -1,0 +1,1107 @@
+3:falcon
+94:goose
+95:goose
+96:domestic goose
+106:guinea fowl
+107:gull
+123:Pheasant
+124:Pheasant
+125:Pheasant
+126:Pheasant
+127:Pheasant
+129:pheasant
+130:pheasant
+135:Swan
+138:swan
+139:turkey
+140:turkey
+141:turkey
+142:turkey
+143:turkey
+144:turkey
+145:turkey
+146:turkey
+147:turkey
+148:turkey
+149:turkey
+150:Turkey
+151:turkey
+152:turkey
+153:turkey
+154:turkey
+155:turkey
+156:turkey
+157:turkey
+158:turkey
+159:turkey
+160:turkey
+161:turkey
+162:turkey
+163:turkey
+164:turkey
+165:turkey
+166:turkey
+167:turkey
+168:turkey
+169:turkey
+170:turkey
+174:Pelican
+182:Owl
+184:Owl
+186:Parrot
+263:turkey
+264:turkey
+266:pheasant
+269:domestic goose
+271:turkey
+272:turkey
+275:domestic goose
+286:turkey
+287:turkey
+288:turkey
+289:turkey
+290:domestic goose
+292:turkey
+293:turkey
+294:turkey
+297:turkey
+298:turkey
+299:turkey
+301:turkey
+302:turkey
+303:turkey
+305:turkey
+306:turkey
+307:turkey
+308:turkey
+309:turkey
+338:peafowl
+343:turkey
+344:turkey
+350:turkey
+352:turkey
+354:turkey
+358:turkey
+359:turkey
+364:turkey
+371:turkey
+372:guinea fowl
+374:domestic goose
+376:turkey
+382:turkey
+385:domestic goose
+391:turkey
+395:domestic goose
+397:pheasant
+398:turkey
+408:turkey
+411:turkey
+414:turkey
+415:turkey
+416:domestic goose
+417:turkey
+421:rhea
+422:turkey
+427:domestic goose
+428:domestic goose
+429:turkey
+430:turkey
+432:duck
+434:goose
+437:goose
+442:turkey
+443:duck
+444:duck
+446:turkey
+447:turkey
+448:turkey
+449:turkey
+450:turkey
+451:turkey
+452:turkey
+455:turkey
+456:turkey
+462:duck
+463:duck
+467:goose
+468:goose
+470:duck
+471:duck
+472:goose
+477:peacock
+479:guinea fowl
+480:turkey
+484:turkey
+485:turkey
+486:peacock
+489:duck
+490:duck
+494:turkey
+495:turkey
+496:turkey
+502:domestic goose
+503:turkey
+504:guinea fowl
+516:domestic goose
+519:duck
+522:turkey
+523:goose
+527:turkey
+528:turkey
+529:turkey
+530:turkey
+531:turkey
+534:turkey
+535:turkey
+536:turkey
+537:turkey
+538:turkey
+540:turkey
+541:turkey
+546:turkey
+547:turkey
+548:turkey
+549:turkey
+550:turkey
+553:turkey
+554:turkey
+555:turkey
+556:turkey
+557:turkey
+558:turkey
+560:goose
+562:turkey
+565:turkey
+567:turkey
+568:turkey
+569:turkey
+570:turkey
+572:guinea fowl
+576:domestic goose
+577:turkey
+578:turkey
+579:turkey
+580:turkey
+581:turkey
+582:turkey
+583:turkey
+584:turkey
+585:turkey
+587:quail
+591:turkey
+592:turkey
+593:turkey
+596:turkey
+597:turkey
+598:turkey
+599:turkey
+600:turkey
+601:turkey
+602:turkey
+603:turkey
+604:guinea fowl
+606:duck
+610:turkey
+611:turkey
+619:duck
+621:guinea fowl
+624:turkey
+625:waterfowl
+632:turkey
+633:turkey
+635:turkey
+636:poultry
+637:poultry
+638:guinea fowl
+643:turkey
+644:turkey
+649:turkey
+650:turkey
+651:turkey
+652:turkey
+653:turkey
+685:A threat
+691:Redhead
+720:duck
+721:duck
+722:duck
+725:eagle
+726:eagle
+727:eagle
+728:eagle
+742:pelican
+743:pelican
+770:A threat
+789:domestic goose
+797:Turkey
+798:Turkey
+806:goose
+807:goose
+808:goose
+809:goose
+810:goose
+811:goose
+918:goose
+953:turkey
+954:turkey
+955:turkey
+956:turkey
+957:turkey
+958:turkey
+959:turkey
+960:turkey
+961:turkey
+962:turkey
+963:turkey
+964:turkey
+965:turkey
+966:turkey
+967:turkey
+968:turkey
+969:turkey
+970:turkey
+971:turkey
+972:turkey
+973:turkey
+974:turkey
+975:turkey
+976:turkey
+977:turkey
+978:turkey
+979:turkey
+980:turkey
+981:turkey
+982:turkey
+983:turkey
+984:turkey
+985:turkey
+986:turkey
+987:turkey
+988:turkey
+989:turkey
+990:turkey
+991:turkey
+992:turkey
+993:turkey
+994:turkey
+995:turkey
+996:turkey
+997:turkey
+998:turkey
+999:turkey
+1000:turkey
+1001:turkey
+1002:turkey
+1003:turkey
+1004:turkey
+1005:turkey
+1006:turkey
+1007:turkey
+1008:turkey
+1009:turkey
+1010:turkey
+1011:turkey
+1012:turkey
+1013:turkey
+1014:turkey
+1015:turkey
+1016:turkey
+1017:turkey
+1018:turkey
+1019:turkey
+1020:turkey
+1021:turkey
+1022:turkey
+1023:turkey
+1024:turkey
+1025:turkey
+1026:turkey
+1027:turkey
+1028:turkey
+1029:turkey
+1030:turkey
+1031:turkey
+1032:turkey
+1033:turkey
+1034:turkey
+1035:turkey
+1036:turkey
+1037:turkey
+1038:turkey
+1039:turkey
+1040:turkey
+1041:turkey
+1042:turkey
+1043:turkey
+1044:turkey
+1045:turkey
+1046:turkey
+1047:turkey
+1048:turkey
+1049:turkey
+1050:turkey
+1051:turkey
+1052:turkey
+1053:turkey
+1054:turkey
+1055:turkey
+1056:turkey
+1057:turkey
+1058:turkey
+1059:turkey
+1060:turkey
+1061:turkey
+1064:turkey
+1067:turkey
+1068:turkey
+1069:turkey
+1070:turkey
+1071:turkey
+1072:turkey
+1073:turkey
+1074:turkey
+1075:turkey
+1077:Backyard bird
+1080:Backyard bird
+1093:Backyard bird
+1097:Backyard bird
+1132:Backyard bird
+1133:Backyard bird
+1134:Backyard bird
+1135:Backyard bird
+1136:Backyard bird
+1137:Vulture
+1139:Vulture
+1144:Poultry
+1146:Pelican
+1159:Pelican
+1175:turkey
+1177:turkey
+1178:turkey
+1179:turkey
+1182:turkey
+1199:avian
+1202:swan
+1205:turkey
+1206:turkey
+1207:turkey
+1208:turkey
+1209:turkey
+1210:turkey
+1211:turkey
+1212:turkey
+1214:guinea fowl
+1216:turkey
+1217:turkey
+1218:turkey
+1219:turkey
+1220:turkey
+1221:turkey
+1222:turkey
+1223:turkey
+1224:turkey
+1227:pheasant
+1228:turkey
+1229:turkey
+1230:turkey
+1260:pelican
+1261:pelican
+1263:turkey
+1264:turkey
+1265:turkey
+1266:turkey
+1267:turkey
+1268:turkey
+1269:turkey
+1270:duck
+1271:duck
+1272:duck
+1275:turkey
+1276:turkey
+1277:turkey
+1283:duck
+1284:goose
+1285:goose
+1287:avian
+1288:avian
+1294:turkey
+1296:turkey
+1298:turkey
+1300:turkey
+1301:swan
+1305:turkey
+1309:rhea
+1311:turkey
+1313:swan
+1314:goose
+1316:guinea fowl
+1319:turkey
+1321:turkey
+1323:turkey
+1324:pheasant
+1325:turkey
+1326:turkey
+1327:guinea fowl
+1329:domestic goose
+1340:turkey
+1350:pheasant
+1354:duck
+1355:duck
+1356:turkey
+1357:duck
+1360:goose
+1361:turkey
+1362:turkey
+1364:duck
+1367:turkey
+1374:turkey
+1375:turkey
+1376:turkey
+1377:domestic goose
+1382:turkey
+1383:turkey
+1384:turkey
+1385:turkey
+1391:turkey
+1392:turkey
+1393:turkey
+1394:turkey
+1397:turkey
+1398:turkey
+1399:turkey
+1400:pheasant
+1401:pheasant
+1403:guinea fowl
+1405:turkey
+1406:turkey
+1407:turkey
+1408:turkey
+1409:turkey
+1414:turkey
+1415:turkey
+1416:turkey
+1417:turkey
+1418:turkey
+1477:Redhead
+1479:Redhead
+1480:Redhead
+1482:Redhead
+1484:Redhead
+1608:goose
+1609:goose
+1610:goose
+1611:goose
+1612:goose
+1613:goose
+1615:goose
+1616:goose
+1617:goose
+1618:goose
+1619:goose
+1620:goose
+1621:goose
+1622:goose
+1623:goose
+1624:goose
+1625:goose
+1626:goose
+1627:goose
+1628:goose
+1629:goose
+1630:goose
+1631:goose
+1632:goose
+1633:goose
+1634:goose
+1635:goose
+1636:goose
+1637:goose
+1638:goose
+1639:goose
+1640:goose
+1641:goose
+1642:goose
+1643:goose
+1644:goose
+1645:goose
+1646:goose
+1647:goose
+1648:goose
+1649:goose
+1650:goose
+1651:goose
+1652:goose
+1653:goose
+1654:goose
+1655:goose
+1656:goose
+1657:goose
+1658:goose
+1659:goose
+1664:goose
+1667:Guineafowl
+1668:Gull
+1676:turkey
+1677:turkey
+1678:turkey
+1679:turkey
+1680:turkey
+1681:turkey
+1682:turkey
+1683:turkey
+1684:turkey
+1685:turkey
+1686:turkey
+1687:turkey
+1688:turkey
+1689:turkey
+1690:turkey
+1691:turkey
+1692:turkey
+1693:turkey
+1694:turkey
+1695:turkey
+1696:turkey
+1697:turkey
+1698:turkey
+1699:turkey
+1700:turkey
+1701:turkey
+1702:turkey
+1703:turkey
+1704:turkey
+1705:turkey
+1706:turkey
+1707:turkey
+1708:turkey
+1709:turkey
+1710:turkey
+1711:turkey
+1712:turkey
+1713:turkey
+1714:turkey
+1715:turkey
+1716:turkey
+1717:turkey
+1718:turkey
+1719:turkey
+1720:turkey
+1721:turkey
+1722:turkey
+1723:turkey
+1724:turkey
+1725:turkey
+1726:turkey
+1727:turkey
+1728:turkey
+1729:turkey
+1730:turkey
+1731:turkey
+1732:turkey
+1733:turkey
+1734:turkey
+1735:turkey
+1736:turkey
+1737:turkey
+1738:turkey
+1739:turkey
+1740:turkey
+1741:turkey
+1749:turkey
+1809:Cormorant
+1811:Cormorant
+1814:Hawk
+1815:Hawk
+1816:Hawk
+1817:Heron
+1818:Backyard bird
+1819:Backyard bird
+1820:Backyard bird
+1821:Backyard bird
+1822:Backyard bird
+1823:Backyard bird
+1824:Backyard bird
+1825:Backyard bird
+1826:Backyard bird
+1827:Backyard bird
+1828:Backyard bird
+1829:Backyard bird
+1831:Backyard bird
+1832:Backyard bird
+1834:Backyard bird
+1835:Backyard bird
+1836:Magpie
+1838:Backyard bird
+1839:Backyard bird
+1840:Magpie
+1842:Backyard bird
+1843:Backyard bird
+1844:Magpie
+1846:Backyard bird
+1847:Backyard bird
+1849:Backyard bird
+1850:Backyard bird
+1852:Backyard bird
+1853:Backyard bird
+1855:Backyard bird
+1856:Backyard bird
+1858:Backyard bird
+1859:Backyard bird
+1861:Backyard bird
+1862:Backyard bird
+1864:Backyard bird
+1865:Backyard bird
+1867:Backyard bird
+1868:Backyard bird
+1870:Backyard bird
+1871:Backyard bird
+1873:Backyard bird
+1874:Backyard bird
+1875:Backyard bird
+1877:Backyard bird
+1878:Backyard bird
+1879:Backyard bird
+1881:Backyard bird
+1883:Backyard bird
+1885:Backyard bird
+1886:Backyard bird
+1887:Backyard bird
+1889:Backyard bird
+1890:Backyard bird
+1891:Backyard bird
+1893:Backyard bird
+1894:Backyard bird
+1895:Backyard bird
+1896:Backyard bird
+1897:Backyard bird
+1898:Backyard bird
+1899:Backyard bird
+1901:Backyard bird
+1902:Backyard bird
+1903:Backyard bird
+1904:Backyard bird
+1905:Backyard bird
+1906:Backyard bird
+1907:Backyard bird
+1908:Backyard bird
+1909:Backyard bird
+1910:Backyard bird
+1911:Backyard bird
+1912:Backyard bird
+1913:Backyard bird
+1914:Backyard bird
+1915:Backyard bird
+1916:Backyard bird
+1919:Backyard bird
+1920:Backyard bird
+1923:Backyard bird
+1927:Backyard bird
+1931:Backyard bird
+1935:Backyard bird
+1939:Backyard bird
+1941:Backyard bird
+1960:Backyard bird
+1963:Backyard bird
+1965:Backyard bird
+1966:Backyard bird
+1968:Backyard bird
+1969:Backyard bird
+1971:Backyard bird
+1972:Backyard bird
+1974:Backyard bird
+1975:Backyard bird
+1977:Backyard bird
+1978:Backyard bird
+1980:Backyard bird
+1981:Backyard bird
+1982:Vulture
+1983:Vulture
+1984:Vulture
+1985:Vulture
+1986:Vulture
+1987:Vulture
+1988:Vulture
+1989:Vulture
+1990:Vulture
+1995:avian
+2114:owl
+2120:turkey
+2131:turkey
+2132:turkey
+2133:turkey
+2134:turkey
+2135:turkey
+2136:turkey
+2137:turkey
+2138:turkey
+2139:turkey
+2140:guinea fowl
+2146:goose
+2147:goose
+2153:turkey
+2154:duck
+2155:duck
+2158:guinea fowl
+2159:duck
+2160:goose
+2164:duck
+2165:duck
+2168:duck
+2174:turkey
+2175:turkey
+2176:turkey
+2177:turkey
+2181:duck
+2182:goose
+2183:goose
+2184:turkey
+2185:turkey
+2186:turkey
+2187:turkey
+2188:turkey
+2189:turkey
+2190:turkey
+2192:goose
+2194:turkey
+2195:turkey
+2196:turkey
+2197:turkey
+2198:turkey
+2294:Duck
+2296:Duck
+2298:Duck
+2300:Duck
+2302:Duck
+2304:Duck
+2306:Duck
+2308:Duck
+2309:Duck
+2311:Duck
+2312:Duck
+2313:Duck
+2314:Duck
+2315:duck
+2316:Duck
+2317:Duck
+2318:Duck
+2319:Merganser
+2320:Duck
+2321:Merganser
+2322:Merganser
+2323:Merganser
+2324:Mergus
+2325:Mergus
+2326:Mergus
+2373:duck
+2374:duck
+2375:duck
+2376:duck
+2377:Eagle
+2392:eagle
+2412:domestic goose
+2413:goose
+2414:Graylag Goose
+2415:Graylag Goose
+2420:goose
+2421:goose
+2422:goose
+2423:goose
+2424:goose
+2425:goose
+2430:Gull
+2431:gull
+2432:gull
+2433:gull
+2436:turkey
+2437:turkey
+2438:turkey
+2439:turkey
+2440:turkey
+2441:turkey
+2442:turkey
+2443:turkey
+2468:Backyard bird
+2469:Backyard bird
+2470:Backyard bird
+2471:Backyard bird
+2472:Backyard bird
+2473:Backyard bird
+2474:Backyard bird
+2475:Backyard bird
+2476:Backyard bird
+2477:Backyard bird
+2478:Backyard bird
+2479:Backyard bird
+2480:Backyard bird
+2481:Backyard bird
+2482:Backyard bird
+2483:Backyard bird
+2484:Backyard bird
+2485:Backyard bird
+2486:Hawk
+2487:Backyard bird
+2498:hawk
+2499:vulture
+2500:vulture
+2501:vulture
+2502:vulture
+2503:vulture
+2504:vulture
+2505:vulture
+2506:vulture
+2507:vulture
+2508:vulture
+2511:crow
+2512:crow
+2514:grackle
+2517:grackle
+2518:grackle
+2523:turkey
+2526:duck
+2530:turkey
+2531:turkey
+2534:turkey
+2535:turkey
+2537:domestic goose
+2544:domestic goose
+2545:turkey
+2546:turkey
+2547:turkey
+2551:pelican
+2552:pelican
+2560:pheasant
+2561:pheasant
+2562:pheasant
+2566:turkey
+2567:turkey
+2568:turkey
+2569:turkey
+2570:domestic goose
+2576:turkey
+2577:turkey
+2588:turkey
+2589:domestic goose
+2591:turkey
+2592:turkey
+2593:turkey
+2594:turkey
+2597:turkey
+2601:turkey
+2602:turkey
+2603:turkey
+2604:turkey
+2605:domestic goose
+2607:turkey
+2608:turkey
+2609:turkey
+2610:turkey
+2611:turkey
+2612:turkey
+2613:turkey
+2614:turkey
+2617:turkey
+2618:turkey
+2619:turkey
+2620:turkey
+2624:turkey
+2625:turkey
+2626:turkey
+2627:turkey
+2628:turkey
+2629:turkey
+2630:turkey
+2631:turkey
+2632:guinea fowl
+2634:turkey
+2635:turkey
+2636:turkey
+2637:turkey
+2638:turkey
+2639:turkey
+2640:turkey
+2641:turkey
+2644:turkey
+2645:turkey
+2649:turkey
+2650:turkey
+2652:domestic goose
+2663:turkey
+2664:turkey
+2665:turkey
+2666:turkey
+2669:turkey
+2670:turkey
+2671:turkey
+2672:turkey
+2674:guinea fowl
+2677:turkey
+2681:guinea fowl
+2682:domestic goose
+2685:swan
+2686:turkey
+2687:turkey
+2688:turkey
+2690:peacock
+2691:turkey
+2698:turkey
+2699:turkey
+2700:turkey
+2701:turkey
+2702:turkey
+2703:turkey
+2704:turkey
+2707:turkey
+2708:turkey
+2709:turkey
+2714:turkey
+2761:cormorant
+2763:gull
+2769:hawk
+2771:magpie
+2802:crow
+2841:magpie
+2856:turkey
+2857:duck
+2858:duck
+2861:turkey
+2862:turkey
+2865:turkey
+2875:duck
+2878:duck
+2883:turkey
+2884:turkey
+2889:duck
+2890:duck
+2892:duck
+2893:duck
+2894:goose
+2909:turkey
+2910:goose
+2912:turkey
+2913:turkey
+2914:turkey
+2915:duck
+2916:duck
+2923:turkey
+2924:turkey
+2925:turkey
+2926:turkey
+2927:turkey
+2928:turkey
+2929:turkey
+2930:turkey
+2931:turkey
+2932:turkey
+2933:turkey
+2934:turkey
+2935:turkey
+2936:turkey
+2937:turkey
+2938:turkey
+2941:guinea fowl
+2949:quail
+2953:turkey
+2954:turkey
+2955:turkey
+2961:turkey
+2969:turkey
+2970:turkey
+2971:turkey
+2972:turkey
+2973:turkey
+2975:domestic goose
+2979:turkey
+2981:pheasant
+2982:turkey
+2983:turkey
+2987:turkey
+2988:turkey
+2989:turkey
+2990:turkey
+2993:turkey
+2997:guinea fowl
+2998:turkey
+3002:Catalina macaw
+3003:Amazon parrot
+3004:turkey
+3005:turkey
+3006:turkey
+3009:turkey
+3010:turkey
+3014:turkey
+3015:turkey
+3016:turkey
+3021:turkey
+3022:turkey
+3026:turkey
+3027:guinea fowl
+3029:goose
+3030:guinea fowl
+3034:turkey
+3035:turkey
+3036:turkey
+3037:turkey
+3038:turkey
+3039:turkey
+3040:turkey
+3042:turkey
+3043:turkey
+3044:turkey
+3045:turkey
+3046:turkey
+3047:turkey
+3048:turkey
+3049:turkey
+3050:turkey
+3051:turkey
+3052:turkey
+3053:turkey
+3054:turkey
+3055:turkey
+3056:turkey
+3057:turkey
+3058:turkey
+3059:turkey
+3060:turkey
+3061:turkey
+3062:turkey
+3063:turkey
+3064:turkey
+3065:turkey
+3066:turkey
+3067:turkey
+3068:turkey
+3069:turkey
+3070:turkey
+3071:turkey
+3072:turkey
+3073:turkey
+3074:turkey
+3075:pheasant
+3076:pheasant
+3077:turkey
+3078:turkey
+3079:turkey
+3080:turkey
+3081:turkey
+3082:turkey
+3083:turkey
+3084:turkey
+3085:turkey
+3087:pheasant
+3088:turkey
+3089:turkey
+3090:turkey
+3091:turkey
+3092:turkey
+3093:turkey
+3094:turkey
+3095:turkey
+3125:duck
+3161:duck
+3162:duck
+3163:duck
+3167:eagle
+3168:eagle
+3180:pigeon
+3182:turkey

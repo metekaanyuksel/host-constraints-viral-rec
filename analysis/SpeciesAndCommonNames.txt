@@ -1,0 +1,143 @@
+African goose/Anser cygnoides - poultry
+American Black Duck/Anas rubripes
+American blue-winged teal/Spatula discors
+American Buff goose/Anser anser - poultry
+American Crow/Corvus brachyrhynchos
+American Green-winged Teal/Anas carolinensis
+American Pelican/Pelecanus erythrorhynchos
+American raven/Corvus corax
+American White Pelican/Pelecanus erythrorhynchos
+American Wigeon/Mareca americana
+American_Crow/Corvus brachyrhynchos
+american_white_pelican/Pelecanus erythrorhynchos
+American_Wigeon/Mareca americana
+Baikal Teal/Anas formosa
+Bald Eagle/Haliaeetus leucocephalus
+Bald_Eagle/Haliaeetus leucocephalus
+barn owl/Tyto alba
+Barn_Owl/Tyto alba
+Barred Owl/Strix varia
+Barred_Owl/Strix varia
+Barrow_s_Goldeneye/Bucephala islandica
+Black Swift/Cypseloides niger
+Black Vulture/Coragyps atratus
+Black-Billed Magpie/Pica hudsonia
+black-legged kittiwake/Rissa tridactyla
+blackbird/Turdus merula
+Black_Vulture/Coragyps atratus
+Blue Winged teal/Spatula discors
+Blue-winged Teal/Spatula discors
+Broiler Chicken/Gallus gallus - poultry
+Brown Pelican/Pelecanus occidentalis
+cackling goose/Branta hutchinsii
+Cackling_Goose/Branta hutchinsii
+Canada Goose/Branta canadensis
+Canada_Goose/Branta canadensis
+cape teal/Anas capensis
+Cascade duck/Anas platyrhynchos - poultry
+Caspian tern/Hydroprogne caspia
+Chicken/Gallus gallus - poultry
+Chinese ringneck pheasant/Phasianus colchicus
+common eider/Somateria mollissima
+common eiders/Somateria mollissima
+Common Goldeneye/Bucephala clangula
+common grackle/Quiscalus quiscula
+Common Loon/Gavia immer
+Common Raven/Corvus corax
+common tern/Sterna hirundo
+Cooper's Hawk/Accipiter cooperii
+Cooper's s hawk/Accipiter cooperii
+Cooper'ss hawk/Accipiter cooperii
+coopers_hawk/Accipiter cooperii
+Cooper_s_Hawk/Accipiter cooperii
+crested jay/Platylophus galericulatus
+domestic duck/Anas platyrhynchos - poultry
+double-crested cormorant/Nannopterum auritum
+Dunlin/Calidris alpina
+eared grebe/Podiceps nigricollis
+Egyptian goose/Alopochen aegyptiaca
+Embden goose/Anser anser - poultry
+emu/Dromaius novaehollandiae
+Fancy chicken/Gallus gallus - poultry
+Fish Crow/Corvus ossifragus
+Franklin's Gull/Leucophaeus pipixcan
+Gadwall/Mareca strepera
+gadwall duck/Mareca strepera
+glaucous gull/Larus hyperboreus
+glaucous-winged_gull/Larus glaucescens
+Glaucous_Winged_Gull/Larus glaucescens
+great black-backed gull/Larus marinus
+Great Blue Heron/Ardea herodias
+Great Horned Owl/Bubo virginianus
+great-tailed grackle/Quiscalus mexicanus
+Greater White-fronted Goose/Anser albifrons
+Great_Blue_Heron/Ardea herodias
+Great_Horned_Owl/Bubo virginianus
+green winged teal/Anas carolinensis
+Green-winged Teal/Anas carolinensis
+green-winged_teal/Anas carolinensis
+Green_Winged_Teal/Anas carolinensis
+gyrfalcon/Falco rusticolus
+Herring Gull/Larus argentatus
+Hooded Merganser/Lophodytes cucullatus
+Indian Runner duck/Anas platyrhynchos - poultry
+king vulture/Sarcoramphus papa
+Lady Amherst's pheasant/Chrysolophus amherstiae
+layer_chicken/Gallus gallus - poultry
+Lesser Scaup/Aythya affinis
+lesser snow goose/Anser caerulescens
+Lesser Snow Goose Blue/Anser caerulescens
+Lesser Snow Goose White/Anser caerulescens
+Lesser_Snow_Goose/Anser caerulescens
+Long_Eared_Owl/Asio otus
+Mallard/Anas platyrhynchos
+mallard duck/Anas platyrhynchos
+manx shearwater/Puffinus puffinus
+Muscovy Duck/Cairina moschata
+Mute Swan/Cygnus olor
+neotropic cormorant/Nannopterum brasilianum
+northern gannet/Morus bassanus
+Northern Pintail/Anas acuta
+Northern Shoveler/Spatula clypeata
+northern_shoveler/Spatula clypeata
+northwestern_crow/Corvus brachyrhynchos
+osprey/Pandion haliaetus
+Pekin duck/Anas platyrhynchos - poultry
+Peregrine Falcon/Falco peregrinus
+Peregrine_Falcon/Falco peregrinus
+pintail/Anas acuta
+Red tailed hawk/Buteo jamaicensis
+red-breasted_merganser/Mergus serrator
+Red-shouldered Hawk/Buteo lineatus
+Red-tailed Hawk/Buteo jamaicensis
+redhead duck/Aythya americana
+Red_Tailed_Hawk/Buteo jamaicensis
+Ring-billed Gull/Larus delawarensis
+Ring-necked Duck/Aythya collaris
+Ring-necked Pheasant/Phasianus colchicus
+Ross's Goose/Anser rossii
+rough-legged_hawk/Buteo lagopus
+Royal Tern/Thalasseus maximus
+RT-Hawk/Buteo jamaicensis
+Ruddy turnstone/Arenaria interpres
+Sanderling/Calidris alba
+Sandhill Crane/Antigone canadensis
+Sebastopol goose/Anser anser - poultry
+Sharp-shinned Hawk/Accipiter striatus
+silkie chicken/Gallus gallus - poultry
+silver pheasant/Lophura nycthemera
+Snow Goose/Anser caerulescens
+snowy egret/Egretta thula
+Snowy Owl/Bubo scandiacus
+Snow_Goose/Anser caerulescens
+Swainson's hawk/Buteo swainsoni
+Trumpeter Swan/Cygnus buccinator
+Trumpeter_Swan/Cygnus buccinator
+Tundra Swan/Cygnus columbianus
+Turkey Vulture/Cathartes aura
+western gull/Larus occidentalis
+western sandpiper/Calidris mauri
+Western screech owl/Megascops kennicottii
+Wild turkey/Meleagris gallopavo
+Wood Duck/Aix sponsa
+Wood_Duck/Aix sponsa

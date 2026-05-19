@@ -1,0 +1,3183 @@
+A/Peregrine Falcon/Missouri/USDA-012338-003/2022
+A/Peregrine Falcon/Nebraska/USDA-012111-001/2022
+A/falcon/Costa_Rica/INC-0001-D0377-23/2023
+A/peregrine falcon/Massachusetts/22-010671-009-original/2022
+A/greater white-fronted goose/Louisiana/W23-857A/2023
+A/greater white-fronted goose/Louisiana/W23-857B/2023
+A/snow goose/Kansas/W23-930A/2023
+A/snow goose/Kansas/W23-930C/2023
+A/snow goose/Kansas/W23-930E/2023
+A/snow goose/Kansas/W23-949C/2023
+A/snow goose/Tennessee/W23-940/2023
+A/Ross's goose/Kansas/W23-930F/2023
+A/Ross's goose/Kansas/W23-930G/2023
+A/Ross's goose/Kansas/W23-930J/2023
+A/Ross's goose/Kansas/W23-949A/2023
+A/Canada goose/Louisiana/W23-902/2023
+A/Snow Goose/Kansas/USDA-008980-003/2022
+A/Snow Goose/North Dakota/USDA-011037-002/2022
+A/Snow Goose/North Dakota/USDA-011037-003/2022
+A/Snow Goose/North Dakota/USDA-011039-002/2022
+A/Snow Goose/North Dakota/USDA-011039-003/2022
+A/Snow Goose/North Dakota/USDA-011039-004/2022
+A/Snow Goose/North Dakota/USDA-011039-005/2022
+A/Snow Goose/North Dakota/USDA-011040-001/2022
+A/Snow Goose/North Dakota/USDA-011040-005/2022
+A/Snow Goose/North Dakota/USDA-011563-003/2022
+A/Snow Goose/North Dakota/USDA-011578-007/2022
+A/Snow Goose/Kansas/USDA-007919-002/2022
+A/Snow Goose/North Dakota/USDA-011563-004/2022
+A/Snow Goose/Kansas/USDA-007919-003/2022
+A/Snow Goose/North Dakota/USDA-011566-001/2022
+A/Snow Goose/South Dakota/USDA-009478-019/2022
+A/Snow Goose/North Dakota/USDA-011566-002/2022
+A/Snow Goose/Kansas/USDA-007919-004/2022
+A/Snow Goose/South Dakota/USDA-009478-020/2022
+A/Snow Goose/South Dakota/USDA-008874-001/2022
+A/Snow Goose/North Dakota/USDA-011569-002/2022
+A/Snow Goose/South Dakota/USDA-010375-005/2022
+A/Snow Goose/North Dakota/USDA-012770-002/2022
+A/Snow Goose/North Dakota/USDA-011578-002/2022
+A/Snow Goose/South Dakota/USDA-010375-007/2022
+A/Snow Goose/North Dakota/USDA-013138-001/2022
+A/Snow Goose/North Dakota/USDA-011578-004/2022
+A/Snow Goose/North Dakota/USDA-011578-005/2022
+A/Snow Goose/North Dakota/USDA-013148-002/2022
+A/Snow Goose/North Dakota/USDA-011578-006/2022
+A/Snow Goose/North Dakota/USDA-013148-003/2022
+A/Snow Goose/South Dakota/USDA-009478-010/2022
+A/Snow Goose/South Dakota/USDA-007946-001/2022
+A/Snow Goose/South Dakota/USDA-009478-011/2022
+A/Snow Goose/South Dakota/USDA-007946-002/2022
+A/Snow Goose/South Dakota/USDA-009478-012/2022
+A/Snow Goose/South Dakota/USDA-008383-001/2022
+A/Snow Goose/South Dakota/USDA-008383-004/2022
+A/Snow Goose/South Dakota/USDA-009478-001/2022
+A/Snow Goose/North Dakota/USDA-011578-010/2022
+A/Snow Goose/South Dakota/USDA-009478-002/2022
+A/Snow Goose/North Dakota/USDA-011037-001/2022
+A/Snow Goose/South Dakota/USDA-009478-003/2022
+A/Snow Goose/Missouri/USDA-006328-015/2022
+A/Snow Goose/North Dakota/USDA-011036-004/2022
+A/Snow Goose/South Dakota/USDA-009478-004/2022
+A/Snow Goose/Missouri/USDA-006328-022/2022
+A/Snow Goose/North Dakota/USDA-011036-003/2022
+A/Snow Goose/South Dakota/USDA-009478-005/2022
+A/Snow Goose/Missouri/USDA-006328-032/2022
+A/Snow Goose/New York/USDA-008835-002/2022
+A/Snow Goose/South Dakota/USDA-009478-006/2022
+A/Snow Goose/Missouri/USDA-006805-001/2022
+A/Snow Goose/Missouri/USDA-011404-001/2022
+A/Snow Goose/South Dakota/USDA-009478-007/2022
+A/Snow Goose/Missouri/USDA-007698-001/2022
+A/Snow Goose/Missouri/USDA-012338-004/2022
+A/Snow Goose/South Dakota/USDA-009478-008/2022
+A/Snow Goose/Missouri/USDA-007698-002/2022
+A/Snow Goose/Missouri/USDA-012338-005/2022
+A/Snow Goose/South Dakota/USDA-009478-014/2022
+A/Snow Goose/South Dakota/USDA-009478-009/2022
+A/Snow Goose/North Dakota/USDA-009481-005/2022
+A/Snow Goose/Missouri/USDA-012338-015/2022
+A/Snow Goose/North Dakota/USDA-011578-011/2022
+A/Snow Goose/North Dakota/USDA-009481-007/2022
+A/Snow Goose/Montana/USDA-011287-001/2022
+A/Snow Goose/North Dakota/USDA-011578-008/2022
+A/Snow Goose/North Dakota/USDA-011036-002/2022
+A/Snow Goose/Montana/USDA-012013-002/2022
+A/Snow Goose/North Dakota/USDA-011033-003/2022
+A/Snow Goose/Nebraska/USDA-009724-002/2022
+A/Snow Goose/North Dakota/USDA-010663-006/2022
+A/Snow Goose/New Hampshire/USDA-007420-001/2022
+A/Snow Goose/North Dakota/USDA-010663-007/2022
+A/Snow Goose/New York/USDA-008835-004/2022
+A/Snow Goose/North Dakota/USDA-010663-008/2022
+A/goose/Ohio/OH22-21298/2022
+A/goose/Virginia/W22-773/2022
+A/domestic goose/Michigan/22-008890-004-original/2022
+A/Snow Goose/SK/FAV-0216-06/2022
+A/Snow Goose/SK/FAV-0216-02/2022
+A/Snow Goose/SK/FAV-0216-01/2022
+A/snow goose/Kansas/W22-174B/2022
+A/lesser snow goose/North Dakota/ND-10/2022
+A/snow goose/Kansas/W22-260/2022
+A/snow goose/Kansas/W22-199F/2022
+A/snow goose/Kansas/W22-199D/2022
+A/Ross's goose/North Dakota/N22-08/2022
+A/guinea fowl/Wisconsin/22-013061-003-original/2022
+A/gull/Maine/22-022526-005-original/2022
+A/great black-backed gull/Massachusetts/22-010671-007-original/2022
+A/great black-backed gull/Massachusetts/22-025071-003-original/2022
+A/great black-backed gull/Massachusetts/22-022527-005-original/2022
+A/great black-backed gull/Massachusetts/22-022527-002-original/2022
+A/great black-backed gull/Maine/22-022526-015-original/2022
+A/great black-backed gull/Maine/22-022526-014-original/2022
+A/great black-backed gull/Maine/22-022526-007-original/2022
+A/great black-backed gull/Massachusetts/22-016611-008-original/2022
+A/great black-backed gull/Massachusetts/22-016611-005-original/2022
+A/Franklin's Gull/AB/FAV-0505-51/2022
+A/common tern/Maine/22-025070-002-original/2022
+A/common tern/Maine/22-022526-010-original/2022
+A/common tern/Maine/W22-480B/2022
+A/common tern/Maine/W22-480A/2022
+A/emu/NL/FAV-0035-12/2021
+A/Pheasant/New York/USDA-008760-010/2022
+A/Pheasant/South Dakota/USDA-011098-001/2022
+A/Pheasant/Texas/USDA-009984-001/2022
+A/Pheasant/Texas/USDA-010008-001/2022
+A/Pheasant/Texas/USDA-010008-002/2022
+A/Lady Amherst's pheasant/Wisconsin/22-013061-005-original/2022
+A/pheasant/New York/22-009066-001-original/2022
+A/pheasant/New York/22-008760-008-original/2022
+A/trumpeter swan/Kansas/W23-928/2023
+A/Mute Swan/Michigan/USDA-011517-011/2022
+A/Mute Swan/Wisconsin/USDA-011023-001/2022
+A/Tundra Swan/New York/USDA-010034-001/2022
+A/Swan/Nebraska/USDA-008227-001/2022
+A/Tundra Swan/Wisconsin/USDA-011824-001/2022
+A/Trumpeter Swan/Michigan/USDA-009684-001/2022
+A/swan/Ohio/OH22-22368-2/2022
+A/turkey/Indiana/USDA-006261-002/2022
+A/turkey/Indiana/USDA-004688-002/2022
+A/turkey/Indiana/USDA-003707-003/2022
+A/turkey/Indiana/USDA-004688-003/2022
+A/turkey/Indiana/USDA-004688-006/2022
+A/turkey/Indiana/USDA-005289-001/2022
+A/turkey/Indiana/USDA-005328-001/2022
+A/turkey/Indiana/USDA-005696-001/2022
+A/turkey/Indiana/USDA-005696-002/2022
+A/turkey/Indiana/USDA-005696-003/2022
+A/turkey/Ohio/OH22-21172-1/2022
+A/Turkey/SK/FAV-0266/2022
+A/turkey/South Dakota/22-009023-002-original/2022
+A/turkey/South Dakota/22-009023-001-original/2022
+A/turkey/Michigan/22-008890-007-original/2022
+A/turkey/South Dakota/22-008866-002-original/2022
+A/turkey/South Dakota/22-008866-001-original/2022
+A/turkey/Iowa/22-008862-002-original/2022
+A/turkey/South Dakota/22-008705-002-original/2022
+A/turkey/South Dakota/22-008705-001-original/2022
+A/turkey/South Dakota/22-008702-002-original/2022
+A/turkey/South Dakota/22-008702-001-original/2022
+A/turkey/South Dakota/22-008485-002-original/2022
+A/turkey/South Dakota/22-008485-001-original/2022
+A/turkey/South Dakota/22-008483-001-original/2022
+A/turkey/South Dakota/22-008479-002-original/2022
+A/turkey/South Dakota/22-008479-001-original/2022
+A/turkey/Maine/22-008367-002-original/2022
+A/turkey/South Dakota/22-008242-002-original/2022
+A/turkey/South Dakota/22-008242-001-original/2022
+A/turkey/South Dakota/22-008239-002-original/2022
+A/turkey/South Dakota/22-008239-001-original/2022
+A/Sanderling/Massachusetts/USDA-007696-001/2022
+A/Red-tailed Hawk/Minnesota/USDA-010027-003/2022
+A/Sanderling/Massachusetts/USDA-007696-002/2022
+A/Pelican/Missouri/USDA-012338-019/2022
+A/Red-tailed Hawk/Minnesota/USDA-011871-001/2022
+A/Sanderling/Massachusetts/USDA-007696-003/2022
+A/Red-tailed Hawk/Minnesota/USDA-011871-004/2022
+A/Red-tailed Hawk/Minnesota/USDA-011871-013/2022
+A/Red-tailed Hawk/Minnesota/USDA-012030-001/2022
+A/Red-tailed Hawk/Minnesota/USDA-012031-001/2022
+A/Red-shouldered Hawk/Delaware/USDA-004621-001/2022
+A/Owl/Texas/USDA-012996-001/2022
+A/Red-tailed Hawk/Minnesota/USDA-012668-002/2022
+A/Owl/Wyoming/USDA-013181-001/2022
+A/Red-tailed Hawk/Minnesota/USDA-012668-006/2022
+A/Parrot/Michigan/USDA-010848-002/2022
+A/Red-tailed Hawk/Minnesota/USDA-012668-015/2022
+A/Red-tailed Hawk/Kansas/USDA-008980-002/2022
+A/Red-tailed Hawk/Minnesota/USDA-012931-004/2022
+A/Red-tailed Hawk/Massachusetts/USDA-007696-009/2022
+A/Red-tailed Hawk/Missouri/USDA-012338-024/2022
+A/Red-tailed Hawk/Michigan/USDA-011517-008/2022
+A/Red-tailed Hawk/New York/USDA-010488-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013147-001/2022
+A/Red-tailed Hawk/New York/USDA-011864-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-011568-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-010664-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-011568-002/2022
+A/Red-tailed Hawk/North Dakota/USDA-011038-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013130-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013135-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013136-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013140-005/2022
+A/Red-tailed Hawk/North Dakota/USDA-013143-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-013146-001/2022
+A/Red-tailed Hawk/South Dakota/USDA-009041-001/2022
+A/Snowy Owl/Michigan/USDA-008506-001/2022
+A/Red-tailed Hawk/Michigan/USDA-012854-001/2022
+A/Snowy Owl/Michigan/USDA-008506-002/2022
+A/Red-tailed Hawk/Wisconsin/USDA-009411-001/2022
+A/Snowy Owl/Michigan/USDA-012056-004/2022
+A/Red-tailed Hawk/Wisconsin/USDA-010924-001/2022
+A/Snowy Owl/Michigan/USDA-012854-006/2022
+A/Red-tailed Hawk/Wisconsin/USDA-011825-001/2022
+A/Snowy Owl/New York/USDA-008969-001/2022
+A/Snowy Owl/North Dakota/USDA-010240-001/2022
+A/Snowy Owl/Wisconsin/USDA-010236-001/2022
+A/turkey Vulture/New York/USDA-011863-001/2022
+A/turkey Vulture/North Dakota/USDA-013134-001/2022
+A/turkey Vulture/North Dakota/USDA-013144-001/2022
+A/turkey Vulture/North Dakota/USDA-013149-001/2022
+A/turkey Vulture/Vermont/USDA-011552-001/2022
+A/black vulture/Georgia/CEIRR-569/2022
+A/black vulture/Georgia/W22-406/2022
+A/black vulture/Georgia/W22-487/2022
+A/silver pheasant/Ohio/OH22-20552/2022
+A/blue-winged teal/Minnesota/AV22-680/2022
+A/black vulture/Louisiana/W23-118/2023
+A/blue-winged teal/Minnesota/UGAI22-3611/2022
+A/black vulture/Georgia/W22-1056A/2022
+A/blue-winged teal/Texas/UGAI22-2961/2022
+A/blue-winged teal/Texas/UGAI22-3190/2022
+A/blue-winged teal/Texas/UGAI22-3226/2022
+A/black vulture/Georgia/W22-972A/2022
+A/black vulture/Louisiana/W23-119/2023
+A/black vulture/North Carolina/W22-1079C/2022
+A/blue-winged teal/Minnesota/AV22-675/2022
+A/blue-winged teal/Texas/UGAI22-3189/2022
+A/blue-winged teal/Texas/UGAI22-3250/2022
+A/blue-winged teal/Minnesota/UGAI22-3620/2022
+A/blue-winged teal/Texas/UGAI22-3268/2022
+A/black vulture/Georgia/W22-933C/2022
+A/blue-winged teal/Texas/UGAI22-2966/2022
+A/red-tailed hawk/Kentucky/W23-143/2022
+A/blue-winged teal/Minnesota/AV22-690/2022
+A/black vulture/South Carolina/W22-1080A/2022
+A/black vulture/Georgia/W22-969B/2022
+A/Great Horned Owl/AB/FAV-0505-30/2022
+A/black vulture/Georgia/W23-823/2022
+A/black vulture/Tennessee/W23-890A/2023
+A/black vulture/Tennessee/W23-890B/2023
+A/black vulture/Tennessee/W23-939A/2023
+A/black vulture/Tennessee/W23-939B/2023
+A/blackbird/Texas/24-008357-001-original/2024
+A/common grackle/Texas/24-008356-003-original/2024
+A/common grackle/Texas/24-008356-001-original/2024
+A/blackbird/Texas/24-008354-001-original/2024
+A/peregrine falcon/California/24-005915-001-original/2024
+A/Canada goose/Wyoming/24-003692-001-original/2024
+A/domestic duck/Oregon/23-037049-001-original/2023
+A/Pekin duck/California/23-037131-002-original/2023
+A/Pekin duck/California/23-037131-001-original/2023
+A/turkey/Minnesota/23-037134-002-original/2023
+A/turkey/Minnesota/23-037134-001-original/2023
+A/tundra swan/Minnesota/23-037501-001-original/2023
+A/pheasant/Colorado/23-037672-002-original/2023
+A/chicken/California/23-037680-002-original/2023
+A/chicken/California/23-037680-001-original/2023
+A/domestic goose/California/23-037681-002-original/2023
+A/domestic duck/California/23-037681-001-original/2023
+A/turkey/Ohio/23-037782-002-original/2023
+A/turkey/Ohio/23-037782-001-original/2023
+A/chicken/Michigan/23-037817-001-original/2023
+A/chicken/Idaho/23-037837-001-original/2023
+A/domestic goose/California/23-037845-006-original/2023
+A/domestic duck/California/23-037845-002-original/2023
+A/chicken/California/23-037848-002-original/2023
+A/chicken/California/23-037848-001-original/2023
+A/caspian tern/Washington/23-024996-001-original/2023
+A/caspian tern/Washington/23-025001-004-original/2023
+A/glaucous gull/Washington/23-025001-003-original/2023
+A/glaucous gull/Washington/23-025001-002-original/2023
+A/caspian tern/Washington/23-025001-001-original/2023
+A/manx shearwater/Alaska/23-025002-003-original/2023
+A/glaucous gull/Alaska/23-025003-001-original/2023
+A/turkey/South Dakota/23-031731-002-original/2023
+A/turkey/South Dakota/23-031731-001-original/2023
+A/turkey/Minnesota/23-031729-002-original/2023
+A/turkey/Minnesota/23-031729-001-original/2023
+A/domestic goose/Montana/23-031652-002-original/2023
+A/sharp-shinned hawk/Iowa/23-031647-001-original/2023
+A/turkey/Minnesota/23-031508-003-original/2023
+A/turkey/Minnesota/23-031508-002-original/2023
+A/turkey/Minnesota/23-031508-001-original/2023
+A/Canada goose/Oregon/23-031492-001-original/2023
+A/Canada goose/Oregon/23-031491-001-original/2023
+A/turkey/Minnesota/23-031477-003-original/2023
+A/turkey/Minnesota/23-031477-002-original/2023
+A/turkey/Minnesota/23-031477-001-original/2023
+A/Muscovy duck/Washington/23-031346-002-original/2023
+A/turkey/Minnesota/23-031337-003-original/2023
+A/turkey/Minnesota/23-031337-002-original/2023
+A/turkey/Minnesota/23-031337-001-original/2023
+A/peregrine falcon/Minnesota/23-031335-001-original/2023
+A/turkey/South Dakota/23-031331-002-original/2023
+A/turkey/South Dakota/23-031331-001-original/2023
+A/turkey/South Dakota/23-031328-002-original/2023
+A/turkey/South Dakota/23-031328-001-original/2023
+A/turkey/Minnesota/23-031338-001-original/2023
+A/Caspian tern/Washington/23-025001-004-original/2023
+A/Caspian tern/Washington/23-025001-001-original/2023
+A/Caspian tern/Washington/23-024996-001-original/2023
+A/Caspian tern/Washington/23-023703-002-original/2023
+A/Caspian tern/Washington/23-023703-001-original/2023
+A/Caspian tern/Washington/23-021119-003-original/2023
+A/Caspian tern/Oregon/23-018836-003-original/2023
+A/Caspian tern/Oregon/23-018836-002-original/2023
+A/Caspian tern/Oregon/23-018836-001-original/2023
+A/Black_Vulture/Florida/22-012333-001/2022
+A/RT-Hawk/ON/FAV-0473-4/2022
+A/chicken/BC/AIVPHL-24/2022
+A/chicken/BC/AIVPHL-22/2022
+A/chicken/BC/AIVPHL-20/2022
+A/chicken/BC/AIVPHL-30/2022
+A/chicken/BC/AIVPHL-39/2022
+A/chicken/BC/AIVPHL-35/2022
+A/chicken/BC/AIVPHL-31/2022
+A/chicken/BC/AIVPHL-27/2022
+A/chicken/BC/AIVPHL-25/2022
+A/chicken/BC/AIVPHL-23/2022
+A/chicken/BC/AIVPHL-21/2022
+A/chicken/BC/AIVPHL-19/2022
+A/bald_eagle/BC/AIVPHL-17/2022
+A/snow_goose/BC/AIVPHL-14/2022
+A/snow_goose/BC/AIVPHL-13/2022
+A/bald_eagle/BC/AIVPHL-15/2022
+A/chicken/North Carolina/22-033524-001-original/2022
+A/peafowl/Florida/22-033621-001-original/2022
+A/chicken/Oklahoma/22-033558-001-original/2022
+A/chicken/Virginia/22-033680-002-original/2022
+A/African goose/New Jersey/22-033679-001-original/2022
+A/chicken/South Dakota/22-033852-001-original/2022
+A/turkey/Utah/22-033909-001-original/2022
+A/turkey/Minnesota/22-033929-001-original/2022
+A/chicken/Florida/22-033924-001-original/2022
+A/chicken/Florida/22-033923-001-original/2022
+A/domestic duck/Florida/22-033918-002-original/2022
+A/chicken/Florida/22-033918-001-original/2022
+A/chicken/Florida/22-034076-001-original/2022
+A/turkey/Minnesota/22-034260-001-original/2022
+A/chicken/Colorado/22-034082-001-original/2022
+A/turkey/Minnesota/22-034666-001-original/2022
+A/chicken/Iowa/22-034682-001-original/2022
+A/turkey/Pennsylvania/22-035424-001-original/2022
+A/chicken/Iowa/22-035567-003-original/2022
+A/chicken/Iowa/22-035569-001-original/2022
+A/chicken/Nebraska/22-037884-001-original/2022
+A/turkey/Pennsylvania/22-036115-004-original/2022
+A/turkey/Pennsylvania/22-036105-007-original/2022
+A/chicken/Washington/22-035749-001-original/2022
+A/mallard/Texas/22-035744-001-original/2022
+A/wild turkey/New York/22-034864-002-original/202
+A/chicken/Wisconsin/22-034812-002-original/2022
+A/turkey/Pennsylvania/22-035743-001-original/2022
+A/domestic duck/Iowa/22-035700-002-original/2022
+A/chicken/Iowa/22-035700-001-original/2022
+A/chicken/Arizona/22-035241-003-original/2022
+A/chicken/Massachussetts/22-035234-001-original/2022
+A/chicken/Massachussetts/22-035225-001-original/2022
+A/chicken/Oregon/22-035197-001-original/2022
+A/turkey/Pennsylvania/22-035178-001-original/2022
+A/guinea fowl/South Carolina/22-035153-002-original/2022
+A/chicken/South Carolina/22-035153-001-original/2022
+A/domestic goose/California/22-035144-003-original/2022
+A/chicken/California/22-035144-001-original/2022
+A/turkey/North Dakota/22-035070-002-original/2022
+A/chicken/North Dakota/22-035070-001-original/2022
+A/chicken/Arizona/22-035006-002-original/2022
+A/chicken/New Jersey/22-035003-009-original/2022
+A/chicken/Pennsylvania/22-034995-001-original/2022
+A/Muscovy duck/California/22-034335-001-original/2022
+A/turkey/Minnesota/22-034849-001-original/2022
+A/chicken/Oregon/22-034833-001-original/2022
+A/chicken/Oregon/22-030743-001-original/2022
+A/domestic goose/Kentucky/22-037028-001-original/2022
+A/chicken/Wyoming/22-035581-001-original/2022
+A/chicken/Wyoming/22-035580-001-original/2022
+A/chicken/Wyoming/22-035579-001-original/2022
+A/Pekin duck/California/22-036722-001-original/2022
+A/chicken/Florida/22-036555-001-original/2022
+A/turkey/Minnesota/22-036547-001-original/2022
+A/chicken/Tennessee/22-036544-002-original/2022
+A/chicken/New York/22-036304-007-original/2022
+A/Muscovy duck/New York/22-036304-003-original/2022
+A/domestic goose/Tennessee/22-036130-001-original/2022
+A/chicken/North Dakota/22-036126-001-original/2022
+A/pheasant/Michigan/22-036108-001-original/2022
+A/turkey/Florida/22-036768-001-original/2022
+A/chicken/Florida/22-036767-001-original/2022
+A/chicken/Florida/22-036965-001-original/2022
+A/chicken/North Carolina/22-037124-002-original/2022
+A/chicken/Wyoming/22-035578-001-original/2022
+A/chicken/New York/22-035476-001-original/2022
+A/chicken/New York/22-035475-001-original/2022
+A/Chinese ringneck pheasant/Wisconsin/22-035394-002-original/2022
+A/Chinese ringneck pheasant/Wisconsin/22-035394-001-original/2022
+A/chicken/Ohio/22-035584-001-original/2022
+A/turkey/South Dakota/22-037700-001-original/2022
+A/chicken/Oregon/22-037712-001-original/2022
+A/chicken/South Dakota/22-037701-001-original/2022
+A/turkey/Minnesota/22-037734-001-original/2022
+A/chicken/Florida/22-037745-001-original/2022
+A/chicken/Tennessee/22-037736-001-original/2022
+A/turkey/South Dakota/22-037930-001-original/2022
+A/turkey/South Dakota/22-037934-001-original/2022
+A/domestic goose/Kentucky/22-037359-002-original/2022
+A/turkey/South Dakota/22-037933-001-original/2022
+A/chicken/South Dakota/22-037931-001-original/2022
+A/chicken/Alaska/22-037940-001-original/2022
+A/domestic duck/North Carolina/22-037942-001-original/2022
+A/rhea/Arizona/22-037270-002-original/2022
+A/turkey/Missouri/22-038012-001-original/2022
+A/chicken/Iowa/22-035154-002-original/2022
+A/chicken/Nebraska/22-038149-001-original/2022
+A/chicken/Nebraska/22-038152-001-original/2022
+A/chicken/Maine/22-037360-002-original/2022
+A/domestic goose/Maine/22-037360-001-original/2022
+A/domestic goose/Kentucky/22-037359-001-original/2022
+A/turkey/South Dakota/22-037357-001-original/2022
+A/turkey/South Dakota/22-037527-001-original/2022
+A/chicken/Missouri/22-037522-001-original/2022
+A/duck/Alabama/22-038970-004-original/2022
+A/chicken/Alabama/22-038970-003-original/2022
+A/goose/Alabama/22-038970-002-original/2022
+A/chicken/Montana/22-013942-002-original/2022
+A/chicken/Montana/22-013942-001-original/2022
+A/goose/Oregon/22-013779-001-original/2022
+A/chicken/Wisconsin/22-013776-001-original/2022
+A/chicken/Washington/22-013763-003-original/2022
+A/chicken/Washington/22-013763-002-original/2022
+A/chicken/Minnesota/22-013752-001-original/2022
+A/turkey/Utah/22-013612-001-original/2022
+A/duck/Minnesota/22-013605-003-original/2022
+A/duck/Minnesota/22-013605-001-original/2022
+A/chicken/South Dakota/22-013554-001-original/2022
+A/turkey/South Dakota/22-013547-001-original/2022
+A/turkey/South Dakota/22-013454-002-original/2022
+A/turkey/South Dakota/22-013454-001-original/2022
+A/turkey/Wisconsin/22-013448-002-original/2022
+A/turkey/Wisconsin/22-013448-001-original/2022
+A/turkey/Wisconsin/22-013447-002-original/2022
+A/turkey/Wisconsin/22-013447-001-original/2022
+A/chicken/Wisconsin/22-013446-001-original/2022
+A/chicken/Wisconsin/22-013445-001-original/2022
+A/turkey/Minnesota/22-013413-003-original/2022
+A/turkey/Minnesota/22-013413-002-original/2022
+A/chicken/Minnesota/22-013412-002-original/2022
+A/chicken/Minnesota/22-013412-001-original/2022
+A/chicken/Illinois/22-013392-002-original/2022
+A/chicken/Illinois/22-013392-001-original/2022
+A/chicken/Wisconsin/22-013373-002-original/2022
+A/duck/Wisconsin/22-013373-001-original/2022
+A/duck/Pennsylvania/22-013368-002-original/2022
+A/chicken/Michigan/22-013224-001-original/2022
+A/chicken/Minnesota/22-013223-003-original/2022
+A/chicken/Minnesota/22-013223-001-original/2022
+A/goose/Minnesota/22-013222-005-original/2022
+A/goose/Minnesota/22-013222-004-original/2022
+A/chicken/Minnesota/22-013222-001-original/2022
+A/duck/Minnesota/22-013221-004-original/2022
+A/duck/Minnesota/22-013221-003-original/2022
+A/goose/Minnesota/22-013221-002-original/2022
+A/chicken/Oklahoma/22-013220-002-original/2022
+A/chicken/Oklahoma/22-013220-001-original/2022
+A/Pekin duck/Pennsylvania/22-013189-004-original/2022
+A/Pekin duck/Pennsylvania/22-013189-003-original/2022
+A/peacock/Wisconsin/22-013183-005-original/2022
+A/domestic duck/Wisconsin/22-013183-004-original/2022
+A/guinea fowl/Wisconsin/22-013183-003-original/2022
+A/turkey/Wisconsin/22-013183-002-original/2022
+A/chicken/Alaska/22-013107-002-original/2022
+A/chicken/Alaska/22-013107-001-original/2022
+A/chicken/Nebraska/22-013105-001-original/2022
+A/turkey/Minnesota/22-013084-002-original/2022
+A/turkey/Minnesota/22-013084-001-original/2022
+A/peacock/Wisconsin/22-013061-004-original/2022
+A/chicken/Colorado/22-013057-001-original/2022
+A/chicken/Montana/22-013056-002-original/2022
+A/duck/Montana/22-013055-006-original/2022
+A/duck/Montana/22-013055-005-original/2022
+A/chicken/Montana/22-013053-002-original/2022
+A/chicken/Montana/22-013053-001-original/2022
+A/chicken/Michigan/22-012977-001-original/2022
+A/turkey/Wisconsin/22-012974-002-original/2022
+A/turkey/Wisconsin/22-012974-001-original/2022
+A/turkey/Wisconsin/22-012973-001-original/2022
+A/chicken/Minnesota/22-012966-001-original/2022
+A/chicken/Indiana/22-012933-001-original/2022
+A/chicken/Minnesota/22-012932-002-original/2022
+A/chicken/Minnesota/22-012932-001-original/2022
+A/domestic duck/Michigan/22-012855-005-original/2022
+A/domestic goose/Michigan/22-012855-004-original/2022
+A/turkey/Michigan/22-012855-003-original/2022
+A/guinea fowl/Michigan/22-012855-002-original/2022
+A/chicken/Michigan/22-012855-001-original/2022
+A/chicken/Nebraska/22-012756-001-original/2022
+A/chicken/Pennsylvania/22-012742-002-original/2022
+A/chicken/Pennsylvania/22-012742-001-original/2022
+A/chicken/Kansas/22-012741-003-original/2022
+A/chicken/Pennsylvania/22-012578-004-original/2022
+A/chicken/Montana/22-012540-002-original/2022
+A/chicken/Montana/22-012540-001-original/2022
+A/chicken/North Dakota/22-012538-002-original/2022
+A/chicken/North Dakota/22-012538-001-original/2022
+A/chicken/Iowa/22-012510-002-original/2022
+A/domestic goose/Michigan/22-012454-002-original/2022
+A/domestic duck/Michigan/22-012454-001-original/2022
+A/chicken/Wisconsin/22-012376-003-original/2022
+A/duck/Wisconsin/22-012376-002-original/2022
+A/chicken/Wisconsin/22-012376-001-original/2022
+A/chicken/Utah/22-012375-001-original/2022
+A/turkey/Minnesota/22-012374-001-original/2022
+A/goose/Minnesota/22-012373-002-original/2022
+A/chicken/Minnesota/22-012373-001-original/2022
+A/chicken/Colorado/22-012308-002-original/2022
+A/chicken/Colorado/22-012308-001-original/2022
+A/turkey/Minnesota/22-012287-001-original/2022
+A/turkey/Minnesota/22-012286-002-original/2022
+A/turkey/Minnesota/22-012286-001-original/2022
+A/turkey/Minnesota/22-012285-002-original/2022
+A/turkey/Minnesota/22-012285-001-original/2022
+A/chicken/Pennsylvania/22-012248-003-original/2022
+A/chicken/Pennsylvania/22-012248-001-original/2022
+A/turkey/Minnesota/22-012126-003-original/2022
+A/turkey/Minnesota/22-012126-002-original/2022
+A/turkey/Minnesota/22-012125-002-original/2022
+A/turkey/Minnesota/22-012125-001-original/2022
+A/turkey/Minnesota/22-012123-001-original/2022
+A/chicken/North Dakota/22-012100-001-original/2022
+A/turkey/North Dakota/22-012099-002-original/2022
+A/turkey/North Dakota/22-012099-001-original/2022
+A/chicken/Pennsylvania/22-012092-005-original/2022
+A/chicken/Pennsylvania/22-012092-003-original/2022
+A/chicken/Pennsylvania/22-012091-001-original/2022
+A/Chicken/BC/FAV-0369-OS/2022
+A/turkey/South Dakota/22-009979-002-original/2022
+A/turkey/South Dakota/22-009979-001-original/2022
+A/turkey/North Dakota/22-009978-002-original/2022
+A/turkey/North Dakota/22-009978-001-original/2022
+A/turkey/Minnesota/22-009976-003-original/2022
+A/silkie chicken/Wisconsin/22-009934-002-original/2022
+A/chicken/Wyoming/22-009849-001-original/2022
+A/turkey/Missouri/22-009845-004-original/2022
+A/turkey/South Dakota/22-009841-001-original/2022
+A/turkey/North Dakota/22-009840-001-original/2022
+A/turkey/South Dakota/22-009839-001-original/2022
+A/turkey/Iowa/22-009825-005-original/2022
+A/turkey/Minnesota/22-009820-001-original/2022
+A/chicken/Minnesota/22-009735-001-original/2022
+A/goose/Illinois/22-009720-003-original/2022
+A/chicken/Illinois/22-009720-001-original/2022
+A/turkey/South Dakota/22-009688-001-original/2022
+A/chicken/North Dakota/22-009677-001-original/2022
+A/chicken/Maine/22-009605-002-original/2022
+A/turkey/Maine/22-009605-001-original/2022
+A/chicken/Wyoming/22-009599-001-original/2022
+A/turkey/North Carolina/22-009583-002-original/2022
+A/turkey/North Carolina/22-009583-001-original/2022
+A/turkey/Iowa/22-009550-001-original/2022
+A/turkey/South Dakota/22-009534-001-original/2022
+A/chicken/Ohio/22-009419-001-original/2022
+A/guinea fowl/Maine/22-009412-002-original/2022
+A/chicken/Maine/22-009412-001-original/2022
+A/Sebastopol goose/Massachusetts/22-009371-001-original/2022
+A/chicken/North Dakota/22-009337-002-original/2022
+A/domestic goose/North Dakota/22-009337-001-original/2022
+A/turkey/North Carolina/22-009332-002-original/2022
+A/turkey/North Carolina/22-009332-001-original/2022
+A/turkey/South Dakota/22-009330-002-original/2022
+A/turkey/South Dakota/22-009330-001-original/2022
+A/turkey/South Dakota/22-009329-002-original/2022
+A/turkey/South Dakota/22-009329-001-original/2022
+A/turkey/Minnesota/22-009313-002-original/2022
+A/turkey/South Dakota/22-009327-002-original/2022
+A/turkey/South Dakota/22-009327-001-original/2022
+A/chicken/Wyoming/22-009326-002-original/2022
+A/quail/New York/22-009324-009-original/2022
+A/American Buff goose/New York/22-009324-006-original/2022
+A/domestic duck/New York/22-009324-004-original/2022
+A/chicken/New York/22-009324-002-original/2022
+A/turkey/Minnesota/22-009314-002-original/2022
+A/turkey/Minnesota/22-009314-001-original/2022
+A/turkey/Minnesota/22-009313-001-original/2022
+A/chicken/Iowa/22-009287-002-original/2022
+A/chicken/Iowa/22-009287-001-original/2022
+A/turkey/Iowa/22-009286-002-original/2022
+A/turkey/Iowa/22-009286-001-original/2022
+A/turkey/Iowa/22-009227-001-original/2022
+A/turkey/South Dakota/22-009198-001-original/2022
+A/turkey/South Dakota/22-009196-002-original/2022
+A/turkey/South Dakota/22-009196-001-original/2022
+A/turkey/Minnesota/22-009195-003-original/2022
+A/turkey/Minnesota/22-009195-002-original/2022
+A/guinea fowl/South Dakota/22-009194-003-original/2022
+A/chicken/South Dakota/22-009194-002-original/2022
+A/duck/Missouri/22-009192-003-original/2022
+A/chicken/Missouri/22-009192-002-original/2022
+A/chicken/Nebraska/22-009190-002-original/2022
+A/domestic duck/Nebraska/22-009190-001-original/2022
+A/turkey/Minnesota/22-009182-003-original/2022
+A/turkey/Minnesota/22-009182-001-original/2022
+A/Embden goose/Minnesota/22-009181-003-original/2022
+A/chicken/Minnesota/22-009181-001-original/2022
+A/chicken/Iowa/22-009180-002-original/2022
+A/chicken/Iowa/22-009180-001-original/2022
+A/chicken/Maryland/22-008243-001-original/2022
+A/chicken/Iowa/22-008176-003-original/2022
+A/chicken/Kansas/22-008114-002-original/2022
+A/duck/Kansas/22-008114-001-original/2022
+A/chicken/Maine/22-008064-002-original/2022
+A/guinea fowl/Maine/22-008064-001-original/2022
+A/chicken/Delaware/22-008054-003-original/2022
+A/chicken/Delaware/22-008054-002-original/2022
+A/turkey/New Hampshire/22-007886-001-original/2022
+A/waterfowl/Nebraska/22-007805-002-original/2022
+A/chicken/Nebraska/22-007805-001-original/2022
+A/chicken/Missouri/22-007677-002-original/2022
+A/chicken/Missouri/22-007677-001-original/2022
+A/chicken/Maine/22-007582-001-original/2022
+A/chicken/Wisconsin/22-007545-002-original/2022
+A/chicken/Wisconsin/22-007545-001-original/2022
+A/turkey/South Dakota/22-007534-002-original/2022
+A/turkey/South Dakota/22-007534-001-original/2022
+A/chicken/Maine/22-007410-002-original/2022
+A/turkey/Maine/22-007410-001-original/2022
+A/poultry/Kansas/22-007391-002-original/2022
+A/poultry/Kansas/22-007391-001-original/2022
+A/guinea fowl/Illinois/22-007382-001-original/2022
+A/chicken/Iowa/22-007376-002-original/2022
+A/chicken/Iowa/22-007376-001-original/2022
+A/chicken/Maryland/22-007273-002-original/2022
+A/chicken/Maryland/22-007273-001-original/2022
+A/turkey/Missouri/22-007087-002-original/2022
+A/turkey/Missouri/22-007087-001-original/2022
+A/chicken/Maryland/22-007086-001-original/2022
+A/chicken/Maryland/22-006948-001-original/2022
+A/chicken/Delaware/22-006945-002-original/2022
+A/chicken/Delaware/22-006945-001-original/2022
+A/turkey/Missouri/22-006944-002-original/2022
+A/turkey/Iowa/22-006795-002-original/2022
+A/turkey/Iowa/22-006795-001-original/2022
+A/turkey/South Dakota/22-006792-002-original/2022
+A/turkey/South Dakota/22-006792-001-original/2022
+A/chicken/Missouri/22-006639-001-original/2022
+A/chicken/Maryland/22-006578-002-original/2022
+A/chicken/Maryland/22-006578-001-original/2022
+A/American wigeon/North Carolina/AH0182954/2022
+A/northern shoveler/North Carolina/AH0182913/2022
+A/gadwall/North Carolina/AH0182894/2022
+A/northern pintail/North Carolina/AH0182892/2022
+A/mallard/North Carolina/AH0182886/2022
+A/American wigeon/North Carolina/AH0182517/2022
+A/Chicken/BC/AIVPHL-151/2022
+A/chicken/Ohio/OH22-26275-3/2022
+A/chicken/Ohio/OH22-7075/2022
+A/chicken/Ohio/OH22-26275-2/2022
+A/chicken/Ohio/OH22-26275-1/2022
+A/chicken/Ohio/OH22-21172-2/2022
+A/chicken/Ohio/OH22-20542-2/2022
+A/chicken/Ohio/OH22-20542-1/2022
+A/chicken/Wyoming/22-009599-002-original/2022
+A/chicken/Nebraska/22-009006-001-original/2022
+A/chicken/Michigan/22-008890-006-original/2022
+A/chicken/South Dakota/22-008704-002-original/2022
+A/chicken/South Dakota/22-008704-001-original/2022
+A/chicken/Maine/22-008540-001-original/2022
+A/chicken/Nebraska/22-008467-001-original/2022
+A/chicken/Iowa/22-008373-002-original/2022
+A/chicken/Iowa/22-008373-001-original/2022
+A/chicken/Maine/22-008367-001-original/2022
+A/chicken/Maine/22-008366-001-original/2022
+A/chicken/Kansas/22-008259-002-original/2022
+A/chicken/Kansas/22-008259-001-original/2022
+A/Broiler Chicken/BC/FAV-0228/2022 (H5N1)
+A threat from both sides: Multiple introductions of genetically distinct H5 HPAI viruses into Canada via both East Asia-Australasia/Pacific and Atlantic flyways
+A/wood duck/North Carolina/W24-026/2024
+A/hooded merganser/South Carolina/W24-028/2024
+A/muscovy duck/Georgia/W23-823A/2022
+A/Ring-necked Duck/Michigan/USDA-009361-006/2022
+A/Northern Pintail/North Carolina/USDA-001330-008/2022
+A/Redhead/New York/USDA-008835-006/2022
+A/Northern Shoveler/Delaware/USDA-003933-001/2022
+A/Northern Shoveler/North Carolina/USDA-001330-016/2022
+A/redhead duck/Minnesota/CEIRR-4003/2022
+A/american wigeon/Tennessee/CEIRR-301/2022
+A/mallard duck/Tennessee/CEIRR-309/2022
+A/mallard duck/Tennessee/CEIRR-307/2022
+A/mallard duck/Tennessee/CEIRR-303/2022
+A/mallard duck/Tennessee/CEIRR-293/2022
+A/mallard duck/Tennessee/CEIRR-291/2022
+A/redhead duck/Minnesota/CEIRR-4017/2022
+A/mallard duck/Tennessee/CEIRR-290/2022
+A/mallard duck/Tennessee/CEIRR-288/2022
+A/mallard duck/Tennessee/CEIRR-287/2022
+A/mallard duck/Tennessee/CEIRR-282/2022
+A/mallard duck/Tennessee/CEIRR-278/2022
+A/green winged teal/Minnesota/CEIRR-4011/2022
+A/green winged teal/Minnesota/CEIRR-3856/2022
+A/gadwall duck/Tennessee/CEIRR-297/2022
+A/gadwall duck/Tennessee/CEIRR-296/2022
+A/gadwall duck/Tennessee/CEIRR-295/2022
+A/blue winged teal/Louisiana/CEIRR-4075/2022
+A/blue winged teal/Louisiana/CEIRR-4050/2022
+A/blue winged teal/Louisiana/CEIRR-3834/2022
+A/american wigeon/Tennessee/CEIRR-298/2022
+A/common eider/Massachusetts/W22-438D/2022
+A/common eider/Massachusetts/W22-438C/2022
+A/common eider/Massachusetts/W22-438B/2022
+A/common eider/Massachusetts/W22-438A/2022
+A/duck/Ohio/OH22-20551/2022
+A/duck/California/T2202390/2022
+A/duck/Minnesota/AV22-632/2022
+A/Black-Billed Magpie/AB/FAV-0505-53/2022
+A/domestic duck/Michigan/22-008890-001-original/2022
+A/eagle/Virginia/W22-101/2023
+A/eagle/South Carolina/W23-142A/2023
+A/eagle/North Carolina/W23-142A/2023
+A/eagle/North Carolina/W23-142B/2023
+A/red-tailed hawk/Massachusetts/22-016611-004-original/2022
+A/red-tailed hawk/Massachusetts/22-016611-001-original/2022
+A/red-tailed hawk/Massachusetts/22-010671-010-original/2022
+A/red-tailed hawk/Massachusetts/22-010671-005-original/2022
+A/red-tailed hawk/Kansas/W22-198/2022
+A/red-shouldered hawk/North Carolina/121/2022
+A/Canada goose/Delaware/940/2022
+A/canada goose/Massachusetts/22-025071-002-original/2022
+A/Canada Goose/AB/FAV-0505-36/2022
+A/Canada Goose/AB/FAV-0505-31/2022
+A/Canada Goose/ON/FAV-0187-01/2022
+A/Lesser scaup/MD/-LC-EESC-024/2022
+A/hooded merganser/Florida/W22-154/2022
+A/pelican/Costa_Rica/INC-0018-D0370-23/2023
+A/pelican/Honduras/23-000009-001/2022
+A/osprey/Massachusetts/22-016611-016-original/2022
+A/great horned owl/Massachusetts/22-016611-013-original/2022
+A/great horned owl/Massachusetts/22-016611-011-original/2022
+A/snowy owl/Massachusetts/22-010671-008-original/2022
+A/snowy owl/Massachusetts/22-008951-004-original/2022
+A/Great Horned Owl/AB/FAV-0505-58/2022
+A/Great Horned Owl/AB/FAV-0505-57/2022
+A/Great Horned Owl/AB/FAV-0505-52/2022
+A/Great Horned Owl/AB/FAV-0505-44/2022
+A/Great Horned Owl/AB/FAV-0505-19/2022
+A/Turkey Vulture/ON/FAV-0178-01/2022
+A/herring gull/Maine/22-022526-002-original/2022
+A/herring gull/Massachusetts/22-025071-001-original/2022
+A/herring gull/Maine/22-022526-016-original/2022
+A/herring gull/Maine/22-022526-004-original/2022
+A/herring gull/Massachusetts/22-010671-001-original/2022
+A/herring gull/Massachusetts/22-008951-005-original/2022
+A/mallard/New York/22-008760-007-original/2022
+A/Blue Winged teal/MB/FAV-0913/2022
+A/double-crested cormorant/Massachusetts/22-022527-009-original/2022
+A/Bald Eagle/ON/FAV-0178-02/2022
+A/Bald eagle/ON/FAV-0221-02/2022
+A/Bald Eagle/ON/FAV-0221-01/2022
+A/Bald Eagle/PEI/FAV-0172/2022
+A/Bald Eagle/PEI/FAV-0129-01/2022
+A/Bald Eagle/BC/OTH-33-36/2022 (H5N1)
+A threat from both sides: Multiple introductions of genetically distinct H5 HPAI viruses into Canada via both East Asia-Australasia/Pacific and Atlantic flyways
+A/bald eagle/Kansas/W22-185/2022
+A/bald eagle/North Carolina/W22-140/2022
+A/bald eagle/Florida/W22-153A/2022
+A/bald eagle/Georgia/W22-202/2022
+A/bald eagle/Florida/W22-195/2022
+A/bald eagle/Florida/W22-191/2022
+A/bald eagle/Georgia/W22-194B/2022
+A/bald eagle/Kansas/W22-197/2022
+A/sanderling/Massachusetts/22-008951-009-original/2022
+A/Chicken/AB/FAV-0832/2022
+A/Chicken/ON/FAV-0217-05/2022
+A/Chicken/ON/FAV-0208-144/2022
+A/Chicken/ON/FAV-0208-133/2022
+A/Chicken/BC/FAV-0402-OS/2022
+A/Chicken/BC/FAV-0348-OS/2022
+A/Chicken/BC/FAV-0346-OS/2022
+A/chicken/NL/FAV-0033/2021
+A/Fancy chicken/NL/FAV-0035/2021
+A/domestic goose/NL/FAV-0035-17/2021
+A/Ruddy turnstone/Delaware/464/2022
+A/Ruddy turnstone/Delaware/495/2022
+A/common eider/Maine/22-022526-003-original/2022
+A/common eider/Massachusetts/22-022527-003-original/2022
+A/common eider/Maine/22-022526-013-original/2022
+A/common eiders/Maine/W22-481A/2022
+A/common eiders/Maine/W22-481B/2022
+A/Turkey/ON/FAV-0162-144/2022
+A/Turkey/ON/FAV-0162-144/2022
+A/Chicken/BC/FAV-0488-OS/2022
+A/Chicken/BC/FAV-0460-OS/2022
+A/american crow/Massachusetts/22-016611-007-original/2022
+A/american crow/Massachusetts/22-006976-004-original/2022
+A/Peregrine Falcon/Iowa/USDA-012093-001/2022
+A/peregrine falcon/MA/22MM00756/2022
+A/cackling goose/Alaska/USGS-0251/2022
+A/goose/Wyoming/USDA-010159-001/2022
+A/goose/Alaska/USDA-013831-002/2022
+A/goose/Alaska/USDA-013831-003/2022
+A/goose/Minnesota/USDA-011138-001/2022
+A/goose/Minnesota/USDA-011138-002/2022
+A/goose/Minnesota/USDA-012373-002/2022
+A/Ross's Goose/North Dakota/USDA-009482-001/2022
+A/Ross's Goose/North Dakota/USDA-010036-002/2022
+A/Ross's Goose/North Dakota/USDA-010036-003/2022
+A/Ross's Goose/North Dakota/USDA-010036-005/2022
+A/Ross's Goose/North Dakota/USDA-010036-006/2022
+A/Ross's Goose/North Dakota/USDA-010663-017/2022
+A/Ross's Goose/North Dakota/USDA-010663-018/2022
+A/Ross's Goose/North Dakota/USDA-010663-020/2022
+A/Ross's Goose/North Dakota/USDA-009481-018/2022
+A/Ross's Goose/North Dakota/USDA-010663-021/2022
+A/Ross's Goose/North Dakota/USDA-010663-022/2022
+A/Ross's Goose/North Dakota/USDA-010663-023/2022
+A/Snow Goose/Colorado/USDA-008935-001/2022
+A/Ross's Goose/North Dakota/USDA-010663-024/2022
+A/Snow Goose/Colorado/USDA-008935-002/2022
+A/Ross's Goose/North Dakota/USDA-010663-025/2022
+A/Snow Goose/Colorado/USDA-008935-003/2022
+A/Ross's Goose/North Dakota/USDA-011033-001/2022
+A/Snow Goose/Colorado/USDA-008935-006/2022
+A/Ross's Goose/North Dakota/USDA-011033-002/2022
+A/Ross's Goose/North Dakota/USDA-011218-004/2022
+A/Ross's Goose/North Dakota/USDA-011034-001/2022
+A/Snow Goose/Colorado/USDA-009742-001/2022
+A/Ross's Goose/North Dakota/USDA-009481-019/2022
+A/Snow Goose/Iowa/USDA-007764-001/2022
+A/Ross's Goose/North Dakota/USDA-009481-017/2022
+A/Snow Goose/Iowa/USDA-008376-001/2022
+A/Snow Goose/Iowa/USDA-008719-001/2022
+A/Ross's Goose/Iowa/USDA-008376-002/2022
+A/Snow Goose/Iowa/USDA-008719-002/2022
+A/Snow Goose/Iowa/USDA-008719-003/2022
+A/Snow Goose/Kansas/USDA-006804-003/2022
+A/Snow Goose/Kansas/USDA-006804-007/2022
+A/Ross's Goose/North Dakota/USDA-011218-005/2022
+A/Ross's Goose/North Dakota/USDA-011563-002/2022
+A/Ross's Goose/North Dakota/USDA-011569-004/2022
+A/Ross's Goose/North Dakota/USDA-011578-001/2022
+A/Ross's Goose/North Dakota/USDA-011578-009/2022
+A/Ross's Goose/South Dakota/USDA-008384-001/2022
+A/Ross's Goose/South Dakota/USDA-008384-002/2022
+A/Ross's Goose/South Dakota/USDA-008384-004/2022
+A/Snow Goose/North Dakota/USDA-011218-003/2022
+A/Snow Goose/North Dakota/USDA-009481-006/2022
+A/Snow Goose/North Dakota/USDA-010663-009/2022
+A/Snow Goose/North Carolina/USDA-003496-007/2022
+A/Snow Goose/North Dakota/USDA-010663-011/2022
+A/Snow Goose/North Dakota/USDA-008734-001/2022
+A/Snow Goose/North Dakota/USDA-010663-012/2022
+A/Snow Goose/North Dakota/USDA-009399-001/2022
+A/Snow Goose/North Dakota/USDA-010663-013/2022
+A/Snow Goose/North Dakota/USDA-009399-002/2022
+A/Snow Goose/North Dakota/USDA-010663-015/2022
+A/Snow Goose/North Dakota/USDA-009399-003/2022
+A/Snow Goose/North Dakota/USDA-011033-004/2022
+A/Snow Goose/North Dakota/USDA-009410-001/2022
+A/Snow Goose/South Dakota/USDA-009478-015/2022
+A/Snow Goose/North Dakota/USDA-009481-008/2022
+A/Snow Goose/North Dakota/USDA-009481-002/2022
+A/Snow Goose/South Dakota/USDA-009478-016/2022
+A/Snow Goose/North Dakota/USDA-011033-005/2022
+A/Snow Goose/North Dakota/USDA-009481-003/2022
+A/Snow Goose/South Dakota/USDA-009478-017/2022
+A/Snow Goose/North Dakota/USDA-011034-002/2022
+A/Snow Goose/Missouri/USDA-007700-004/2022
+A/Snow Goose/South Dakota/USDA-009478-018/2022
+A/Snow Goose/North Dakota/USDA-011034-004/2022
+A/Snow Goose/Missouri/USDA-007700-003/2022
+A/Snow Goose/North Dakota/USDA-011034-005/2022
+A/Snow Goose/Missouri/USDA-007700-001/2022
+A/Snow Goose/North Dakota/USDA-011035-002/2022
+A/Snow Goose/Missouri/USDA-007698-003/2022
+A/Snow Goose/North Dakota/USDA-011035-004/2022
+A/Snow Goose/Kansas/USDA-008980-006/2022
+A/Snow Goose/North Dakota/USDA-011035-005/2022
+A/Snow Goose/Kansas/USDA-008980-007/2022
+A/Snow Goose/North Dakota/USDA-011036-001/2022
+A/Snow Goose/Kansas/USDA-008980-008/2022
+A/Snow Goose/North Dakota/USDA-010663-005/2022
+A/Snow Goose/Kansas/USDA-010505-001/2022
+A/Snow Goose/North Dakota/USDA-010663-004/2022
+A/Snow Goose/Kentucky/USDA-004809-001/2022
+A/Snow Goose/North Dakota/USDA-010663-003/2022
+A/Snow Goose/Kentucky/USDA-004809-002/2022
+A/Snow Goose/North Dakota/USDA-010663-002/2022
+A/Snow Goose/Kentucky/USDA-006742-003/2022
+A/Snow Goose/North Dakota/USDA-009481-010/2022
+A/Snow Goose/Minnesota/USDA-010305-001/2022
+A/Snow Goose/North Dakota/USDA-009481-011/2022
+A/Snow Goose/Minnesota/USDA-011232-001/2022
+A/Snow Goose/North Dakota/USDA-009481-012/2022
+A/Snow Goose/Missouri/USDA-006328-004/2022
+A/Snow Goose/North Dakota/USDA-009481-013/2022
+A/Snow Goose/Missouri/USDA-006328-011/2022
+A/Snow Goose/North Dakota/USDA-009481-014/2022
+A/Snow Goose/North Dakota/USDA-009481-015/2022
+A/Snow Goose/North Dakota/USDA-009481-016/2022
+A/Snow Goose/North Dakota/USDA-009483-001/2022
+A/Snow Goose/North Dakota/USDA-009483-002/2022
+A/Snow Goose/North Dakota/USDA-009593-001/2022
+A/Snow Goose/North Dakota/USDA-009593-002/2022
+A/Snow Goose/North Dakota/USDA-010036-001/2022
+A/Snow Goose/North Dakota/USDA-010036-007/2022
+A/Snow Goose/North Dakota/USDA-010037-001/2022
+A/Snow Goose/North Dakota/USDA-010037-002/2022
+A/Snow Goose/North Dakota/USDA-010037-005/2022
+A/Snow Goose/North Dakota/USDA-010663-001/2022
+A/goose/Louisiana/22-033391-001-original/2022
+A/snow goose/Kansas/W22-199C/2022
+A/snow goose/Kansas/W22-199E/2022
+A/snow goose/Kansas/W22-199B/2022
+A/snow goose/Kansas/W22-199A/2022
+A/Ring-billed Gull/Florida/USDA-007915-012/2022
+A/Herring Gull/NL/FAV-0091-01/2022
+A/great black-backed gull/MA/22MM00822/2022
+A/great black-backed gull/MA/GBBG_20220615_1/2022
+A/common tern/ME/COTE_20220614_2/2022
+A/common tern/ME/COTE_20220614_1/2022
+A/common tern/ME/COTE_20220612_1/2022
+A/Ring-necked Pheasant/New York/USDA-013005-001/2022
+A/Ross's Goose/Colorado/USDA-008935-005/2022
+A/Ross's Goose/Illinois/USDA-007691-001/2022
+A/Ross's Goose/Iowa/USDA-007551-001/2022
+A/Ross's Goose/Iowa/USDA-007766-003/2022
+A/Ross's Goose/Iowa/USDA-008378-001/2022
+A/Ross's Goose/North Dakota/USDA-009481-001/2022
+A/Ross's Goose/Kansas/USDA-009804-001/2022
+A/Ross's Goose/Minnesota/USDA-011226-001/2022
+A/Ross's Goose/Minnesota/USDA-011227-001/2022
+A/Ross's Goose/Minnesota/USDA-012029-001/2022
+A/Ross's Goose/Missouri/USDA-006328-019/2022
+A/Ross's Goose/Missouri/USDA-007472-003/2022
+A/Ross's Goose/Missouri/USDA-012338-012/2022
+A/Ross's Goose/Nebraska/USDA-006793-001/2022
+A/Ross's Goose/North Dakota/USDA-011035-001/2022
+A/Ross's Goose/North Dakota/USDA-011037-004/2022
+A/Ross's Goose/North Dakota/USDA-011039-001/2022
+A/Snow Goose/Colorado/USDA-008935-004/2022
+A/Tundra Swan/Michigan/USDA-011517-010/2022
+A/Tundra Swan/Michigan/USDA-008506-009/2022
+A/Trumpeter Swan/Wisconsin/USDA-011237-001/2022
+A/Trumpeter Swan/Michigan/USDA-011517-009/2022
+A/turkey/North Carolina/USDA-010146-001/2022
+A/turkey/North Carolina/USDA-009981-004/2022
+A/turkey/North Carolina/USDA-009982-001/2022
+A/turkey/North Carolina/USDA-009982-002/2022
+A/turkey/North Carolina/USDA-009982-003/2022
+A/turkey/North Carolina/USDA-009983-007/2022
+A/turkey/South Dakota/USDA-007534-001/2022
+A/turkey/North Carolina/USDA-009983-008/2022
+A/turkey/South Dakota/USDA-008239-001/2022
+A/turkey/North Carolina/USDA-010144-001/2022
+A/turkey/South Dakota/USDA-010013-002/2022
+A/turkey/North Carolina/USDA-010145-001/2022
+A/turkey/South Dakota/USDA-009534-001/2022
+A/turkey/North Carolina/USDA-010146-002/2022
+A/turkey/South Dakota/USDA-009688-001/2022
+A/turkey/North Carolina/USDA-009981-001/2022
+A/turkey/South Dakota/USDA-009839-001/2022
+A/turkey/North Carolina/USDA-010448-001/2022
+A/turkey/South Dakota/USDA-009841-001/2022
+A/turkey/North Carolina/USDA-010448-003/2022
+A/turkey/South Dakota/USDA-009841-002/2022
+A/turkey/North Dakota/USDA-009840-001/2022
+A/turkey/South Dakota/USDA-009979-001/2022
+A/turkey/North Dakota/USDA-009978-001/2022
+A/turkey/South Dakota/USDA-009980-001/2022
+A/turkey/North Dakota/USDA-010015-001/2022
+A/turkey/South Dakota/USDA-010013-001/2022
+A/turkey/North Dakota/USDA-012099-001/2022
+A/turkey/South Dakota/USDA-010135-001/2022
+A/turkey/North Dakota/USDA-012099-003/2022
+A/turkey/South Dakota/USDA-008242-001/2022
+A/turkey/South Dakota/USDA-006792-001/2022
+A/turkey/South Dakota/USDA-010136-001/2022
+A/turkey/North Carolina/USDA-009981-003/2022
+A/turkey/Minnesota/USDA-009996-001/2022
+A/turkey/South Dakota/USDA-010136-002/2022
+A/turkey/North Carolina/USDA-009332-001/2022
+A/turkey/Minnesota/USDA-009997-001/2022
+A/turkey/South Dakota/USDA-010137-001/2022
+A/turkey/Minnesota/USDA-011794-001/2022
+A/turkey/Minnesota/USDA-009998-001/2022
+A/turkey/South Dakota/USDA-010137-002/2022
+A/turkey/Minnesota/USDA-012126-003/2022
+A/turkey/Minnesota/USDA-009999-001/2022
+A/turkey/South Dakota/USDA-010138-001/2022
+A/turkey/Minnesota/USDA-011796-001/2022
+A/turkey/Minnesota/USDA-010085-001/2022
+A/turkey/South Dakota/USDA-010138-002/2022
+A/turkey/Minnesota/USDA-011796-002/2022
+A/turkey/Minnesota/USDA-009313-001/2022
+A/turkey/South Dakota/USDA-010139-001/2022
+A/turkey/Minnesota/USDA-012034-001/2022
+A/turkey/Minnesota/USDA-010085-002/2022
+A/turkey/South Dakota/USDA-010139-002/2022
+A/turkey/Minnesota/USDA-012036-001/2022
+A/turkey/Minnesota/USDA-010085-003/2022
+A/turkey/South Dakota/USDA-009330-004/2022
+A/turkey/Minnesota/USDA-012123-001/2022
+A/turkey/Minnesota/USDA-010092-002/2022
+A/turkey/South Dakota/USDA-009330-002/2022
+A/turkey/Minnesota/USDA-012125-001/2022
+A/turkey/Minnesota/USDA-010092-003/2022
+A/turkey/South Dakota/USDA-009330-001/2022
+A/turkey/Minnesota/USDA-012125-003/2022
+A/turkey/Minnesota/USDA-010122-001/2022
+A/turkey/South Dakota/USDA-009329-002/2022
+A/turkey/Minnesota/USDA-012126-002/2022
+A/turkey/Minnesota/USDA-010122-002/2022
+A/turkey/South Dakota/USDA-008372-001/2022
+A/turkey/Minnesota/USDA-012285-001/2022
+A/turkey/Minnesota/USDA-010123-001/2022
+A/turkey/South Dakota/USDA-008479-001/2022
+A/turkey/Missouri/USDA-010296-001/2022
+A/turkey/Minnesota/USDA-010123-004/2022
+A/turkey/South Dakota/USDA-008483-001/2022
+A/turkey/Minnesota/USDA-011789-003/2022
+A/turkey/Minnesota/USDA-012286-001/2022
+A/turkey/Minnesota/USDA-009313-002/2022
+A/turkey/South Dakota/USDA-008483-002/2022
+A/turkey/Minnesota/USDA-011790-002/2022
+A/turkey/Minnesota/USDA-012287-001/2022
+A/turkey/Minnesota/USDA-009195-003/2022
+A/turkey/South Dakota/USDA-008485-001/2022
+A/turkey/Minnesota/USDA-011791-003/2022
+A/turkey/Minnesota/USDA-012374-001/2022
+A/turkey/Minnesota/USDA-011793-001/2022
+A/turkey/South Dakota/USDA-008702-001/2022
+A/turkey/Minnesota/USDA-011791-005/2022
+A/turkey/Minnesota/USDA-013084-001/2022
+A/turkey/Iowa/USDA-010132-002/2022
+A/turkey/South Dakota/USDA-008704-001/2022
+A/turkey/Minnesota/USDA-011792-001/2022
+A/turkey/Missouri/USDA-006944-002/2022
+A/turkey/Iowa/USDA-009286-001/2022
+A/turkey/South Dakota/USDA-008705-001/2022
+A/turkey/Minnesota/USDA-011792-002/2022
+A/turkey/Missouri/USDA-007087-001/2022
+A/turkey/Iowa/USDA-009286-002/2022
+A/turkey/South Dakota/USDA-008866-001/2022
+A/turkey/Minnesota/USDA-011792-003/2022
+A/turkey/Missouri/USDA-009845-004/2022
+A/turkey/Iowa/USDA-009550-001/2022
+A/turkey/South Dakota/USDA-008866-002/2022
+A/turkey/Minnesota/USDA-011792-004/2022
+A/turkey/Missouri/USDA-010142-001/2022
+A/turkey/Iowa/USDA-009825-005/2022
+A/turkey/South Dakota/USDA-009023-001/2022
+A/turkey/Minnesota/USDA-011141-001/2022
+A/turkey/South Dakota/USDA-006792-002/2022
+A/Wild turkey/Wyoming/USDA-011426-009/2022
+A/Wild turkey/Wyoming/USDA-011876-001/2022
+A/turkey/Iowa/USDA-009227-001/2022
+A/Wild turkey/Montana/USDA-012657-002/2022
+A/Wild turkey/Montana/USDA-012657-001/2022
+A/turkey/South Dakota/USDA-010770-002/2022
+A/turkey/Utah/USDA-012960-001/2022
+A/turkey/Wisconsin/USDA-010935-001/2022
+A/turkey/Wisconsin/USDA-010935-002/2022
+A/turkey/Wisconsin/USDA-011508-001/2022
+A/turkey/Wisconsin/USDA-012973-001/2022
+A/turkey/Wisconsin/USDA-012974-001/2022
+A/turkey/Indiana/USDA-006259-001/2022
+A/turkey/Indiana/USDA-006261-001/2022
+A/Black Vulture/Florida/USDA-009058-005/2022
+A/Backyard bird/Iowa/USDA-012510-002/2022
+A/Black Vulture/Florida/USDA-007312-001/2022
+A/Black Vulture/Florida/USDA-009058-006/2022
+A/Backyard bird/Iowa/USDA-012510-003/2022
+A/Black Swift/Michigan/USDA-007412-003/2022
+A/Black Vulture/Florida/USDA-009376-003/2022
+A/Black Vulture/Florida/USDA-004761-001/2022
+A/Black Vulture/Florida/USDA-009379-001/2022
+A/Black Vulture/Florida/USDA-004958-001/2022
+A/Black Vulture/Florida/USDA-009936-001/2022
+A/Black Vulture/Florida/USDA-006981-001/2022
+A/Black Vulture/Florida/USDA-009937-001/2022
+A/Black Vulture/Florida/USDA-008152-005/2022
+A/Black Vulture/Florida/USDA-006983-001/2022
+A/Black Vulture/Florida/USDA-009940-001/2022
+A/Black Vulture/Florida/USDA-008153-001/2022
+A/Backyard bird/Wyoming/USDA-010157-002/2022
+A/Black Vulture/Florida/USDA-007307-002/2022
+A/Black Vulture/Florida/USDA-009941-001/2022
+A/Black Vulture/Florida/USDA-008154-001/2022
+A/Backyard bird/Wyoming/USDA-010378-001/2022
+A/Black Vulture/Florida/USDA-007310-001/2022
+A/Black Vulture/Florida/USDA-010357-001/2022
+A/Black Vulture/Florida/USDA-012333-001/2022
+A/Baikal Teal/New York/USDA-009119-001/2022
+A/Black Vulture/Florida/USDA-007311-001/2022
+A/Black Vulture/Florida/USDA-010358-001/2022
+A/Black Vulture/Florida/USDA-010685-001/2022
+A/Black Vulture/Florida/USDA-007869-001/2022
+A/Black Vulture/Florida/USDA-010358-002/2022
+A/Black Vulture/Florida/USDA-010686-001/2022
+A/Barred Owl/Minnesota/USDA-013128-002/2022
+A/Black Vulture/Florida/USDA-010358-003/2022
+A/Black Vulture/Florida/USDA-010987-001/2022
+A/Black Vulture/Florida/USDA-007872-001/2022
+A/Black Vulture/Florida/USDA-010989-001/2022
+A/Black Vulture/Florida/USDA-007915-005/2022
+A/Black Vulture/Florida/USDA-011545-001/2022
+A/Black Vulture/Florida/USDA-007915-010/2022
+A/Black Vulture/Florida/USDA-011806-001/2022
+A/Black Vulture/Florida/USDA-007915-011/2022
+A/Black Vulture/Florida/USDA-011810-001/2022
+A/Black Vulture/Florida/USDA-012331-001/2022
+A/Black Vulture/Florida/USDA-012334-001/2022
+A/Black Vulture/Florida/USDA-008502-002/2022
+A/Black Vulture/Florida/USDA-012335-001/2022
+A/Black Vulture/Florida/USDA-012628-001/2022
+A/Black Vulture/Florida/USDA-012633-001/2022
+A/Black Vulture/Florida/USDA-012633-002/2022
+A/Black Vulture/Florida/USDA-012634-001/2022
+A/Black Vulture/Florida/USDA-012634-002/2022
+A/Black Vulture/Florida/USDA-012635-001/2022
+A/Black Vulture/Florida/USDA-012636-001/2022
+A/Black Vulture/Florida/USDA-010684-001/2022
+A/Black Vulture/Florida/USDA-010682-004/2022
+A/Backyard bird/Wyoming/USDA-009599-001/2022
+A/Backyard bird/Wyoming/USDA-009599-002/2022
+A/Backyard bird/Wyoming/USDA-009599-006/2022
+A/Backyard bird/Wyoming/USDA-009849-001/2022
+A/Backyard bird/Wyoming/USDA-010157-001/2022
+A/Vulture/Wyoming/USDA-012060-001/2022
+A/Sanderling/Massachusetts/USDA-011403-001/2022
+A/Vulture/Wyoming/USDA-011672-001/2022
+A/Sanderling/New York/USDA-005646-001/2022
+A/Sanderling/New York/USDA-011587-001/2022
+A/Sandhill Crane/North Dakota/USDA-013131-001/2022
+A/Sharp-shinned Hawk/Missouri/USDA-012338-002/2022
+A/Poultry/Kansas/USDA-007391-001/2022
+A/Red-shouldered Hawk/Minnesota/USDA-012000-004/2022
+A/Pelican/Nebraska/USDA-010426-001/2022
+A/Red-shouldered Hawk/Minnesota/USDA-012931-009/2022
+A/Red-shouldered Hawk/Minnesota/USDA-012931-010/2022
+A/Sanderling/Massachusetts/USDA-007696-008/2022
+A/Red-shouldered Hawk/North Carolina/USDA-006530-001/2022
+A/Sanderling/Massachusetts/USDA-007696-007/2022
+A/Red-tailed Hawk/Colorado/USDA-012769-001/2022
+A/Sanderling/Massachusetts/USDA-007696-005/2022
+A/Red-tailed Hawk/Indiana/USDA-011949-001/2022
+A/Sanderling/Massachusetts/USDA-007696-004/2022
+A/Red-tailed Hawk/Indiana/USDA-011949-002/2022
+A/Red-tailed Hawk/Iowa/USDA-011298-001/2022
+A/Red-tailed Hawk/Iowa/USDA-013050-001/2022
+A/Pelican/Missouri/USDA-012338-020/2022
+A/Red-tailed Hawk/Wyoming/USDA-013182-001/2022
+A/Royal Tern/Florida/USDA-005590-001/2022
+A/Royal Tern/Florida/USDA-005590-002/2022
+A/Red-tailed Hawk/North Dakota/USDA-011565-002/2022
+A/Royal Tern/Florida/USDA-008226-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-011565-001/2022
+A/Royal Tern/Florida/USDA-009056-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-011223-001/2022
+A/Royal Tern/Florida/USDA-010506-001/2022
+A/Red-tailed Hawk/North Dakota/USDA-011220-001/2022
+A/Royal Tern/Florida/USDA-010506-002/2022
+A/Red-tailed Hawk/Minnesota/USDA-010027-001/2022
+A/Red-tailed Hawk/Minnesota/USDA-012416-001/2022
+A/domestic duck/Colorado/23-037672-001-original/2023
+A/chicken/Montana/23-037612-002-original/2023
+A/turkey/Wisconsin/23-037243-001-original/2023
+A/chicken/Iowa/23-037208-002-original/2023
+A/turkey/Wisconsin/23-037129-002-original/2023
+A/turkey/Wisconsin/23-037129-001-original/2023
+A/turkey/Minnesota/23-037040-002-original/2023
+A/chicken/Minnesota/23-037030-002-original/2023
+A/chicken/Maryland/23-036657-001-original/2023
+A/turkey/South Dakota/23-035084-003-original2/2023
+A/mallard/Montana/23-030714-006-original/2023
+A/mallard/Montana/23-030445-013-original/2023
+A/American wigeon/Montana/23-030445-012-original/2023
+A/Canada goose/Iowa/23-030290-001-original/2022
+A/pintail/New York/23-030074-013-original/2023
+A/northern shoveler/Colorado/23-029854-024-original/2023
+A/green-winged teal/Colorado/23-029854-011-original/2023
+A/blue-winged teal/Louisiana/23-028760-020-original/2023
+A/mallard/Idaho/23-028151-007-original/2023
+A/mallard/New Hampshire/23-027730-019-original/2023
+A/mallard/Idaho/23-027671-006-original/2023
+A/mallard/Alaska/23-027273-011-original/2023
+A/mallard/Alaska/23-027272-006-original/2023
+A/mallard/Idaho/23-027175-011-original/2023
+A/mallard/Colorado/23-027142-121-original/2023
+A/mallard/Vermont/23-027105-078-original/2023
+A/avian/Guanajuato/CENAPA-18539/2023
+A/black vulture/Georgia/23-032683-002-original/2022
+A/Muscovy duck/Georgia/23-032683-001-original/2022
+A/swan/Oklahoma/23-032455-001-original/2023
+A/peregrine falcon/Texas/23-032452-001-original/2023
+A/chicken/Minnesota/23-032411-001-original/2023
+A/turkey/Minnesota/23-032410-002-original/2023
+A/turkey/Minnesota/23-032410-001-original/2023
+A/turkey/South Dakota/23-032362-002-original/2023
+A/turkey/South Dakota/23-032362-001-original/2023
+A/turkey/South Dakota/23-032360-002-original/2023
+A/turkey/South Dakota/23-032360-001-original/2023
+A/turkey/South Dakota/23-032354-002-original/2023
+A/turkey/South Dakota/23-032354-001-original/2023
+A/chicken/Oregon/23-032327-001-original/2023
+A/guinea fowl/Minnesota/23-032247-002-original/2023
+A/chicken/Minnesota/23-032247-001-original/2023
+A/turkey/Minnesota/23-032152-002-original/2023
+A/turkey/Minnesota/23-032152-001-original/2023
+A/turkey/Minnesota/23-032151-002-original/2023
+A/turkey/Minnesota/23-032151-001-original/2023
+A/turkey/Minnesota/23-032150-002-original/2023
+A/turkey/Minnesota/23-032150-001-original/2023
+A/turkey/Minnesota/23-032149-001-original/2023
+A/turkey/Iowa/23-032139-002-original/2023
+A/turkey/Iowa/23-032139-001-original/2023
+A/chicken/Iowa/23-032138-002-original/2023
+A/chicken/Iowa/23-032138-001-original/2023
+A/pheasant/Alabama/23-032820-001-original/2023
+A/turkey/California/23-032623-001-original/2023
+A/turkey/Iowa/23-032005-002-original/2023
+A/turkey/Iowa/23-032005-001-original/2023
+A/chicken/Oregon/23-031852-001-original/2023
+A/trumpeter_swan/BC/AIVPHL-364/2023
+A/canada_goose/BC/AIVPHL-371/2023
+A/mallard/BC/AIVPHL-355/2023
+A/glaucous-winged_gull/BC/AIVPHL-356/2023
+A/rough-legged_hawk/BC/AIVPHL-352/2023
+A/green-winged_teal/BC/AIVPHL-334/2022
+A/green-winged_teal/BC/AIVPHL-342/2022
+A/glaucous-winged_gull/BC/AIVPHL-312/2022
+A/great_blue_heron/BC/AIVPHL-289/2022
+A/cackling_goose/BC/AIVPHL-284/2022
+A/lesser_snow_goose/BC/AIVPHL-292/2022
+A/trumpeter_swan/BC/AIVPHL-270/2022
+A/great_horned_owl/BC/AIVPHL-277/2022
+A/bald_eagle/BC/AIVPHL-273/2022
+A/american_crow/BC/AIVPHL-264/2022
+A/bald_eagle/BC/AIVPHL-263/2022
+A/canada_goose/BC/AIVPHL-251/2022
+A/canada_goose/BC/AIVPHL-243/2022
+A/canada_goose/BC/AIVPHL-241/2022
+A/wood_duck/BC/AIVPHL-240/2022
+A/northern_shoveler/BC/AIVPHL-239/2022
+A/northern_shoveler/BC/AIVPHL-247/2022
+A/canada_goose/BC/AIVPHL-242/2022
+A/canada_goose/BC/AIVPHL-238/2022
+A/canada_goose/BC/AIVPHL-233/2022
+A/canada_goose/BC/AIVPHL-226/2022
+A/canada_goose/BC/AIVPHL-225/2022
+A/coopers_hawk/BC/AIVPHL-231/2022
+A/pelican/BC/AIVPHL-230/2022
+A/pelican/BC/AIVPHL-229/2022
+A/bald_eagle/BC/AIVPHL-228/2022
+A/turkey/BC/AIVPHL-110/2022
+A/turkey/BC/AIVPHL-120/2022
+A/turkey/BC/AIVPHL-125/2022
+A/turkey/BC/AIVPHL-138/2022
+A/turkey/BC/AIVPHL-111/2022
+A/turkey/BC/AIVPHL-116/2022
+A/turkey/BC/AIVPHL-121/2022
+A/duck/BC/AIVPHL-131/2022
+A/duck/BC/AIVPHL-135/2022
+A/duck/BC/AIVPHL-139/2022
+A/chicken/BC/AIVPHL-122/2022
+A/chicken/BC/AIVPHL-127/2022
+A/turkey/BC/AIVPHL-94/2022
+A/turkey/BC/AIVPHL-95/2022
+A/turkey/BC/AIVPHL-91/2022
+A/glaucous-winged_gull/BC/AIVPHL-80/2022
+A/great_horned_owl/BC/AIVPHL-85/2022
+A/canada_goose/BC/AIVPHL-84/2022
+A/bald_eagle/BC/AIVPHL-82/2022
+A/chicken/BC/AIVPHL-68/2022
+A/duck/BC/AIVPHL-74/2022
+A/goose/BC/AIVPHL-69/2022
+A/goose/BC/AIVPHL-65/2022
+A/canada_goose/BC/AIVPHL-64/2022
+A/avian/BC/AIVPHL-52/2022
+A/avian/BC/AIVPHL-47/2022
+A/bald_eagle/BC/AIVPHL-58/2022
+A/bald_eagle/BC/AIVPHL-57/2022
+A/northwestern_crow/BC/AIVPHL-56/2022
+A/chicken/BC/AIVPHL-41/2022
+A/chicken/BC/AIVPHL-29/2022
+A/turkey/Utah/22-031721-004-original/2022
+A/chicken/Michigan/22-032218-001-original/2022
+A/turkey/Utah/22-033401-002-original/2022
+A/chicken/Arkansas/22-031676-001-original/2022
+A/turkey/Utah/22-031727-001-original/2022
+A/chicken/Florida/22-031859-001-original/2022
+A/turkey/Michigan/22-031751-001-original/2022
+A/swan/Oklahoma/22-031912-001-original/2022
+A/chicken/Florida/22-031886-002-original/2022
+A/Egyptian goose/Florida/22-031886-001-original/2022
+A/chicken/Kentucky/22-031959-001-original/2022
+A/turkey/California/22-032159-001-original/2022
+A/chicken/South Dakota/22-032160-001-original/2022
+A/chicken/Wyoming/22-032216-001-original/2022
+A/cape teal/Texas/22-032200-001-original/2022
+A/rhea/Pennsylvania/22-032402-001-original/2022
+A/chicken/Colorado/22-032233-001-original/2022
+A/turkey/Utah/22-032405-001-original/2022
+A/domestic duck/New Jersey/22-032412-001-original/2022
+A/swan/Oklahoma/22-032414-001-original/2022
+A/goose/Oklahoma/22-032413-001-original/2022
+A/chicken/Arkansas/22-032566-001-original/2022
+A/guinea fowl/Oklahoma/22-032674-001-original/2022
+A/chicken/Colorado/22-032670-001-original/2022
+A/chicken/Florida/22-032661-001-original/2022
+A/turkey/Utah/22-032657-001-original/2022
+A/chicken/Colorado/22-032675-001-original/2022
+A/turkey/Alaska/22-032677-004-original/2022
+A/chicken/Nevada/22-032799-001-original/2022
+A/turkey/Pennsylvania/22-032809-001-original/2022
+A/pheasant/Nebraska/22-032910-001-original/2022
+A/turkey/Utah/22-032951-001-original/2022
+A/turkey/North Dakota/22-032950-003-original/2022
+A/guinea fowl/North Dakota/22-032950-002-original/2022
+A/chicken/North Dakota/22-032950-001-original/2022
+A/domestic goose/South Dakota/22-033171-001-original/2022
+A/chicken/Florida/22-032965-001-original/2022
+A/chicken/Florida/22-032963-001-original/2022
+A/domestic duck/Florida/22-032962-001-original/2022
+A/chicken/Texas/22-033221-001-original/2022
+A/chicken/guinea fowl/Kansas/22-033226-001-original/2022
+A/chicken/Montana/22-033348-001-original/2022
+A/chicken/Rhode Island/22-033346-001-original/2022
+A/chicken/Virginia/22-033345-001-original/2022
+A/chicken/South Dakota/22-033350-001-original/2022
+A/chicken/Iowa/22-033362-001-original/2022
+A/turkey/South Dakota/22-033350-005-original/2022
+A/domestic duck/South Dakota/22-033350-004-original/2022
+A/chicken/Florida/22-033392-001-original/2022
+A/chicken/Florida/22-033389-001-original/2022
+A/chicken/Oklahoma/22-033387-001-original/2022
+A/chicken/Idaho/22-033409-001-original/2022
+A/chicken/Colorado/22-033394-001-original/2022
+A/chicken/Florida/22-035222-003-original/2022
+A/chicken/North Carolina/22-033522-001-original/2022
+A/chicken/Montana/22-034813-003-original/2022
+A/pheasant/South Dakota/22-034797-001-original/2022
+A/chicken/North Dakota/22-030784-001-original/2022
+A/chicken/Minnesota/22-014663-002-original/2022
+A/chicken/Minnesota/22-014663-001-original/2022
+A/duck/Washington/22-014327-002-original/2022
+A/duck/Washington/22-014327-001-original/2022
+A/turkey/Washington/22-014316-001-original/2022
+A/duck/Minnesota/22-014295-003-original/2022
+A/chicken/Minnesota/22-014295-002-original/2022
+A/chicken/Minnesota/22-014295-001-original/2022
+A/goose/Minnesota/22-014294-007-original/2022
+A/turkey/Minnesota/22-014294-006-original/2022
+A/turkey/Minnesota/22-014294-003-original/2022
+A/chicken/Minnesota/22-014294-002-original/2022
+A/duck/Idaho/22-014275-003-original/2022
+A/chicken/Idaho/22-014275-002-original/2022
+A/chicken/Idaho/22-014275-001-original/2022
+A/turkey/Michigan/22-014263-001-original/2022
+A/chicken/Idaho/22-014175-003-original/2022
+A/chicken/Idaho/22-014175-001-original/2022
+A/chicken/Nebraska/22-014141-003-original/2022
+A/chicken/Nebraska/22-014141-002-original/2022
+A/chicken/Nebraska/22-014140-002-original/2022
+A/chicken/Nebraska/22-014140-001-original/2022
+A/turkey/Wisconsin/22-014126-002-original/2022
+A/turkey/Wisconsin/22-014126-001-original/2022
+A/turkey/Wisconsin/22-014125-001-original/2022
+A/domestic goose/Washington/22-014023-001-original/2022
+A/red-shouldered hawk/Minnesota/22-012000-004-original/2022
+A/black vulture/Florida/22-010358-001-original/2022
+A/chicken/Pennsylvania/22-012092-006-original/2022
+A/chicken/Idaho/22-011347-004-original/2022
+A/turkey/Iowa/22-006795-002/2022
+A/turkey/Iowa/22-006795-001/2022
+A/turkey/South Dakota/22-006792-002/2022
+A/turkey/South Dakota/22-006792-001/2022
+A/chicken/Missouri/22-006639-001/2022
+A/chicken/Maryland/22-006578-002/2022
+A/chicken/Maryland/22-006578-001/2022
+A/chicken/Missouri/22-006569-002/2022
+A/chicken/Missouri/22-006569-001/2022
+A/turkey/Indiana/22-006261-002/2022
+A/turkey/Indiana/22-006261-001/2022
+A/turkey/Indiana/22-006259-002/2022
+A/turkey/Indiana/22-006259-001/2022
+A/chicken/Connecticut/22-006118-001/2022
+A/silkie chicken/Iowa/22-006114-001/2022
+A/turkey/Indiana/22-005696-003/2022
+A/turkey/Indiana/22-005696-002/2022
+A/turkey/Indiana/22-005696-001/2022
+A/pheasant/New York/22-005647-002/2022
+A/pheasant/New York/22-005647-001/2022
+A/chicken/Maine/22-005443-001/2022
+A/guinea fowl/Michigan/22-005440-003/2022
+A/chicken/Michigan/22-005440-002/2022
+A/turkey/Michigan/22-005440-001/2022
+A/turkey/Indiana/22-005328-002/2022
+A/turkey/Indiana/22-005328-001/2022
+A/turkey/Indiana/22-005289-002/2022
+A/turkey/Indiana/22-005289-001/2022
+A/chicken/Delaware/22-005260-003/2022
+A/chicken/Delaware/22-005260-002/2022
+A/chicken/Delaware/22-005260-001/2022
+A/chicken/Maine/22-005158-001/2022
+A/turkey/Indiana/22-004688-006/2022
+A/turkey/Indiana/22-004688-003/2022
+A/turkey/Indiana/22-004688-002/2022
+A/turkey/Kentucky/22-004546-002/2022
+A/turkey/Kentucky/22-004546-001/2022
+A/chicken/Kentucky/22-004416-003/2022
+A/chicken/Kentucky/22-004416-002/2022
+A/chicken/Kentucky/22-004416-001/2022
+A/chicken/Virginia/22-004415-001/2022
+A/chicken/Idaho/USDA-011336-001/2022
+A/chicken/Idaho/USDA-011347-002/2022
+A/chicken/Delaware/USDA-006945-003/2022
+A/chicken/Idaho/USDA-011347-004/2022
+A/chicken/Idaho/USDA-011347-005/2022
+A/chicken/Iowa/USDA-007376-012/2022
+A/chicken/Pennsylvania/USDA-011921-002/2022
+A/chicken/North Carolina/USDA-010298-002/2022
+A/chicken/Iowa/USDA-008176-003/2022
+A/chicken/Iowa/USDA-008176-004/2022
+A/chicken/Iowa/USDA-008176-005/2022
+A/chicken/Iowa/USDA-009180-001/2022
+A/chicken/Iowa/USDA-009180-002/2022
+A/chicken/Iowa/USDA-009287-001/2022
+A/chicken/Iowa/USDA-009819-001/2022
+A/chicken/Iowa/USDA-009819-002/2022
+A/chicken/Delaware/USDA-008054-004/2022
+A/chicken/Delaware/USDA-008054-003/2022
+A/chicken/Delaware/USDA-008054-001/2022
+A/chicken/Delaware/USDA-006945-004/2022
+A/chicken/Colorado/USDA-011826-001/2022
+A/chicken/Colorado/USDA-011826-002/2022
+A/chicken/Colorado/USDA-012308-001/2022
+A/chicken/Colorado/USDA-012308-002/2022
+A/chicken/Colorado/USDA-012308-003/2022
+A/chicken/Colorado/USDA-013057-001/2022
+A/chicken/Delaware/USDA-005260-001/2022
+A/chicken/Delaware/USDA-006945-001/2022
+A/chicken/Arkansas/22-031667-003-original/2022
+A/northern pintail/Alaska/USGS-0760/2022
+A/northern pintail/Alaska/USGS-0685/2022
+A/northern pintail/Alaska/USGS-0623/2022
+A/northern pintail/Alaska/USGS-0335/2022
+A/northern pintail/Alaska/USGS-0326/2022
+A/northern pintail/Alaska/USGS-0226/2022
+A/northern pintail/Alaska/USGS-0073/2022
+A/american wigeon/Alaska/USGS-0890/2022
+A/Wood Duck/Michigan/USDA-009361-014/2022
+A/Wood Duck/Minnesota/USDA-009381-001/2022
+A/Wood Duck/Minnesota/USDA-011225-001/2022
+A/Wood Duck/Minnesota/USDA-012759-003/2022
+A/Wood Duck/Minnesota/USDA-012000-003/2022
+A/Wood Duck/Minnesota/USDA-012003-002/2022
+A/Wood Duck/Minnesota/USDA-012022-002/2022
+A/Wood Duck/Minnesota/USDA-012773-003/2022
+A/Wood Duck/Missouri/USDA-012338-023/2022
+A/Wood Duck/New York/USDA-011188-001/2022
+A/Wood Duck/North Carolina/USDA-003829-001/2022
+A/Wood Duck/Tennessee/USDA-005907-002/2022
+A/Wood Duck/Wisconsin/USDA-011240-001/2022
+A/Wood Duck/Wisconsin/USDA-011820-001/2022
+A/Ring-necked Duck/Michigan/USDA-009361-011/2022
+A/Ring-necked Duck/Michigan/USDA-009361-012/2022
+A/Ring-necked Duck/Missouri/USDA-012338-025/2022
+A/Redhead/Michigan/USDA-009361-009/2022
+A/Muscovy Duck/Florida/USDA-012787-001/2022
+A/Redhead/Michigan/USDA-009361-003/2022
+A/Redhead/Michigan/USDA-009361-004/2022
+A/Muscovy Duck/Florida/USDA-010679-002/2022
+A/Redhead/Michigan/USDA-009361-007/2022
+A/Muscovy Duck/Florida/USDA-010679-003/2022
+A/Redhead/Michigan/USDA-009361-008/2022
+A/Muscovy Duck/Florida/USDA-010682-002/2022
+A/Muscovy Duck/Florida/USDA-010682-003/2022
+A/Muscovy Duck/Florida/USDA-011808-001/2022
+A/Muscovy Duck/Florida/USDA-011808-002/2022
+A/Muscovy Duck/Florida/USDA-011808-004/2022
+A/Northern Shoveler/North Carolina/USDA-003831-019/2022
+A/American Black Duck/Connecticut/USDA-005000-001/2022
+A/Bald Eagle/Vermont/USDA-010414-001/2022
+A/Bald Eagle/Wisconsin/USDA-009404-001/2022
+A/Bald Eagle/Wisconsin/USDA-011026-001/2022
+A/Bald Eagle/Wisconsin/USDA-011350-001/2022
+A/Bald Eagle/Wisconsin/USDA-012897-001/2022
+A/Bald Eagle/Alaska/USDA-013001-001/2022
+A/Bald Eagle/Alaska/USDA-013831-001/2022
+A/Bald Eagle/Florida/USDA-005524-002/2022
+A/Bald Eagle/Ohio/USDA-011360-001/2022
+A/Bald Eagle/Florida/USDA-006020-001/2022
+A/Bald Eagle/Ohio/USDA-011251-001/2022
+A/Bald Eagle/Florida/USDA-006544-004/2022
+A/Bald Eagle/Ohio/USDA-011250-001/2022
+A/Bald Eagle/Florida/USDA-006544-005/2022
+A/Bald Eagle/Kansas/USDA-007919-005/2022
+A/Bald Eagle/Florida/USDA-007915-001/2022
+A/Bald Eagle/Georgia/USDA-008982-002/2022
+A/Bald Eagle/Florida/USDA-007915-002/2022
+A/Bald Eagle/Georgia/USDA-008982-003/2022
+A/Bald Eagle/Florida/USDA-007915-009/2022
+A/Bald Eagle/Illinois/USDA-011028-001/2022
+A/Bald Eagle/Minnesota/USDA-009477-001/2022
+A/Bald Eagle/Indiana/USDA-010922-001/2022
+A/Bald Eagle/Minnesota/USDA-010027-005/2022
+A/Bald Eagle/Indiana/USDA-011948-001/2022
+A/Bald Eagle/Minnesota/USDA-012668-007/2022
+A/Bald Eagle/Ohio/USDA-008568-001/2022
+A/Bald Eagle/Indiana/USDA-011948-002/2022
+A/Bald Eagle/Minnesota/USDA-012668-009/2022
+A/Bald Eagle/North Carolina/USDA-007917-004/2022
+A/Bald Eagle/Indiana/USDA-013058-001/2022
+A/Bald Eagle/Minnesota/USDA-012668-010/2022
+A/Bald Eagle/Nebraska/USDA-008225-001/2022
+A/Bald Eagle/Iowa/USDA-010129-001/2022
+A/Bald Eagle/Minnesota/USDA-012671-001/2022
+A/Bald Eagle/Nebraska/USDA-012052-001/2022
+A/Bald Eagle/Kansas/USDA-008980-001/2022
+A/Bald Eagle/Missouri/USDA-007472-001/2022
+A/Bald Eagle/New York/USDA-010803-001/2022
+A/Bald Eagle/Minnesota/USDA-010027-004/2022
+A/Bald Eagle/New York/USDA-012660-001/2022
+A/Bald Eagle/Maine/USDA-010231-001/2022
+A/Bald Eagle/New York/USDA-012661-001/2022
+A/Bald Eagle/Michigan/USDA-010622-003/2022
+A/Bald Eagle/New York/USDA-013006-001/2022
+A/Bald Eagle/Michigan/USDA-011517-002/2022
+A/Bald Eagle/North Carolina/USDA-006530-002/2022
+A/Bald Eagle/Michigan/USDA-011517-006/2022
+A/Bald Eagle/North Carolina/USDA-007917-003/2022
+A/Bald Eagle/Michigan/USDA-011517-007/2022
+A/Bald Eagle/North Carolina/USDA-009805-002/2022
+A/Bald Eagle/Michigan/USDA-012056-001/2022
+A/Bald Eagle/Minnesota/USDA-010027-006/2022
+A/Bald Eagle/Michigan/USDA-012854-002/2022
+A/Bald Eagle/North Carolina/USDA-009805-004/2022
+A/Bald Eagle/Michigan/USDA-012854-003/2022
+A/Bald Eagle/North Dakota/USDA-010233-002/2022
+A/Bald Eagle/Georgia/USDA-008982-001/2022
+A/Bald Eagle/North Dakota/USDA-010234-001/2022
+A/Bald Eagle/Florida/USDA-011399-001/2022
+A/Bald Eagle/North Dakota/USDA-011570-001/2022
+A/Bald Eagle/Florida/USDA-008984-003/2022
+A/Bald Eagle/North Dakota/USDA-011573-001/2022
+A/Bald Eagle/Florida/USDA-008984-001/2022
+A/Bald Eagle/North Dakota/USDA-013142-001/2022
+A/Bald Eagle/Ohio/USDA-007469-001/2022
+A/Bald Eagle/Ohio/USDA-007697-001/2022
+A/Bald Eagle/Missouri/USDA-012338-022/2022
+A/Bald Eagle/Missouri/USDA-012338-021/2022
+A/Bald Eagle/Missouri/USDA-012338-013/2022
+A/Bald Eagle/Missouri/USDA-012338-009/2022
+A/Bald Eagle/Minnesota/USDA-010713-004/2022
+A/Bald Eagle/Minnesota/USDA-010715-001/2022
+A/Bald Eagle/Minnesota/USDA-010927-001/2022
+A/Bald Eagle/Minnesota/USDA-011229-001/2022
+A/Bald Eagle/Minnesota/USDA-011230-001/2022
+A/Bald Eagle/Minnesota/USDA-011346-001/2022
+A/Bald Eagle/Minnesota/USDA-011584-001/2022
+A/Bald Eagle/Minnesota/USDA-011586-002/2022
+A/Bald Eagle/Minnesota/USDA-011586-003/2022
+A/Bald Eagle/Minnesota/USDA-011695-001/2022
+A/Bald Eagle/Minnesota/USDA-012025-001/2022
+A/Bald Eagle/Minnesota/USDA-012028-001/2022
+A/red-tailed hawk/MA/22MM00792/2022
+A/red-tailed hawk/MA/22MM00791/2022
+A/red-tailed hawk/MA/22HP00131/2022
+A/great horned owl/MA/22MM00199/2022
+A/American Crow/AB/FAV-0833-16/2022
+A/RT-Hawk/ON/FAV-0210/2022
+A/herring gull/MA/22HP00137/2022
+A/double-crested cormorant/MA/22MM00723/2022
+A/bald eagle/Florida/W22-189/2022
+A/bald eagle/Georgia/W22-194A/2022
+A/bald eagle/South Carolina/W22-205/2022
+A/sanderling/MA/22HP00192/2022
+A/sanderling/MA/22HP00191/2022
+A/sanderling/MA/22HP00159/2022
+A/sanderling/MA/22HP00135/2022
+A/sanderling/MA/22HP00133/2022
+A/sanderling/MA/22HP00130/2022
+A/sanderling/MA/22HP00127/2022
+A/sanderling/MA/22HP00124/2022
+A/Ruddy turnstone/Delaware/458/2022
+A/common eider/MA/22MM00823/2022
+A/common eider/MA/22MM00772/2022
+A/common eider/MA/22MM00763/2022
+A/common eider/MA/22MM00724/2022
+A/american crow/MA/22HP00185/2022
+A/american crow/MA/22HP00150/2022
+A/american crow/MA/22HP00149/2022
+A/american crow/MA/22HP00148/2022
+A/peregrine falcon/NewYork/160820/2022
+A/peregrine falcon/MA/22MM00802/2022
+A/Canada goose/NewYork/NYCVH-23-453/2023
+A/Canada goose/NewYork/NYCVH-22-6038/2022
+A/Canada Goose/NewYork/9190/2022
+A/goose/Nebraska/USDA-007179-001/2022
+A/goose/Missouri/USDA-012338-008/2022
+A/goose/Missouri/USDA-012338-010/2022
+A/goose/Missouri/USDA-012338-014/2022
+A/goose/Missouri/USDA-012338-026/2022
+A/goose/Missouri/USDA-012338-029/2022
+A/Greater White-fronted Goose/Minnesota/USDA-011228-001/2022
+A/goose/Montana/USDA-011285-001/2022
+A/goose/Montana/USDA-012541-001/2022
+A/goose/Nebraska/USDA-007169-001/2022
+A/goose/New Hampshire/USDA-006203-001/2022
+A/goose/Minnesota/USDA-010232-001/2022
+A/goose/New Hampshire/USDA-006203-002/2022
+A/goose/New Hampshire/USDA-006203-003/2022
+A/goose/New Hampshire/USDA-010920-002/2022
+A/goose/New York/USDA-009396-001/2022
+A/goose/North Dakota/USDA-010036-004/2022
+A/goose/Ohio/USDA-007948-001/2022
+A/goose/Ohio/USDA-008995-001/2022
+A/goose/Ohio/USDA-008995-002/2022
+A/goose/South Dakota/USDA-008571-002/2022
+A/goose/Minnesota/USDA-010355-002/2022
+A/goose/Minnesota/USDA-009383-001/2022
+A/goose/Florida/USDA-010682-001/2022
+A/goose/Colorado/USDA-010377-001/2022
+A/goose/Colorado/USDA-013125-001/2022
+A/goose/Delaware/USDA-004745-001/2022
+A/goose/South Dakota/USDA-008571-003/2022
+A/goose/Illinois/USDA-008379-001/2022
+A/goose/Tennessee/USDA-010667-001/2022
+A/goose/Michigan/USDA-008506-008/2022
+A/goose/Vermont/USDA-012250-001/2022
+A/goose/Massachusetts/USDA-005893-001/2022
+A/goose/Wisconsin/USDA-009408-001/2022
+A/goose/Massachusetts/USDA-005893-002/2022
+A/goose/Wisconsin/USDA-011238-001/2022
+A/goose/Massachusetts/USDA-007630-001/2022
+A/goose/Wisconsin/USDA-011818-001/2022
+A/goose/Michigan/USDA-008506-003/2022
+A/goose/Wisconsin/USDA-011819-001/2022
+A/goose/Michigan/USDA-008506-004/2022
+A/goose/Wyoming/USDA-010373-001/2022
+A/goose/Michigan/USDA-008506-005/2022
+A/goose/Wyoming/USDA-011125-001/2022
+A/goose/Michigan/USDA-008506-006/2022
+A/goose/Wyoming/USDA-011671-001/2022
+A/goose/Michigan/USDA-008506-007/2022
+A/goose/Wyoming/USDA-012062-001/2022
+A/goose/South Dakota/USDA-007946-003/2022
+A/goose/Wyoming/USDA-012665-003/2022
+A/goose/South Dakota/USDA-008382-001/2022
+A/goose/South Dakota/USDA-008571-001/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-001/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-005/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-009/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-010/2022
+A/goose/Missouri/USDA-012338-006/2022
+A/Ross's Goose/North Dakota/USDA-010663-019/2022
+A/Ross's Goose/North Dakota/USDA-009481-021/2022
+A/Guineafowl/Illinois/USDA-007382-001/2022
+A/Gull/Florida/USDA-007915-006/2022
+A/Herring Gull/Michigan/USDA-011517-004/2022
+A/Herring Gull/Michigan/USDA-012056-005/2022
+A/Herring Gull/Ohio/USDA-007187-001/2022
+A/Herring Gull/Wisconsin/USDA-012771-001/2022
+A/Herring Gull/Wisconsin/USDA-012771-002/2022
+A/Herring Gull/Wisconsin/USDA-012771-003/2022
+A/Herring Gull/Wisconsin/USDA-012771-004/2022
+A/turkey/Iowa/USDA-009986-001/2022
+A/turkey/South Dakota/USDA-009196-001/2022
+A/turkey/Minnesota/USDA-011140-001/2022
+A/turkey/Iowa/USDA-009986-002/2022
+A/turkey/South Dakota/USDA-009197-001/2022
+A/turkey/Minnesota/USDA-010995-006/2022
+A/turkey/Iowa/USDA-010094-001/2022
+A/turkey/South Dakota/USDA-009198-001/2022
+A/turkey/Minnesota/USDA-010995-002/2022
+A/turkey/Iowa/USDA-010132-001/2022
+A/turkey/South Dakota/USDA-009327-001/2022
+A/turkey/Minnesota/USDA-010126-001/2022
+A/turkey/Iowa/USDA-012098-001/2022
+A/turkey/South Dakota/USDA-009327-002/2022
+A/turkey/Minnesota/USDA-010126-002/2022
+A/turkey/Minnesota/USDA-009195-002/2022
+A/turkey/South Dakota/USDA-009329-001/2022
+A/turkey/Minnesota/USDA-010127-001/2022
+A/turkey/Kansas/USDA-011119-001/2022
+A/turkey/Minnesota/USDA-011795-001/2022
+A/turkey/Minnesota/USDA-010312-001/2022
+A/turkey/Kansas/USDA-011119-002/2022
+A/turkey/Minnesota/USDA-011793-002/2022
+A/turkey/Minnesota/USDA-010463-002/2022
+A/turkey/South Dakota/USDA-010765-002/2022
+A/turkey/Kansas/USDA-011119-004/2022
+A/turkey/Iowa/USDA-008862-002/2022
+A/turkey/Minnesota/USDA-010464-001/2022
+A/turkey/Kentucky/USDA-004546-001/2022
+A/turkey/Minnesota/USDA-010000-001/2022
+A/turkey/Minnesota/USDA-010652-001/2022
+A/turkey/Minnesota/USDA-009182-001/2022
+A/turkey/Minnesota/USDA-009314-001/2022
+A/turkey/Minnesota/USDA-010654-001/2022
+A/turkey/Minnesota/USDA-009182-002/2022
+A/turkey/Minnesota/USDA-009314-002/2022
+A/turkey/Minnesota/USDA-010771-001/2022
+A/turkey/Minnesota/USDA-009182-003/2022
+A/turkey/Minnesota/USDA-009820-001/2022
+A/turkey/Minnesota/USDA-010771-005/2022
+A/turkey/Minnesota/USDA-009182-004/2022
+A/turkey/Minnesota/USDA-009976-001/2022
+A/turkey/Minnesota/USDA-010772-004/2022
+A/turkey/Minnesota/USDA-010124-001/2022
+A/turkey/Minnesota/USDA-010773-001/2022
+A/turkey/Minnesota/USDA-010124-002/2022
+A/turkey/Minnesota/USDA-010773-002/2022
+A/turkey/Minnesota/USDA-010125-001/2022
+A/turkey/Minnesota/USDA-010773-003/2022
+A/turkey/Minnesota/USDA-011787-002/2022
+A/turkey/Minnesota/USDA-010991-001/2022
+A/turkey/Minnesota/USDA-011141-002/2022
+A/turkey/Minnesota/USDA-010992-001/2022
+A/turkey/Minnesota/USDA-011141-003/2022
+A/turkey/Minnesota/USDA-010995-001/2022
+A/turkey/Minnesota/USDA-011142-001/2022
+A/turkey/South Dakota/USDA-010346-001/2022
+A/turkey/Minnesota/USDA-011337-001/2022
+A/turkey/South Dakota/USDA-010639-001/2022
+A/turkey/Minnesota/USDA-011338-001/2022
+A/turkey/South Dakota/USDA-010765-001/2022
+A/turkey/Minnesota/USDA-011338-002/2022
+A/turkey/Minnesota/USDA-011338-003/2022
+A/turkey/Minnesota/USDA-011787-001/2022
+A/turkey/Minnesota/USDA-011789-001/2022
+A/turkey/Minnesota/USDA-010125-002/2022
+A/Wild turkey/Wyoming/USDA-011876-002/2022
+A/Wild turkey/Wyoming/USDA-011426-001/2022
+A/Wild turkey/Wyoming/USDA-011426-003/2022
+A/Wild turkey/Wyoming/USDA-011426-005/2022
+A/Wild turkey/Wyoming/USDA-011426-006/2022
+A/Wild turkey/Wyoming/USDA-011426-007/2022
+A/Wild turkey/Wyoming/USDA-011430-001/2022
+A/turkey/Iowa/USDA-006795-001/2022
+A/Great Horned Owl/Minnesota/USDA-011586-001/2022
+A/Black Vulture/Maryland/USDA-012407-001/2022
+A/Great Horned Owl/Wisconsin/USDA-011239-001/2022
+A/Great Horned Owl/Minnesota/USDA-011586-004/2022
+A/Great Horned Owl/Wyoming/USDA-010158-001/2022
+A/Great Horned Owl/Minnesota/USDA-011871-002/2022
+A/Great Horned Owl/Wyoming/USDA-010158-002/2022
+A/Great Horned Owl/Minnesota/USDA-011871-006/2022
+A/Great Horned Owl/Wyoming/USDA-011875-001/2022
+A/Great Horned Owl/Minnesota/USDA-011871-008/2022
+A/Great Horned Owl/Wyoming/USDA-013016-002/2022
+A/Great Horned Owl/Minnesota/USDA-011871-009/2022
+A/Great Horned Owl/Minnesota/USDA-012007-001/2022
+A/Great Horned Owl/Minnesota/USDA-011871-011/2022
+A/Great Horned Owl/Florida/USDA-006984-001/2022
+A/Green-winged Teal/North Carolina/USDA-001673-001/2022
+A/Great Blue Heron/New York/USDA-009396-002/2022
+A/Green-winged Teal/North Carolina/USDA-003444-004/2022
+A/Green-winged Teal/North Carolina/USDA-003827-001/2022
+A/Green-winged Teal/North Carolina/USDA-003830-003/2022
+A/Green-winged Teal/North Carolina/USDA-003830-004/2022
+A/Green-winged Teal/North Carolina/USDA-003830-009/2022
+A/Green-winged Teal/North Carolina/USDA-004007-005/2022
+A/Great Horned Owl/North Dakota/USDA-011571-001/2022
+A/Great Horned Owl/North Dakota/USDA-011222-001/2022
+A/Great Horned Owl/North Dakota/USDA-010233-001/2022
+A/Great Horned Owl/New York/USDA-012662-001/2022
+A/Great Horned Owl/Minnesota/USDA-012026-001/2022
+A/Great Horned Owl/Minnesota/USDA-012032-001/2022
+A/Great Blue Heron/Florida/USDA-007915-004/2022
+A/Great Horned Owl/Minnesota/USDA-012305-001/2022
+A/Great Horned Owl/Minnesota/USDA-012414-001/2022
+A/Great Horned Owl/Minnesota/USDA-012668-001/2022
+A/Great Horned Owl/Minnesota/USDA-012668-003/2022
+A/Great Horned Owl/Minnesota/USDA-012668-005/2022
+A/Blue-winged Teal/Florida/USDA-002578-009/2022
+A/Great Horned Owl/Minnesota/USDA-012668-011/2022
+A/Blue-winged Teal/South Carolina/USDA-000345-003/2021
+A/Great Horned Owl/Minnesota/USDA-012668-013/2022
+A/Great Horned Owl/Minnesota/USDA-012760-003/2022
+A/Brown Pelican/Florida/USDA-007313-001/2022
+A/Great Horned Owl/Minnesota/USDA-012931-005/2022
+A/Cooper's Hawk/North Dakota/USDA-013145-003/2022
+A/Brown Pelican/North Carolina/USDA-007917-001/2022
+A/Great Horned Owl/Minnesota/USDA-012931-006/2022
+A/Cooper's Hawk/North Dakota/USDA-011572-001/2022
+A/Great Horned Owl/Minnesota/USDA-012931-007/2022
+A/Cooper's Hawk/New York/USDA-010033-001/2022
+A/Great Horned Owl/Minnesota/USDA-013128-001/2022
+A/Cooper's Hawk/Minnesota/USDA-013128-004/2022
+A/Great Horned Owl/Minnesota/USDA-013128-003/2022
+A/Great Horned Owl/New York/USDA-010804-002/2022
+A/Great Horned Owl/New York/USDA-010806-001/2022
+A/Fish Crow/New York/USDA-010487-001/2022
+A/Common Goldeneye/Minnesota/USDA-010028-001/2022
+A/Common Loon/Florida/USDA-009801-001/2022
+A/Common Raven/Connecticut/USDA-009204-001/2022
+A/Cooper's Hawk/Wisconsin/USDA-009404-002/2022
+A/Cooper's Hawk/Minnesota/USDA-012668-014/2022
+A/Cormorant/Illinois/USDA-010979-009/2022
+A/Cooper's Hawk/Minnesota/USDA-012931-001/2022
+A/Cormorant/Illinois/USDA-010979-013/2022
+A/Green-winged Teal/North Carolina/USDA-004372-001/2022
+A/Green-winged Teal/Virginia/USDA-002768-003/2022
+A/Hawk/North Dakota/USDA-011572-002/2022
+A/Hawk/North Dakota/USDA-012638-001/2022
+A/Hawk/North Dakota/USDA-013145-004/2022
+A/Heron/Montana/USDA-012936-012/2022
+A/Backyard bird/Minnesota/USDA-013223-001/2022
+A/Backyard bird/Minnesota/USDA-009181-001/2022
+A/Backyard bird/North Dakota/USDA-010977-001/2022
+A/Backyard bird/Minnesota/USDA-010928-003/2022
+A/Backyard bird/North Dakota/USDA-010977-003/2022
+A/Backyard bird/Minnesota/USDA-013221-001/2022
+A/Backyard bird/North Dakota/USDA-011778-001/2022
+A/Backyard bird/Minnesota/USDA-013221-002/2022
+A/Backyard bird/North Dakota/USDA-012100-001/2022
+A/Backyard bird/Minnesota/USDA-013221-003/2022
+A/Backyard bird/Ohio/USDA-009419-001/2022
+A/Backyard bird/Minnesota/USDA-013221-004/2022
+A/American White Pelican/Iowa/USDA-011101-001/2022
+A/Backyard bird/Virginia/USDA-004415-001/2022
+A/Backyard bird/Minnesota/USDA-013222-001/2022
+A/American White Pelican/Iowa/USDA-011101-003/2022
+A/Backyard bird/Missouri/USDA-006639-001/2022
+A/Backyard bird/Minnesota/USDA-013222-002/2022
+A/Magpie/Wyoming/USDA-011426-010/2022
+A/American White Pelican/Iowa/USDA-011101-007/2022
+A/Backyard bird/Wisconsin/USDA-009934-002/2022
+A/Backyard bird/Michigan/USDA-011521-005/2022
+A/Magpie/Wyoming/USDA-012665-001/2022
+A/American White Pelican/Missouri/USDA-006970-001/2022
+A/Backyard bird/Wisconsin/USDA-010325-001/2022
+A/Backyard bird/Michigan/USDA-011521-003/2022
+A/Magpie/Wyoming/USDA-012665-002/2022
+A/American White Pelican/Missouri/USDA-010666-001/2022
+A/Backyard bird/Wisconsin/USDA-010325-003/2022
+A/Backyard bird/Maine/USDA-008366-001/2022
+A/American Wigeon/Alabama/USDA-004941-003/2022
+A/Backyard bird/Wisconsin/USDA-011213-001/2022
+A/Backyard bird/Massachusetts/USDA-009371-001/2022
+A/American Wigeon/Delaware/USDA-003358-008/2022
+A/Backyard bird/Wisconsin/USDA-013061-003/2022
+A/Backyard bird/Maine/USDA-008367-002/2022
+A/American Wigeon/North Carolina/USDA-001329-001/2022
+A/Backyard bird/Wisconsin/USDA-013061-004/2022
+A/Backyard bird/Maine/USDA-008540-001/2022
+A/American Crow/North Dakota/USDA-013145-002/2022
+A/Backyard bird/Wisconsin/USDA-013061-005/2022
+A/Backyard bird/Maine/USDA-009412-001/2022
+A/American Wigeon/North Carolina/USDA-001330-001/2022
+A/Backyard bird/Wisconsin/USDA-013183-002/2022
+A/Backyard bird/Maine/USDA-009412-002/2022
+A/American Wigeon/North Carolina/USDA-001330-009/2022
+A/Backyard bird/North Carolina/USDA-009583-001/2022
+A/Backyard bird/Maine/USDA-009605-001/2022
+A/American Wigeon/North Carolina/USDA-001330-011/2022
+A/Backyard bird/New York/USDA-010321-003/2022
+A/Backyard bird/Maine/USDA-009605-002/2022
+A/American Wigeon/North Carolina/USDA-001330-012/2022
+A/Backyard bird/New York/USDA-010321-002/2022
+A/Backyard bird/Maine/USDA-010181-001/2022
+A/American Wigeon/North Carolina/USDA-001330-015/2022
+A/Backyard bird/New York/USDA-010321-001/2022
+A/Backyard bird/Kansas/USDA-008114-001/2022
+A/Backyard bird/Maine/USDA-010181-002/2022
+A/American Wigeon/North Carolina/USDA-001330-017/2022
+A/Backyard bird/Missouri/USDA-007677-001/2022
+A/Backyard bird/Kansas/USDA-008259-001/2022
+A/Backyard bird/Michigan/USDA-005440-001/2022
+A/American Wigeon/North Carolina/USDA-001330-018/2022
+A/Backyard bird/Missouri/USDA-009192-002/2022
+A/American Wigeon/North Carolina/USDA-001330-027/2022
+A/Backyard bird/Michigan/USDA-011521-001/2022
+A/American Wigeon/North Carolina/USDA-001330-019/2022
+A/Backyard bird/Montana/USDA-010445-001/2022
+A/Backyard bird/Kansas/USDA-008259-002/2022
+A/Backyard bird/Michigan/USDA-005440-002/2022
+A/American Green-winged Teal/Tennessee/USDA-005910-002/2022
+A/Backyard bird/Montana/USDA-010445-003/2022
+A/Backyard bird/Kansas/USDA-009024-002/2022
+A/Backyard bird/Michigan/USDA-008890-001/2022
+A/American Crow/North Dakota/USDA-013145-001/2022
+A/Backyard bird/Nebraska/USDA-007805-001/2022
+A/Backyard bird/Kansas/USDA-012741-003/2022
+A/Backyard bird/Michigan/USDA-008890-004/2022
+A/Backyard bird/Maine/USDA-008064-001/2022
+A/Backyard bird/Nebraska/USDA-007805-002/2022
+A/Backyard bird/Maine/USDA-005158-001/2022
+A/Backyard bird/Michigan/USDA-008890-006/2022
+A/American Crow/Minnesota/USDA-012668-016/2022
+A/Backyard bird/Nebraska/USDA-009190-001/2022
+A/Backyard bird/Maine/USDA-005443-001/2022
+A/Backyard bird/Michigan/USDA-010845-001/2022
+A/Backyard bird/Nebraska/USDA-009190-002/2022
+A/Backyard bird/Maine/USDA-007410-001/2022
+A/Backyard bird/Michigan/USDA-010845-003/2022
+A/Backyard bird/Nebraska/USDA-010155-001/2022
+A/Backyard bird/Maine/USDA-007410-002/2022
+A/Backyard bird/Nebraska/USDA-013105-001/2022
+A/Backyard bird/Maine/USDA-007582-001/2022
+A/Backyard bird/New Hampshire/USDA-007886-001/2022
+A/Backyard bird/Idaho/USDA-012045-001/2022
+A/Backyard bird/New York/USDA-005647-001/2022
+A/Backyard bird/Idaho/USDA-011775-002/2022
+A/Backyard bird/New York/USDA-005647-002/2022
+A/Backyard bird/Idaho/USDA-011775-001/2022
+A/Black Vulture/Florida/USDA-008152-001/2022
+A/American Crow/Minnesota/USDA-009668-001/2022
+A/Backyard bird/New York/USDA-009324-002/2022
+A/Backyard bird/Connecticut/USDA-006118-001/2022
+A/Black Vulture/Florida/USDA-008152-002/2022
+A/American Crow/Minnesota/USDA-012003-001/2022
+A/Backyard bird/New York/USDA-009324-009/2022
+A/American Wigeon/North Carolina/USDA-001330-028/2022
+A/Black Vulture/Florida/USDA-008152-003/2022
+A/American Crow/Minnesota/USDA-012775-001/2022
+A/Backyard bird/New York/USDA-010200-002/2022
+A/American Wigeon/North Carolina/USDA-001330-029/2022
+A/Black Vulture/Florida/USDA-008152-004/2022
+A/American Crow/North Dakota/USDA-013140-004/2022
+A/Backyard bird/New York/USDA-010200-003/2022
+A/American Wigeon/North Carolina/USDA-001330-030/2022
+A/Black Swift/Michigan/USDA-007412-002/2022
+A/American Crow/North Dakota/USDA-010665-001/2022
+A/Backyard bird/Maine/USDA-008367-001/2022
+A/American Wigeon/North Carolina/USDA-001330-031/2022
+A/Barred Owl/Minnesota/USDA-011871-010/2022
+A/American Crow/North Dakota/USDA-011564-002/2022
+A/Backyard bird/Maine/USDA-008064-002/2022
+A/American Wigeon/North Carolina/USDA-001672-001/2022
+A/Backyard bird/Wyoming/USDA-009326-002/2022
+A/American Crow/North Dakota/USDA-011564-003/2022
+A/Black Vulture/Florida/USDA-012637-001/2022
+A/American Wigeon/North Carolina/USDA-001672-005/2022
+A/American Crow/North Dakota/USDA-011564-004/2022
+A/American Wigeon/Michigan/USDA-009361-005/2022
+A/American Wigeon/North Carolina/USDA-001672-009/2022
+A/American Crow/North Dakota/USDA-011564-005/2022
+A/American Pelican/Montana/USDA-012936-005/2022
+A/American Wigeon/North Carolina/USDA-003150-006/2022
+A/American Crow/North Dakota/USDA-013140-001/2022
+A/American Wigeon/North Carolina/USDA-003439-003/2022
+A/American Crow/North Dakota/USDA-013140-002/2022
+A/American Wigeon/South Carolina/USDA-000345-001/2021
+A/American Crow/North Dakota/USDA-013140-003/2022
+A/American Wigeon/South Carolina/USDA-001743-011/2022
+A/American Wigeon/North Carolina/USDA-001330-023/2022
+A/American Wigeon/South Carolina/USDA-001743-014/2022
+A/American Wigeon/North Carolina/USDA-001330-024/2022
+A/Backyard bird/Alaska/USDA-013107-001/2022
+A/Black Vulture/Florida/USDA-010681-001/2022
+A/American Wigeon/North Carolina/USDA-001330-025/2022
+A/Backyard bird/Alaska/USDA-013107-002/2022
+A/Black Vulture/Florida/USDA-010358-004/2022
+A/Backyard bird/Kansas/USDA-008114-002/2022
+A/Backyard bird/Colorado/USDA-010668-001/2022
+A/Black Vulture/Florida/USDA-009054-001/2022
+A/Backyard bird/Idaho/USDA-012045-002/2022
+A/Backyard bird/Colorado/USDA-011827-001/2022
+A/Black Vulture/Florida/USDA-009055-001/2022
+A/Backyard bird/Illinois/USDA-009720-001/2022
+A/Backyard bird/Colorado/USDA-011827-002/2022
+A/Black Vulture/Florida/USDA-009058-001/2022
+A/Backyard bird/Illinois/USDA-009720-003/2022
+A/Backyard bird/Wisconsin/USDA-013183-003/2022
+A/Black Vulture/Florida/USDA-009058-003/2022
+A/Backyard bird/Iowa/USDA-006114-001/2022
+A/Backyard bird/Wisconsin/USDA-013183-004/2022
+A/Black Vulture/Florida/USDA-009058-004/2022
+A/Backyard bird/Iowa/USDA-008373-001/2022
+A/Backyard bird/Wisconsin/USDA-013183-005/2022
+A/Vulture/Florida/USDA-012327-001/2022
+A/Vulture/Florida/USDA-012327-002/2022
+A/Vulture/Florida/USDA-012327-003/2022
+A/Vulture/Florida/USDA-012327-004/2022
+A/Vulture/Florida/USDA-012336-001/2022
+A/Vulture/Montana/USDA-012936-008/2022
+A/Vulture/Montana/USDA-012936-009/2022
+A/Vulture/Montana/USDA-012936-010/2022
+A/Vulture/Montana/USDA-012936-011/2022
+A/great horned owl/Kansas/W24-005/2023
+A/red-tailed hawk/Kansas/W23-889/2023
+A/blackbird/Texas/24-008354-001/2024
+A/Red tailed hawk/NewYork/8477/2022
+A/avian/Veracruz/CENAPA-18079/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1444/2023
+A/Canada_Goose/BC/AIVPHL-1443/2023
+A/Cackling_Goose/BC/AIVPHL-1436/2023
+A/Dunlin/BC/AIVPHL-1429/2023
+A/Cackling_Goose/BC/AIVPHL-1427/2023
+A/Glaucous_Winged_Gull/BC/AIVPHL-1426/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1370/2023
+A/American_Crow/BC/AIVPHL-1425/2023
+A/Peregrine_Falcon/BC/AIVPHL-1361/2023
+A/American_Crow/BC/AIVPHL-1424/2023
+A/Canada_Goose/BC/AIVPHL-1343/2023
+A/American_Wigeon/BC/AIVPHL-1421/2023
+A/American_Crow/BC/AIVPHL-1246/2023
+A/American_Wigeon/BC/AIVPHL-1420/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1243/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1419/2023
+A/Great_Horned_Owl/BC/AIVPHL-1242/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1433/2023
+A/Barred_Owl/BC/AIVPHL-1238/2023
+A/Great_Blue_Heron/BC/AIVPHL-1417/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1236/2023
+A/Cackling_Goose/BC/AIVPHL-1413/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1227/2023
+A/Cackling_Goose/BC/AIVPHL-1412/2023
+A/Dunlin/BC/AIVPHL-1221/2023
+A/Peregrine_Falcon/BC/AIVPHL-1499/2023
+A/American_Wigeon/BC/AIVPHL-1411/2023
+A/Peregrine_Falcon/BC/AIVPHL-1151/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1498/2023
+A/American_Wigeon/BC/AIVPHL-1410/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1125/2023
+A/Canada_Goose/BC/AIVPHL-1483/2023
+A/Cackling_Goose/BC/AIVPHL-1407/2023
+A/Cackling_Goose/BC/AIVPHL-1406/2023
+A/American_Crow/BC/AIVPHL-1471/2023
+A/Cackling_Goose/BC/AIVPHL-1405/2023
+A/American_Crow/BC/AIVPHL-1469/2023
+A/Cackling_Goose/BC/AIVPHL-1404/2023
+A/Great_Horned_Owl/BC/AIVPHL-1037/2023
+A/American_Crow/BC/AIVPHL-1468/2023
+A/Cooper_s_Hawk/BC/AIVPHL-893/2023
+A/Canada_Goose/BC/AIVPHL-1403/2023
+A/Cooper_s_Hawk/BC/AIVPHL-1027/2023
+A/Peregrine_Falcon/BC/AIVPHL-1465/2023
+A/Canada_Goose/BC/AIVPHL-1402/2023
+A/Cackling_Goose/BC/AIVPHL-876/2023
+A/Barn_Owl/BC/AIVPHL-1464/2023
+A/Canada_Goose/BC/AIVPHL-1401/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1028/2023
+A/Mallard/BC/AIVPHL-1400/2023
+A/Barn_Owl/BC/AIVPHL-1011/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1454/2023
+A/Wood_Duck/BC/AIVPHL-1399/2023
+A/Peregrine_Falcon/BC/AIVPHL-877/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1009/2023
+A/Cackling_Goose/BC/AIVPHL-1398/2023
+A/American_Crow/BC/AIVPHL-864/2022
+A/Barred_Owl/BC/AIVPHL-1008/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1007/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-860/2022
+A/Cackling_Goose/BC/AIVPHL-1394/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-859/2022
+A/Canada_Goose/BC/AIVPHL-1395/2023
+A/Barn_Owl/BC/AIVPHL-995/2023
+A/Great_Horned_Owl/BC/AIVPHL-853/2022
+A/Cooper_s_Hawk/BC/AIVPHL-1393/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-990/2023
+A/Canada_Goose/BC/AIVPHL-844/2022
+A/Great_Horned_Owl/BC/AIVPHL-1388/2023
+A/Barred_Owl/BC/AIVPHL-982/2023
+A/Trumpeter_Swan/BC/AIVPHL-836/2022
+A/Canada_Goose/BC/AIVPHL-1386/2023
+A/Great_Horned_Owl/BC/AIVPHL-981/2023
+A/Great_Blue_Heron/BC/AIVPHL-835/2022
+A/American_Crow/BC/AIVPHL-1384/2023
+A/Trumpeter_Swan/BC/AIVPHL-822/2022
+A/Green_Winged_Teal/BC/AIVPHL-1381/2023
+A/Snow_Goose/BC/AIVPHL-780/2022
+A/Canada_Goose/BC/AIVPHL-1377/2023
+A/Snow_Goose/BC/AIVPHL-777/2022
+A/Snow_Goose/BC/AIVPHL-776/2022
+A/Red_Tailed_Hawk/BC/AIVPHL-1372/2023
+A/Great_Horned_Owl/BC/AIVPHL-956/2023
+A/Peregrine_Falcon/BC/AIVPHL-764/2022
+A/Barrow_s_Goldeneye/BC/AIVPHL-943/2023
+A/Snow_Goose/BC/AIVPHL-727/2022
+A/Dunlin/BC/AIVPHL-940/2023
+A/Lesser_Snow_Goose/BC/AIVPHL-709/2022
+A/Red_Tailed_Hawk/BC/AIVPHL-931/2023
+A/Mallard/BC/AIVPHL-704/2022
+A/American_Crow/BC/AIVPHL-929/2023
+A/Barn_Owl/BC/AIVPHL-926/2023
+A/Long_Eared_Owl/BC/AIVPHL-925/2023
+A/Cooper_s_Hawk/BC/AIVPHL-924/2023
+A/American_Crow/BC/AIVPHL-922/2023
+A/Peregrine_Falcon/BC/AIVPHL-671/2022
+A/American_Crow/BC/AIVPHL-921/2023
+A/Cackling_Goose/BC/AIVPHL-669/2022
+A/Trumpeter_Swan/BC/AIVPHL-667/2022
+A/Canada_Goose/BC/AIVPHL-654/2022
+A/Canada_Goose/BC/AIVPHL-623/2022
+A/Canada_Goose/BC/AIVPHL-611/2022
+A/Bald_Eagle/BC/AIVPHL-532/2022
+A/Chicken/BC/AIVPHL-412/2022
+A/Peregrine_Falcon/BC/AIVPHL-266/2022
+A/Chicken/BC/AIVPHL-153/2022
+A/canada_goose/BC/AIVPHL-221/2022
+A/red-breasted_merganser/BC/AIVPHL-219/2022
+A/canada_goose/BC/AIVPHL-218/2022
+A/great_blue_heron/BC/AIVPHL-209/2022
+A/canada_goose/BC/AIVPHL-213/2022
+A/canada_goose/BC/AIVPHL-203/2022
+A/canada_goose/BC/AIVPHL-195/2022
+A/canada_goose/BC/AIVPHL-186/2022
+A/great_blue_heron/BC/AIVPHL-196/2022
+A/bald_eagle/BC/AIVPHL-199/2022
+A/layer_chicken/BC/AIVPHL-187/2022
+A/chicken/BC/AIVPHL-188/2022
+A/owl/BC/AIVPHL-179/2022
+A/canada_goose/BC/AIVPHL-176/2022
+A/great_horned_owl/BC/AIVPHL-174/2022
+A/wood_duck/BC/AIVPHL-172/2022
+A/canada_goose/BC/AIVPHL-167/2022
+A/great_blue_heron/BC/AIVPHL-165/2022
+A/turkey/BC/AIVPHL-169/2022
+A/canada_goose/BC/AIVPHL-164/2022
+A/canada_goose/BC/AIVPHL-152/2022
+A/canada_goose/BC/AIVPHL-156/2022
+A/northwestern_crow/BC/AIVPHL-158/2022
+A/layer_chicken/BC/AIVPHL-157/2022
+A/american_white_pelican/BC/AIVPHL-148/2022
+A/great_blue_heron/BC/AIVPHL-147/2022
+A/peregrine_falcon/BC/AIVPHL-140/2022
+A/wood_duck/BC/AIVPHL-108/2022
+A/barn_owl/BC/AIVPHL-123/2022
+A/turkey/BC/AIVPHL-128/2022
+A/turkey/BC/AIVPHL-132/2022
+A/turkey/BC/AIVPHL-136/2022
+A/turkey/BC/AIVPHL-104/2022
+A/turkey/BC/AIVPHL-109/2022
+A/turkey/BC/AIVPHL-124/2022
+A/turkey/BC/AIVPHL-133/2022
+A/turkey/BC/AIVPHL-137/2022
+A/turkey/BC/AIVPHL-105/2022
+A/guinea fowl/Minnesota/22-014734-003-original/2022
+A/chicken/Wyoming/22-014920-001-original/2022
+A/chicken/Wyoming/22-014918-001-original/2022
+A/chicken/Wyoming/22-014917-001-original/2022
+A/chicken/Wyoming/22-014916-001-original/2022
+A/chicken/Wisconsin/22-014859-001-original/2022
+A/goose/Washington/22-014744-004-original/2022
+A/goose/Washington/22-014744-003-original/2022
+A/chicken/Washington/22-014744-001-original/2022
+A/chicken/Washington/22-014739-001-original/2022
+A/chicken/Minnesota/22-014734-002-original/2022
+A/chicken/Minnesota/22-014734-001-original/2022
+A/chicken/Idaho/22-014701-002-original/2022
+A/turkey/Idaho/22-014701-001-original/2022
+A/duck/Minnesota/22-014663-004-original/2022
+A/duck/Minnesota/22-014663-003-original/2022
+A/chicken/Minnesota/22-014503-002-original/2022
+A/chicken/Minnesota/22-014503-001-original/2022
+A/guinea fowl/Utah/22-014481-002-original/2022
+A/duck/Utah/22-014481-001-original/2022
+A/goose/Washington/22-014450-001-original/2022
+A/chicken/Washington/22-014449-002-original/2022
+A/chicken/Washington/22-014449-001-original/2022
+A/chicken/Idaho/22-014425-002-original/2022
+A/duck/Pennsylvania/22-014339-002-original/2022
+A/duck/Pennsylvania/22-014339-001-original/2022
+A/chicken/Pennsylvania/22-014338-002-original/2022
+A/chicken/Pennsylvania/22-014338-001-original/2022
+A/duck/Pennsylvania/22-014337-007-original/2022
+A/chicken/Washington/22-014327-003-original/2022
+A/chicken/Utah/22-011468-002-original/2022
+A/chicken/Utah/22-011468-001-original/2022
+A/chicken/Idaho/22-011347-002-original/2022
+A/domestic duck/Indiana/22-011343-001-original/2022
+A/turkey/Minnesota/22-011338-002-original/2022
+A/turkey/Minnesota/22-011338-001-original/2022
+A/turkey/Minnesota/22-011337-002-original/2022
+A/turkey/Minnesota/22-011337-001-original/2022
+A/chicken/Idaho/22-011336-001-original/2022
+A/black vulture/Florida/22-012333-001-original/2022
+A/black vulture/Florida/22-012331-001-original/2022
+A/duck/Michigan/22-010845-003-original/2022
+A/goose/Michigan/22-010845-002-original/2022
+A/goose/Michigan/22-010845-001-original/2022
+A/turkey/Minnesota/22-010773-001-original/2022
+A/turkey/Minnesota/22-010772-004-original/2022
+A/turkey/Minnesota/22-010771-003-original/2022
+A/turkey/Minnesota/22-010771-001-original/2022
+A/turkey/Minnesota/22-010770-003-original/2022
+A/turkey/Minnesota/22-010770-002-original/2022
+A/turkey/South Dakota/22-010765-001-original/2022
+A/chicken/Colorado/22-010668-001-original/2022
+A/goose/North Dakota/22-010657-002-original/2022
+A/chicken/North Dakota/22-010657-001-original/2022
+A/turkey/Minnesota/22-010654-001-original/2022
+A/turkey/Minnesota/22-010652-002-original/2022
+A/turkey/Minnesota/22-010652-001-original/2022
+A/turkey/South Dakota/22-010639-002-original/2022
+A/turkey/South Dakota/22-010639-001-original/2022
+A/Pekin duck/Indiana/22-010624-001-original/2022
+A/Pekin duck/Indiana/22-010611-001-original/2022
+A/chicken/Iowa/22-009819-001-original/2022
+A/chicken/NewYork/NYCVH-168127/2023
+A/chicken/Sonora/CENAPA-18486/2023
+A/chicken/Nebraska/USDA-008467-001/2022
+A/chicken/Minnesota/USDA-010993-001/2022
+A/chicken/Michigan/USDA-012977-001/2022
+A/chicken/Maryland/USDA-007273-002/2022
+A/chicken/Maryland/USDA-006578-001/2022
+A/chicken/Maryland/USDA-006578-002/2022
+A/chicken/Maryland/USDA-006578-005/2022
+A/chicken/Maryland/USDA-006578-013/2022
+A/chicken/Maryland/USDA-006578-014/2022
+A/chicken/Maryland/USDA-006948-001/2022
+A/chicken/Maryland/USDA-007086-001/2022
+A/chicken/Maryland/USDA-007273-001/2022
+A/chicken/Maryland/USDA-007273-003/2022
+A/chicken/Michigan/USDA-012855-005/2022
+A/chicken/North Carolina/USDA-010299-002/2022
+A/chicken/Maryland/USDA-007273-004/2022
+A/chicken/North Carolina/USDA-010929-001/2022
+A/chicken/Maryland/USDA-007273-005/2022
+A/chicken/North Carolina/USDA-010929-002/2022
+A/chicken/Maryland/USDA-008243-001/2022
+A/chicken/North Carolina/USDA-010929-007/2022
+A/chicken/Michigan/USDA-011627-001/2022
+A/chicken/North Dakota/USDA-009337-001/2022
+A/chicken/Missouri/USDA-006569-007/2022
+A/chicken/Michigan/USDA-012855-001/2022
+A/chicken/North Dakota/USDA-009677-001/2022
+A/chicken/Minnesota/USDA-010993-004/2022
+A/chicken/Michigan/USDA-012855-002/2022
+A/chicken/North Dakota/USDA-011109-001/2022
+A/chicken/Minnesota/USDA-010994-001/2022
+A/chicken/Michigan/USDA-012855-003/2022
+A/chicken/North Dakota/USDA-011286-001/2022
+A/chicken/Minnesota/USDA-012373-001/2022
+A/chicken/Michigan/USDA-012855-004/2022
+A/chicken/North Dakota/USDA-012538-001/2022
+A/chicken/Minnesota/USDA-012932-001/2022
+A/chicken/Nebraska/USDA-009006-001/2022
+A/chicken/North Dakota/USDA-012538-002/2022
+A/chicken/Minnesota/USDA-012966-001/2022
+A/chicken/Nebraska/USDA-010905-001/2022
+A/chicken/Oklahoma/USDA-013220-001/2022
+A/chicken/Missouri/USDA-006569-001/2022
+A/chicken/Nebraska/USDA-012756-001/2022
+A/chicken/Pennsylvania/USDA-011531-001/2022
+A/chicken/Missouri/USDA-006569-004/2022
+A/chicken/Wisconsin/USDA-007545-001/2022
+A/chicken/Pennsylvania/USDA-011531-005/2022
+A/chicken/Missouri/USDA-006569-005/2022
+A/chicken/Pennsylvania/USDA-012092-007/2022
+A/chicken/Pennsylvania/USDA-011531-006/2022
+A/chicken/Montana/USDA-010923-004/2022
+A/chicken/Pennsylvania/USDA-012092-008/2022
+A/chicken/Pennsylvania/USDA-011767-001/2022
+A/chicken/Michigan/USDA-013224-001/2022
+A/chicken/Pennsylvania/USDA-012248-001/2022
+A/chicken/Pennsylvania/USDA-011920-001/2022
+A/chicken/Montana/USDA-010923-006/2022
+A/chicken/Pennsylvania/USDA-012578-004/2022
+A/chicken/Kentucky/USDA-004416-003/2022
+A/chicken/Montana/USDA-012040-001/2022
+A/chicken/Pennsylvania/USDA-012742-001/2022
+A/chicken/Kentucky/USDA-004416-002/2022
+A/chicken/Montana/USDA-012040-003/2022
+A/chicken/Utah/USDA-011468-001/2022
+A/chicken/Kentucky/USDA-004416-001/2022
+A/chicken/Montana/USDA-012540-001/2022
+A/chicken/Utah/USDA-011468-002/2022
+A/chicken/Montana/USDA-013053-001/2022
+A/chicken/Utah/USDA-012375-001/2022
+A/chicken/Montana/USDA-013053-002/2022
+A/chicken/Wisconsin/USDA-007545-004/2022
+A/chicken/Montana/USDA-013056-002/2022
+A/chicken/North Carolina/USDA-010298-001/2022
+A/chicken/Wisconsin/USDA-007545-005/2022
+A/chicken/Iowa/USDA-009985-001/2022
+A/chicken/Wisconsin/USDA-011334-002/2022
+A/chicken/Iowa/USDA-007376-007/2022
+A/chicken/Delaware/USDA-006945-002/2022
+A/chicken/Indiana/USDA-012933-001/2022
+A/chicken/Iowa/USDA-007376-001/2022
+A/chicken/Pennsylvania/USDA-012092-005/2022
+A/chicken/Iowa/USDA-007376-003/2022
+A/chicken/Pennsylvania/USDA-012092-003/2022
+A/chicken/Iowa/USDA-007376-005/2022
+A/chicken/Pennsylvania/USDA-012091-001/2022
+A/Gadwall/North Carolina/USDA-002491-002/2022
+A/Gadwall/Georgia/USDA-003669-001/2022
+A/Gadwall/Kentucky/USDA-005154-004/2022
+A/Gadwall/North Carolina/USDA-001330-004/2022
+A/Gadwall/North Carolina/USDA-001330-010/2022
+A/Duck/Idaho/USDA-012046-001/2022
+A/Gadwall/North Carolina/USDA-001330-021/2022
+A/Duck/Idaho/USDA-012047-001/2022
+A/Gadwall/North Carolina/USDA-001330-032/2022
+A/Duck/Indiana/USDA-010611-001/2022
+A/Gadwall/North Carolina/USDA-001672-002/2022
+A/Duck/Indiana/USDA-010624-001/2022
+A/Gadwall/North Carolina/USDA-001996-001/2022
+A/Duck/Indiana/USDA-011946-002/2022
+A/Gadwall/North Carolina/USDA-003150-010/2022
+A/Duck/Indiana/USDA-011946-004/2022
+A/Gadwall/South Carolina/USDA-001743-002/2022
+A/Duck/Montana/USDA-010454-001/2022
+A/Gadwall/South Carolina/USDA-001743-003/2022
+A/Duck/Montana/USDA-010454-003/2022
+A/Duck/Pennsylvania/USDA-013189-003/2022
+A/Gadwall/South Carolina/USDA-001743-004/2022
+A/Duck/Montana/USDA-012040-005/2022
+A/Duck/Montana/USDA-012040-007/2022
+A/Duck/Montana/USDA-013055-005/2022
+A/Duck/Montana/USDA-013055-006/2022
+A/duck/South Carolina/USDA-001743-033/2022
+A/Duck/Montana/USDA-013055-007/2022
+A/Duck/Pennsylvania/USDA-013189-004/2022
+A/Duck/Indiana/USDA-011343-001/2022
+A/Merganser/Pennsylvania/USDA-008909-001/2022
+A/Duck/Florida/USDA-006447-001/2022
+A/Merganser/Pennsylvania/USDA-008909-003/2022
+A/Merganser/Pennsylvania/USDA-008909-004/2022
+A/Merganser/Pennsylvania/USDA-008909-005/2022
+A/Mergus/Minnesota/USDA-011224-001/2022
+A/Mergus/Minnesota/USDA-011231-001/2022
+A/Mergus/North Dakota/USDA-011219-001/2022
+A/Mallard/Ohio/USDA-009209-011/2022
+A/Mallard/Ohio/USDA-009207-012/2022
+A/Mallard/Ohio/USDA-009207-003/2022
+A/Hooded Merganser/Florida/USDA-007915-003/2022
+A/Lesser Scaup/Florida/USDA-010679-001/2022
+A/Hooded Merganser/Michigan/USDA-012056-002/2022
+A/Lesser Scaup/Florida/USDA-004623-002/2022
+A/Hooded Merganser/Minnesota/USDA-012024-001/2022
+A/Lesser Scaup/Florida/USDA-005079-001/2022
+A/Hooded Merganser/Missouri/USDA-007184-001/2022
+A/Mallard/Connecticut/USDA-003935-022/2022
+A/Lesser Scaup/Florida/USDA-005590-003/2022
+A/Mallard/Connecticut/USDA-003935-024/2022
+A/Lesser Scaup/Florida/USDA-005890-001/2022
+A/Mallard/Illinois/USDA-007482-001/2022
+A/Lesser Scaup/Florida/USDA-006133-001/2022
+A/Mallard/Ohio/USDA-009207-002/2022
+A/Mallard/Illinois/USDA-012772-001/2022
+A/Lesser Scaup/Florida/USDA-009053-001/2022
+A/Mallard/New Jersey/USDA-005110-001/2022
+A/Mallard/Iowa/USDA-007265-001/2022
+A/Lesser Scaup/Florida/USDA-009057-001/2022
+A/Mallard/New Hampshire/USDA-003359-036/2022
+A/Mallard/Kentucky/USDA-005153-004/2022
+A/Hooded Merganser/Wisconsin/USDA-011817-001/2022
+A/Mallard/North Carolina/USDA-001330-003/2022
+A/Mallard/New Hampshire/USDA-003359-025/2022
+A/Mallard/New Hampshire/USDA-003359-006/2022
+A/Mallard/Missouri/USDA-012338-001/2022
+A/Mallard/Minnesota/USDA-010035-003/2022
+A/Mallard/Colorado/USDA-009476-001/2022
+A/Mallard/Connecticut/USDA-003935-001/2022
+A/Mallard/Connecticut/USDA-003935-013/2022
+A/Mallard/Connecticut/USDA-003935-014/2022
+A/American Black Duck/Connecticut/USDA-005313-006/2022
+A/American Black Duck/Connecticut/USDA-005313-007/2022
+A/American Black Duck/Connecticut/USDA-005313-008/2022
+A/American Black Duck/Ohio/USDA-009205-005/2022
+A/American Black Duck/Ohio/USDA-009205-010/2022
+A/American Black Duck/Ohio/USDA-009209-007/2022
+A/Wood Duck/Minnesota/USDA-012670-001/2022
+A/Wood Duck/Minnesota/USDA-012759-002/2022
+A/Wood Duck/Minnesota/USDA-012670-002/2022
+A/Wood Duck/Michigan/USDA-009361-015/2022
+A/Wood Duck/Michigan/USDA-011517-001/2022
+A/Wood Duck/Michigan/USDA-012056-009/2022
+A/duck/Louisiana/UGAI22-3875/2022
+A/duck/Minnesota/UGAI22-3834/2022
+A/duck/Louisiana/UGAI22-3889/2022
+A/duck/Minnesota/UGAI22-3846/2022
+A/Eagle/Missouri/USDA-012338-007/2022
+A/Bald Eagle/South Dakota/USDA-009043-001/2022
+A/Bald Eagle/Pennsylvania/USDA-008745-001/2022
+A/Bald Eagle/Pennsylvania/USDA-009884-002/2022
+A/Bald Eagle/South Carolina/USDA-006218-001/2022
+A/Bald Eagle/South Carolina/USDA-006218-002/2022
+A/Bald Eagle/South Carolina/USDA-007918-001/2022
+A/Bald Eagle/South Carolina/USDA-007918-002/2022
+A/Bald Eagle/South Carolina/USDA-008983-001/2022
+A/Bald Eagle/South Carolina/USDA-009803-001/2022
+A/Bald Eagle/South Dakota/USDA-009405-001/2022
+A/Bald Eagle/Wyoming/USDA-013015-001/2022
+A/Bald Eagle/South Dakota/USDA-009685-001/2022
+A/Bald Eagle/Vermont/USDA-009551-001/2022
+A/Bald Eagle/Vermont/USDA-009551-002/2022
+A/eagle/North Carolina/W23-012/2022
+A/red-tailed hawk/MA/22HP00157/2022
+A/Canada Goose/AB/FAV-0505-19/2022
+A/Canada Goose/AB/FAV-0505-08/2022
+A/brown pelican/Panama/22-041124-001-original/2022
+A/northern gannet/MA/22WI00050/2022
+A/snowy owl/MA/22MM00467/2022
+A/snowy owl/MA/22MM00463/2022
+A/snowy owl/MA/22MM00323/2022
+A/Chicken/AB/FAV-0222-01/2022
+A/american crow/MA/22HP00160/2022
+A/Peregrine falcon/California/24_005915-001/2024
+A/peregrine falcon/New York/NYCVH-160820/2022
+A/canada goose/Indiana/24_005146-001/2024
+A/canada goose/New Mexico/24_005749-001/2024
+A/snow goose/California/24_004881-004/2024
+A/snow goose/California/24_004881-002/2024
+A/canada goose/Indiana/24_008719-001/2024
+A/canada goose/Missouri/24_006385-003/2024
+A/snow goose/Colorado/24_007706-001/2024
+A/domestic goose/South Dakota/23-035811-003-original/2023
+A/goose/Wyoming/USDA-010936-001/2022
+A/Graylag Goose/Illinois/USDA-008377-002/2022
+A/Graylag Goose/Illinois/USDA-008377-005/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-003/2022
+A/Lesser Snow Goose White/Iowa/USDA-007679-008/2022
+A/Lesser Snow Goose Blue/Iowa/USDA-007679-006/2022
+A/Lesser Snow Goose Blue/Iowa/USDA-007679-007/2022
+A/goose/Kansas/W22-1154/2022
+A/goose/Louisiana/W22-1146A/2022
+A/goose/North Carolina/W22-1055/2022
+A/goose/Louisiana/W22-1163/2022
+A/goose/Kansas/W22-1143/2022
+A/goose/Idaho/22-012047-001-original/2022
+A/snow goose/Kansas/W22-177B/2022
+A/snow goose/North Dakota/N22-05/2022
+A/snow goose/North Dakota/N22-04/2022
+A/snow goose/North Dakota/N22-06/2022
+A/Gull/Florida/USDA-009801-002/2022
+A/gull/North Carolina/W22-1215A/2022
+A/gull/North Carolina/W1215B/2022
+A/gull/Florida/W22-162/2022
+A/ring-billed gull/Florida/W22-169/2022
+A/mute swan/California/24_005918-001/2024
+A/turkey/Missouri/24_005372-002/2024
+A/turkey/Missouri/24_005372-001/2024
+A/turkey/Missouri/24_005371-002/2024
+A/turkey/Missouri/24_005371-001/2024
+A/turkey/Missouri/24_005369-002/2024
+A/turkey/Missouri/24_005369-001/2024
+A/turkey/South Dakota/24_007379-001/2024
+A/turkey/Minnesota/24_007263-001/2024
+A/red-tailed hawk/Montana/23-034854-001-original/2023
+A/red-tailed hawk/Montana/23-034855-001-original/2023
+A/Great Horned Owl/Minnesota/USDA-010354-001/2022
+A/Great Horned Owl/Florida/USDA-007915-007/2022
+A/Great Horned Owl/Florida/USDA-007915-008/2022
+A/Great Horned Owl/Iowa/USDA-010620-001/2022
+A/Great Horned Owl/Iowa/USDA-010620-002/2022
+A/Great Horned Owl/Minnesota/USDA-011871-012/2022
+A/Great Horned Owl/Iowa/USDA-011678-001/2022
+A/Great Horned Owl/Minnesota/USDA-011871-014/2022
+A/Great Horned Owl/Michigan/USDA-012056-006/2022
+A/Great Horned Owl/Minnesota/USDA-012006-001/2022
+A/Great Horned Owl/Minnesota/USDA-010027-002/2022
+A/Great Horned Owl/Wyoming/USDA-013016-001/2022
+A/Great Horned Owl/Minnesota/USDA-010027-007/2022
+A/Great Horned Owl/North Dakota/USDA-013133-001/2022
+A/Great Horned Owl/Minnesota/USDA-010713-002/2022
+A/Great Horned Owl/North Dakota/USDA-013139-001/2022
+A/Great Horned Owl/Colorado/USDA-011558-001/2022
+A/Great Horned Owl/South Dakota/USDA-008876-001/2022
+A/Great Horned Owl/Minnesota/USDA-011252-001/2022
+A/Great Horned Owl/South Dakota/USDA-008877-001/2022
+A/Black Vulture/Maryland/USDA-012990-001/2022
+A/Black Vulture/Florida/USDA-012637-002/2022
+A/Backyard bird/Minnesota/USDA-009735-003/2022
+A/Backyard bird/Michigan/USDA-011526-001/2022
+A/Backyard bird/Michigan/USDA-011526-002/2022
+A/Backyard bird/Michigan/USDA-011121-001/2022
+A/Backyard bird/Michigan/USDA-011526-003/2022
+A/Backyard bird/Michigan/USDA-011121-002/2022
+A/Backyard bird/Michigan/USDA-012454-001/2022
+A/Backyard bird/Minnesota/USDA-013222-004/2022
+A/Backyard bird/Michigan/USDA-012454-002/2022
+A/Backyard bird/Minnesota/USDA-013223-003/2022
+A/Backyard bird/Minnesota/USDA-009181-003/2022
+A/Backyard bird/South Dakota/USDA-009194-002/2022
+A/Backyard bird/Minnesota/USDA-009735-001/2022
+A/Backyard bird/North Dakota/USDA-010141-001/2022
+A/Backyard bird/Minnesota/USDA-010928-001/2022
+A/Backyard bird/North Dakota/USDA-010657-001/2022
+A/Backyard bird/Michigan/USDA-011521-004/2022
+A/Backyard bird/North Dakota/USDA-010657-002/2022
+A/Hawk/Minnesota/USDA-013128-007/2022
+A/Backyard bird/Minnesota/USDA-010928-002/2022
+A/black vulture/Georgia/W22-719B/2022
+A/black vulture/North Carolina/W22-1213/2022
+A/great-tailed grackle/Kansas/W22-1223A/2022
+A/great-tailed grackle/Kansas/W22-1223B/2022
+A/double-crested cormorant/North Carolina/W22-1215C/2022
+A/brown pelican/North Carolina/W23-019/2022
+A/great-tailed grackle/Kansas/W22-1223C/2022
+A/Cooper's hawk/Kansas/W22-1206/2022
+A/American green-winged teal/Texas/UGAI22-3462/2022
+A/red-tailed hawk/Kansas/W22-1226/2022
+A/hawk/Kansas/W22-1155/2022
+A/vulture/Tennessee/W22-1149/2022
+A/vulture/Tennessee/W22-1150B/2022
+A/vulture/North Carolina/W22-1051A/2022
+A/vulture/Georgia/W22-1057D/2022
+A/vulture/Georgia/W22-1057B/2022
+A/vulture/Georgia/W22-1049/2022
+A/vulture/South Carolina/W22-1080B/2022
+A/vulture/South Carolina/W22-1112/2022
+A/vulture/North Carolina/W22-1078/2022
+A/vulture/Georgia/W22-1048/2022
+A/western sandpiper/Washington/24_004707-001/2023
+A/western gull/California/24_004708-001/2024
+A/crow/Illinois/24_004479-002/2024
+A/crow/Illinois/24_004479-001/2024
+A/great horned owl/Oregon/24_006223-001/2024
+A/grackle/Texas/24_008765-002/2024
+A/american crow/Iowa/24_006634-001/2024
+A/blackbird/Texas/24_008357-001/2024
+A/grackle/Texas/24_008356-001/2024
+A/grackle/Texas/24_008356-003/2024
+A/turkey vulture/California/24_007419-001/2024
+A/common raven/California/24_007417-001/2024
+A/American wigeon/Ohio/24-008552-021/2023
+A/chicken/Maine/24-007946-001/2024
+A/turkey/South Dakota/24_007379-002/2024
+A/Canada goose/South Carolina/24-004559-002/2024
+A/mallard/New Hampshire/24-004334-044/2024
+A/duck/Maine/24-004330-036/2024
+A/mallard/Maine/24-004330-001/2024
+A/wood duck/Mississippi/24-004235-001/2024
+A/mallard/Colorado/24-003181-003/2024
+A/turkey/Minnesota/23-037040-001/2023
+A/turkey/Minnesota/23-037039-001/2023
+A/chicken/Minnesota/23-037030-001/2023
+A/chicken/South Dakota/23-037627-001/2023
+A/turkey/South Dakota/23-035084-001/2023
+A/turkey/Missouri/23-034952-002/2023
+A/chicken/California/23-040664-010-original/2023
+A/domestic goose/Minnesota/24-000764-003-original/2024
+A/chicken/Minnesota/24-000764-001-original/2024
+A/chicken/Maine/24-000724-003-original/2024
+A/chicken/Maine/24-000724-002-original/2024
+A/chicken/Maine/24-000724-001-original/2024
+A/chicken/Colorado/24-000499-001-original/2024
+A/chicken/California/24-000494-002-original/2024
+A/domestic goose/California/24-000492-001-original/2024
+A/turkey/Wisconsin/24-000378-003-original/2024
+A/turkey/Wisconsin/24-000378-002-original/2024
+A/turkey/Wisconsin/24-000378-001-original/2024
+A/chicken/Kansas/24-000250-002-original/2023
+A/chicken/Idaho/23-034565-002-original/2023
+A/chicken/Idaho/23-034565-001-original/2023
+A/pelican/Guatemala/23-003730-002-original/2023
+A/pelican/Guatemala/23-003730-001-original/2023
+A/chicken/Colorado/23-034666-002-original/2023
+A/chicken/Colorado/23-034666-001-original/2023
+A/chicken/North Dakota/23-034577-001-original/2023
+A/chicken/Iowa/23-034841-001-original/2023
+A/chicken/Iowa/23-034842-002-original/2023
+A/chicken/Iowa/23-034842-001-original/2023
+A/American white pelican/Iowa/23-034843-001-original/2023
+A/pheasant/Iowa/23-034844-001-original/2023
+A/pheasant/Iowa/23-034845-002-original/2023
+A/pheasant/Iowa/23-034845-001-original/2023
+A/peregrine falcon/Iowa/23-034846-001-original/2023
+A/chicken/Iowa/23-034847-001-original/2023
+A/chicken/Montana/23-034856-002-original/2023
+A/turkey/Minnesota/23-034899-002-original/2023
+A/turkey/Minnesota/23-034899-001-original/2023
+A/turkey/Minnesota/23-034904-002-original/2023
+A/turkey/Minnesota/23-034904-001-original/2023
+A/domestic goose/Texas/23-034913-001-original/2023
+A/Canada goose/Maryland/23-034924-001-original/2023
+A/chicken/Oregon/23-034934-001-original/2023
+A/chicken/Oregon/23-034937-001-original/2023
+A/chicken/North Dakota/23-035040-001-original/2023
+A/chicken/Michigan/23-035041-001-original/2023
+A/turkey/North Dakota/23-035082-002-original/2023
+A/turkey/North Dakota/23-035082-001-original/2023
+A/chicken/Oregon/23-035544-002-original/2023
+A/chicken/Oregon/23-035544-001-original/2023
+A/Canada goose/Maryland/23-034924-007-original/2023
+A/Canada goose/Maryland/23-034924-005-original/2023
+A/chicken/Oregon/23-035544-005-original/2023
+A/chicken/Oregon/23-035544-004-original/2023
+A/chicken/Oregon/23-035545-002-original/2023
+A/chicken/Oregon/23-035545-001-original/2023
+A/chicken/Iowa/23-035546-002-original/2023
+A/chicken/Iowa/23-035546-001-original/2023
+A/turkey/Minnesota/23-035616-002-original/2023
+A/domestic goose/Florida/23-035656-001-original/2023
+A/chicken/Florida/23-035663-001-original/2023
+A/turkey/Minnesota/23-035616-001-original/2023
+A/turkey/Minnesota/23-035802-003-original/2023
+A/turkey/Minnesota/23-035802-002-original/2023
+A/turkey/Minnesota/23-035802-001-original/2023
+A/chicken/South Dakota/23-035811-001-original/2023
+A/chicken/South Dakota/23-035815-001-original/2023
+A/turkey/South Dakota/23-035816-002-original/2023
+A/domestic duck/California/23-036543-002-original/2023
+A/domestic duck/California/23-036543-001-original/2023
+A/chicken/South Dakota/23-036549-001-original/2023
+A/turkey/South Dakota/23-036552-002-original/2023
+A/turkey/South Dakota/23-036552-001-original/2023
+A/turkey/South Dakota/23-036553-002-original/2023
+A/turkey/South Dakota/23-036553-001-original/2023
+A/domestic goose/Wisconsin/23-036555-001-original/2023
+A/chicken/New Mexico/23-036561-001-original/2023
+A/turkey/South Dakota/23-036673-002-original/2023
+A/turkey/South Dakota/23-036673-001-original/2023
+A/turkey/South Dakota/23-036674-002-original/2023
+A/turkey/South Dakota/23-036674-001-original/2023
+A/turkey/South Dakota/23-036675-002-original/2023
+A/turkey/South Dakota/23-036675-001-original/2023
+A/turkey/South Dakota/23-036676-002-original/2023
+A/turkey/South Dakota/23-036676-001-original/2023
+A/chicken/Texas/23-036713-001-original/2023
+A/chicken/Maryland/23-036719-001-original/2023
+A/turkey/Minnesota/23-036742-003-original/2023
+A/turkey/Minnesota/23-036742-002-original/2023
+A/turkey/Minnesota/23-036744-001-original/2023
+A/turkey/Minnesota/23-036745-001-original/2023
+A/chicken/Florida/23-036761-002-original/2023
+A/chicken/Ohio/23-036779-002-original/2023
+A/chicken/Ohio/23-036779-001-original/2023
+A/turkey/Wisconsin/23-036896-002-original/2023
+A/turkey/Wisconsin/23-036896-001-original/2023
+A/turkey/South Dakota/23-036898-002-original/2023
+A/turkey/South Dakota/23-036898-001-original/2023
+A/turkey/Minnesota/23-036928-002-original/2023
+A/turkey/Minnesota/23-036928-001-original/2023
+A/turkey/Minnesota/23-036929-001-original/2023
+A/turkey/Missouri/23-034952-002-original/2023
+A/guinea fowl/New Jersey/23-027703-012-original/2023
+A/chicken/New Jersey/23-027703-001-original/2023
+A/turkey/Minnesota/23-034438-002-original/2023
+A/turkey/Minnesota/23-034438-001-original/2023
+A/turkey/South Dakota/23-034372-002-original/2023
+A/turkey/South Dakota/23-034372-001-original/2023
+A/turkey/South Dakota/23-034369-002-original/2023
+A/turkey/South Dakota/23-034369-001-original/2023
+A/turkey/Minnesota/23-034358-002-original/2023
+A/turkey/Minnesota/23-034358-001-original/2023
+A/chicken/Montana/23-034346-007-original/2023
+A/chicken/Montana/23-034346-006-original/2023
+A/turkey/Minnesota/23-034013-002-original/2023
+A/turkey/Minnesota/23-034013-001-original/2023
+A/chicken/Montana/23-034346-005-original/2023
+A/chicken/Montana/23-034345-002-original/2023
+A/chicken/Utah/23-034218-001-original/2023
+A/turkey/South Dakota/23-034174-002-original/2023
+A/turkey/South Dakota/23-034174-001-original/2023
+A/gyrfalcon/Idaho/23-034082-001-original/2023
+A/domestic goose/Alaska/23-034050-002-original/2023
+A/chicken/Alaska/23-034050-001-original/2023
+A/chicken/Missouri/23-033857-002-original/2023
+A/chicken/Missouri/23-033857-001-original/2023
+A/chicken/Iowa/23-033841-002-original/2023
+A/chicken/Iowa/23-033841-001-original/2023
+A/domestic duck/Iowa/23-033840-003-original/2023
+A/chicken/Minnesota/23-033671-002-original/2023
+A/chicken/Minnesota/23-033671-001-original/2023
+A/chicken/Minnesota/23-033668-001-original/2023
+A/mallard/Iowa/23-033661-002-original/2023
+A/turkey/South Dakota/23-033623-002-original/2023
+A/turkey/South Dakota/23-033623-001-original/2023
+A/turkey/Minnesota/23-033304-002-original/2023
+A/turkey/Minnesota/23-033304-001-original/2023
+A/chicken/Tennessee/23-033119-001-original/2023
+A/chicken/Arkansas/23-033113-002-original/2023
+A/turkey/Minnesota/23-033106-002-original/2023
+A/turkey/Minnesota/23-033106-001-original/2023
+A/turkey/South Dakota/23-033096-002-original/2023
+A/turkey/South Dakota/23-033096-001-original/2023
+A/chicken/Oklahoma/23-033090-001-original/2023
+A/guinea fowl/Oklahoma/23-033516-001-original/2023
+A/chicken/Alabama/23-033467-002-original/2023
+A/chicken/Alabama/23-033467-001-original/2023
+A/turkey/Iowa/23-033286-001-original/2023
+A/king vulture/Arizona/23-033233-001-original/2023
+A/crested jay/Arizona/23-033231-002-original/2023
+A/chicken/Alaska/23-032968-001-original/2023
+A/guinea fowl/Alaska/23-032967-003-original/2023
+A/domestic goose/Alaska/23-032967-002-original/2023
+A/chicken/Alaska/23-032967-001-original/2023
+A/chicken/Washington/23-032826-001-original/2023
+A/swan/Texas/23-030412-001-original/2023
+A/turkey/Utah/23-030333-003-original/2023
+A/turkey/Utah/23-030331-005-original/2023
+A/turkey/Utah/23-030331-004-original/2023
+A/great horned owl/Idaho/23-030180-001-original/2023
+A/peacock/Oklahoma/23-031171-001-original/2023
+A/turkey/Minnesota/23-030962-002-original/2023
+A/chicken/North Dakota/23-030961-001-original/2023
+A/domestic duck/Montana/23-030959-002-original/2023
+A/chicken/Colorado/23-030833-003-original/2023
+A/chicken/Colorado/23-030833-001-original/2023
+A/chicken/North Dakota/23-030824-001-original/2023
+A/black-legged kittiwake/Alaska/23-029675-001-original/2023
+A/turkey/Minnesota/23-030402-003-original/2023
+A/turkey/Minnesota/23-030402-002-original/2023
+A/turkey/Minnesota/23-030402-001-original/2023
+A/turkey/Utah/23-030333-002-original/2023
+A/turkey/Utah/23-030333-001-original/2023
+A/turkey/Utah/23-030331-003-original/2023
+A/turkey/Utah/23-030331-002-original/2023
+A/chicken/Montana/23-030330-002-original/2023
+A/chicken/Montana/23-030330-001-original/2023
+A/turkey/Utah/23-030214-001-original/2023
+A/turkey/Utah/23-030211-003-original/2023
+A/turkey/Utah/23-030211-002-original/2023
+A/Swainson's hawk/Montana/23-029229-001-original/2023
+A/bald eagle/Unknown/23-029035-007-original/2023
+A/bald eagle/Unknown/23-029035-005-original/2022
+A/bald eagle/Oregon/23-028286-001-original/2023
+A/turkey/South Dakota/23-029852-001-original/2023
+A/domestic duck/Idaho/23-029624-001-original/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1450/2023
+A/Canada_Goose/BC/AIVPHL-1448/2023
+A/Red_Tailed_Hawk/BC/AIVPHL-1445/2023
+A/great horned owl/Idaho/23-017158-001-original/2023
+A/turkey vulture/California/23-016941-001-original/2023
+A/turkey vulture/California/23-016937-001-original/2023
+A/turkey vulture/Montana/23-016828-001-original/2023
+A/turkey vulture/Pennsylvania/23-015073-001-original/2023
+A/peregrine falcon/Pennsylvania/23-016471-001-original/2023
+A/American crow/New York/23-016152-002-original/2023
+A/Cooper's hawk/Montana/23-016105-001-original/2023
+A/bald eagle/Minnesota/23-015429-001-original/2023
+A/American raven/New York/23-015413-001-original/2023
+A/great horned owl/Colorado/23-015245-001-original/2023
+A/black vulture/Pennsylvania/23-015076-001-original/2023
+A/bald eagle/Pennsylvania/23-015074-001-original/2023
+A/black vulture/Pennsylvania/23-015072-001-original/2023
+A/American crow/Pennsylvania/23-015045-001-original/2023
+A/bald eagle/Pennsylvania/23-015042-001-original/2023
+A/turkey vulture/Pennsylvania/23-015040-001-original/2023
+A/great horned owl/Wyoming/23-014892-001-original/2023
+A/red-tailed hawk/New York/23-014343-001-original/2023
+A/turkey vulture/Utah/23-014335-001-original/2023
+A/turkey vulture/Utah/23-014334-001-original/2023
+A/Swainson's hawk/Colorado/23-014329-001-original/2023
+A/red-tailed hawk/New York/23-014131-001-original/2023
+A/Canada goose/New York/23-014011-001-original/2023
+A/American crow/New York/23-014010-001-original/2023
+A/red-tailed hawk/New York/23-014008-001-original/2023
+A/Cooper'ss hawk/Wyoming/23-013975-001-original/2023
+A/turkey vulture/Wyoming/23-013715-001-original/2023
+A/Canada goose/New York/23-013244-001-original/2023
+A/red-tailed hawk/New York/23-013242-001-original/2023
+A/barn owl/Idaho/23-013072-002-original/2023
+A/turkey vulture/Utah/23-012749-001-original/2023
+A/turkey vulture/Utah/23-012747-001-original/2023
+A/turkey vulture/Wyoming/23-012565-001-original/2023
+A/red-shouldered hawk/New York/23-012563-001-original/2023
+A/red-tailed hawk/Nevada/23-012114-001-original/2023
+A/sanderling/California/23-012068-001-original/2023
+A/red-tailed hawk/South Dakota/23-012031-001-original/2023
+A/sanderling/Oregon/23-011964-001-original/2023
+A/sanderling/Oregon/23-011962-001-original/2023
+A/great horned owl/Montana/23-011850-001-original/2023
+A/mute swan/Massachusetts/23-011626-001-original/2023
+A/cormorant/California/23-011452-003-original/2023
+A/turkey vulture/California/23-011452-002-original/2023
+A/gull/California/23-011452-001-original/2023
+A/turkey vulture/Colorado/23-011447-001-original/2023
+A/peregrine falcon/California/23-011277-001-original/2023
+A/western gull/California/23-011273-002-original/2023
+A/western gull/California/23-011273-001-original/2023
+A/red-tailed hawk/Montana/23-011216-001-original/2023
+A/hawk/Iowa/23-011213-001-original/2023
+A/great horned owl/Idaho/23-011169-003-original/2023
+A/magpie/Idaho/23-011169-002-original/2023
+A/red-tailed hawk/Nevada/23-011168-002-original/2023
+A/turkey vulture/New York/23-011005-001-original/2023
+A/American crow/Iowa/23-010832-002-original/2023
+A/glaucous gull/California/23-010132-001-original/2023
+A/Western screech owl/Washington/23-010027-001-original/2023
+A/red-tailed hawk/Minnesota/23-010018-001-original/2023
+A/red-tailed hawk/Connecticut/23-009886-001-original/2023
+A/red-tailed hawk/Connecticut/23-009880-001-original/2023
+A/red-tailed hawk/Pennsylvania/23-009487-001-original/2023
+A/red-tailed hawk/Pennsylvania/23-009486-001-original/2023
+A/red-tailed hawk/Kansas/23-009211-001-original/2023
+A/snowy egret/California/23-009161-004-original/2023
+A/peregrine falcon/California/23-009161-001-original/2023
+A/great horned owl/California/23-009156-002-original/2023
+A/great horned owl/Colorado/23-007822-001-original/2023
+A/red-tailed hawk/Colorado/23-008901-001-original/2023
+A/red-tailed hawk/Iowa/23-008517-001-original/2023
+A/sanderling/Oregon/23-008234-001-original/2023
+A/Canada goose/New York/23-008112-001-original/2023
+A/bald eagle/South Carolina/23-008111-002-original/2023
+A/bald eagle/South Carolina/23-008111-001-original/2023
+A/American crow/New York/23-009037-001-original/2023
+A/peregrine falcon/New York/23-009036-001-original/2023
+A/American crow/New York/23-009035-001-original/2023
+A/great horned owl/Colorado/23-007956-001-original/2023
+A/American crow/Utah/23-007867-006-original/2023
+A/red-tailed hawk/Utah/23-007867-003-original/2023
+A/American crow/Iowa/23-007781-002-original/2023
+A/American crow/Iowa/23-007468-001-original/2023
+A/black vulture/Louisiana/23-007375-001-original/2023
+A/crow/Minnesota/23-007350-001-original/2023
+A/Canada goose/Ohio/23-007195-008-original/2023
+A/Canada goose/Ohio/23-007195-005-original/2023
+A/Canada goose/Ohio/23-007195-003-original/2023
+A/Canada goose/Ohio/23-007195-001-original/2023
+A/red-tailed hawk/Colorado/23-006671-001-original/2023
+A/Canada goose/New York/23-006664-001-original/2023
+A/American crow/New York/23-006663-001-original/2023
+A/great horned owl/California/23-006649-001-original/2023
+A/red-tailed hawk/California/23-006644-003-original/2023
+A/red-tailed hawk/California/23-006644-002-original/2023
+A/sanderling/California/23-006644-001-original/2023
+A/Canada goose/New York/23-006363-001-original/2023
+A/bald eagle/South Carolina/23-006091-001-original/2023
+A/Canada goose/Pennsylvania/23-006011-003-original/2023
+A/Canada goose/Pennsylvania/23-006011-002-original/2023
+A/Canada goose/Pennsylvania/23-006011-001-original/2023
+A/bald eagle/Maryland/23-005987-001-original/2023
+A/Cooper's hawk/Colorado/23-005887-001-original/2023
+A/great horned owl/Colorado/23-005885-001-original/2023
+A/turkey vulture/California/23-005883-001-original/2023
+A/great horned owl/California/23-005879-001-original/2023
+A/peregrine falcon/New York/23-005700-001-original/2023
+A/Canada goose/New York/23-005699-001-original/2023
+A/Canada goose/New York/23-005698-001-original/2023
+A/American crow/New York/23-005695-001-original/2023
+A/great horned owl/Colorado/23-005620-001-original/2023
+A/great horned owl/Colorado/23-005619-001-original/2023
+A/red-tailed hawk/Colorado/23-005618-001-original/2023
+A/Cooper's s hawk/Colorado/23-005617-001-original/2023
+A/red-tailed hawk/New York/23-005536-001-original/2023
+A/sanderling/California/23-005401-001-original/2023
+A/red-tailed hawk/Wyoming/23-005384-001-original/2023
+A/American crow/New York/23-005128-001-original/2023
+A/great horned owl/New York/23-005127-001-original/2023
+A/red-tailed hawk/Colorado/23-005080-001-original/2023
+A/great horned owl/Montana/23-004958-001-original/2023
+A/American crow/New York/23-004806-001-original/2023
+A/great horned owl/Colorado/23-004706-001-original/2023
+A/magpie/Colorado/23-004705-001-original-/2023
+A/black vulture/Virginia/23-004611-001-original/2023
+A/Cooper's hawk/New Mexico/23-004581-001-original/2023
+A/brown pelican/Florida/23-004148-001-original/2023
+A/chicken/Panama/23-004630-005-original/2023
+A/American Crow/PEI/FAV-0019-6/2022
+A/American Crow/PEI/FAV-0019-52022
+A/American Crow/PEI/FAV-0019-4/2022
+A/American Crow/PEI/FAV-0019-3/2022
+A/American Crow/PEI/FAV-0019-2/2022
+A/snow goose/South Dakota/22-038501-002-original/2022
+A/snow goose/South Dakota/22-038501-001-original/2022
+A/Canada goose/California/246038/2022
+A/eared grebe/North Dakota/245625/2022
+A/neotropic cormorant/Arizona/245467/2022
+A/turkey/Minnesota/22-010654-002-original/2022
+A/duck/Washington/22-016021-002-original/2022
+A/duck/Washington/22-016021-001-original/2022
+A/Pekin duck/Pennsylvania/22-015943-001-original/2022
+A/chicken/Wisconsin/22-015940-001-original/2022
+A/turkey/Minnesota/22-015885-002-original/2022
+A/turkey/Minnesota/22-015885-001-original/2022
+A/chicken/Wyoming/22-015810-002-original/2022
+A/chicken/Wyoming/22-015810-001-original/2022
+A/turkey/Minnesota/22-015759-003-original/2022
+A/chicken/Minnesota/22-015759-002-original/2022
+A/chicken/Minnesota/22-015759-001-original/2022
+A/chicken/Idaho/22-015744-001-original/2022
+A/chicken/South Dakota/22-015737-001-original/2022
+A/chicken/Idaho/22-015657-002-original/2022
+A/chicken/Idaho/22-015657-001-original/2022
+A/chicken/Idaho/22-015656-001-original/2022
+A/chicken/Idaho/22-015655-001-original/2022
+A/chicken/Idaho/22-015654-001-original/2022
+A/duck/Colorado/22-015599-001-original/2022
+A/chicken/Indiana/22-015386-002-original/2022
+A/Pekin duck/Pennsylvania/22-015427-002-original/2022
+A/duck/Idaho/22-015410-002-original/2022
+A/chicken/Idaho/22-015410-001-original/2022
+A/chicken/Idaho/22-015409-001-original/2022
+A/chicken/Idaho/22-015408-001-original/2022
+A/chicken/Idaho/22-015407-001-original/2022
+A/turkey/Minnesota/22-015400-002-original/2022
+A/turkey/Minnesota/22-015400-001-original/2022
+A/chicken/Minnesota/22-015398-002-original/2022
+A/chicken/Minnesota/22-015398-001-original/2022
+A/Pekin duck/Pennsylvania/22-015337-003-original/2022
+A/Pekin duck/Pennsylvania/22-015337-001-original/2022
+A/duck/Idaho/22-015275-002-original/2022
+A/duck/Idaho/22-015275-001-original/2022
+A/chicken/Idaho/22-015271-002-original/2022
+A/duck/New Jersey/22-015259-002-original/2022
+A/duck/New Jersey/22-015259-001-original/2022
+A/goose/Utah/22-015245-002-original/2022
+A/chicken/Utah/22-015245-001-original/2022
+A/chicken/Illinois/22-015233-006-original/2022
+A/chicken/Illinois/22-015233-005-original/2022
+A/chicken/Oregon/22-015228-001-original/2022
+A/chicken/Washington/22-015210-001-original/2022
+A/chicken/Pennsylvania/22-015201-002-original/202
+A/chicken/Pennsylvania/22-015201-001-original/2022
+A/chicken/North Dakota/22-015199-002-original/2022
+A/chicken/North Dakota/22-015199-001-original/2022
+A/chicken/Idaho/22-015073-001-original/2022
+A/chicken/Wisconsin/22-015068-005-original/2022
+A/chicken/Wisconsin/22-015068-003-original/2022
+A/chicken/Pennsylvania/22-015036-002-original/2022
+A/chicken/Pennsylvania/22-015036-001-original/2022
+A/turkey/Wisconsin/22-014948-001-original/2022
+A/goose/Idaho/22-014944-001-original/2022
+A/chicken/Idaho/22-014942-001-original/2022
+A/turkey/Minnesota/22-012036-002-original/2022
+A/turkey/Minnesota/22-012036-001-original/2022
+A/turkey/Minnesota/22-012034-001-original/2022
+A/duck/Indiana/22-011946-004-original/2022
+A/duck/Indiana/22-011946-002-original/2022
+A/chicken/Pennsylvania/22-011921-002-original/2022
+A/chicken/Pennsylvania/22-011920-001-original/2022
+A/chicken/Colorado/22-011827-002-original/2022
+A/Indian Runner duck/Colorado/22-011827-001-original/2022
+A/chicken/Colorado/22-011826-002-original/2022
+A/chicken/Colorado/22-011826-001-original/2022
+A/turkey/Minnesota/22-011796-002-original/2022
+A/turkey/Minnesota/22-011796-001-original/2022
+A/turkey/Minnesota/22-011795-001-original/2022
+A/turkey/Minnesota/22-011794-002-original/2022
+A/turkey/Minnesota/22-011794-001-original/2022
+A/turkey/Minnesota/22-011793-002-original/2022
+A/turkey/Minnesota/22-011793-001-original/2022
+A/turkey/Minnesota/22-011792-002-original/2022
+A/turkey/Minnesota/22-011792-001-original/2022
+A/turkey/Minnesota/22-011791-004-original/2022
+A/turkey/Minnesota/22-011791-003-original/2022
+A/turkey/Minnesota/22-011790-002-original/2022
+A/turkey/Minnesota/22-011789-002-original/2022
+A/turkey/Minnesota/22-011789-001-original/2022
+A/turkey/Minnesota/22-011787-002-original/2022
+A/turkey/Minnesota/22-011787-001-original/2022
+A/chicken/North Dakota/22-011778-001-original/2022
+A/chicken/Idaho/22-011775-002-original/2022
+A/guinea fowl/Idaho/22-011775-001-original/2022
+A/chicken/Pennsylvania/22-011767-001-original/2022
+A/chicken/Michigan/22-011627-001-original/2022
+A/chicken/Pennsylvania/22-011531-002-original/2022
+A/chicken/Pennsylvania/22-011531-001-original/2022
+A/chicken/Michigan/22-011526-003-original/2022
+A/domestic duck/Michigan/22-011526-002-original/2022
+A/chicken/Michigan/22-011526-001-original/2022
+A/quail/Michigan/22-011521-005-original/2022
+A/chicken/Michigan/22-011521-004-original/2022
+A/chicken/Michigan/22-011521-003-original/2022
+A/domestic duck/Michigan/22-011521-001-original/2022
+A/turkey/Wisconsin/22-011508-002-original/2022
+A/turkey/Wisconsin/22-011508-001-original/2022
+A/turkey/Montana/22-028879-001-original/2022
+A/chicken/Pennsylvania/22-012092-010-original/2022
+A/chicken/Michigan/22-013961-001-original/2022
+A/bald eagle/Wyoming/22-013015-001-original/2022
+A/Cooper's hawk/Minnesota/22-012931-001-original/2022
+A/black vulture/Maryland/22-012407-001-original/2022
+A/turkey/Iowa/22-012098-001-original/2022
+A/Canada goose/Wyoming/22-011671-001-original/2022
+A/chicken/Minnesota/22-010994-001-original/2022
+A/chicken/Wisconsin/22-011334-003-original/2022
+A/chicken/Wisconsin/22-011334-002-original/2022
+A/chicken/North Dakota/22-011286-001-original/2022
+A/chicken/Wisconsin/22-011213-002-original/2022
+A/chicken/Wisconsin/22-011213-001-original/2022
+A/turkey/Minnesota/22-011142-002-original/2022
+A/turkey/Minnesota/22-011142-001-original/2022
+A/turkey/Minnesota/22-011141-002-original/2022
+A/turkey/Minnesota/22-011141-001-original/2022
+A/turkey/Minnesota/22-011140-001-original/2022
+A/chicken/Montana/22-010923-004-original/2022
+A/domestic goose/Michigan/22-011121-005-original/2022
+A/chicken/Michigan/22-011121-003-original/2022
+A/domestic duck/Michigan/22-011121-002-original/2022
+A/chicken/Michigan/22-011121-001-original/2022
+A/turkey/Kansas/22-011119-004-original/2022
+A/chicken/North Dakota/22-011109-001-original/2022
+A/pheasant/South Dakota/22-011098-001-original/2022
+A/turkey/Minnesota/22-010995-002-original/2022
+A/turkey/Minnesota/22-010995-001-original/2022
+A/chicken/Minnesota/22-010994-002-original/2022
+A/chicken/Minnesota/22-010993-004-original/2022
+A/chicken/Minnesota/22-010993-001-original/2022
+A/turkey/Minnesota/22-010992-002-original/2022
+A/turkey/Minnesota/22-010992-001-original/2022
+A/turkey/Minnesota/22-010991-002-original/2022
+A/turkey/Minnesota/22-010991-001-original/2022
+A/chicken/North Dakota/22-010977-002-original/2022
+A/chicken/North Dakota/22-010977-001-original/2022
+A/turkey/Wisconsin/22-010935-002-original/2022
+A/chicken/North Carolina/22-010929-002-original/2022
+A/chicken/North Carolina/22-010929-001-original/2022
+A/domestic duck/Minnesota/22-010928-004-original/2022
+A/guinea fowl/Minnesota/22-010928-003-original/2022
+A/turkey/Minnesota/22-010928-002-original/2022
+A/chicken/Minnesota/22-010928-001-original/2022
+A/chicken/Montana/22-010923-005-original/2022
+A/chicken/Nebraska/22-010905-001-original/2022
+A/Catalina macaw/Michigan/22-010848-002-original/2022
+A/Amazon parrot/Michigan/22-010848-001-original/2022
+A/turkey/Minnesota/22-010464-002-original/2022
+A/turkey/Minnesota/22-010464-001-original/2022
+A/turkey/Minnesota/22-010463-002-original/2022
+A/Cascade duck/Montana/22-010454-003-original/2022
+A/Cascade duck/Montana/22-010454-001-original/2022
+A/turkey/North Carolina/22-010448-003-original/2022
+A/turkey/North Carolina/22-010448-001-original/2022
+A/chicken/Montana/22-010445-003-original/2022
+A/chicken/Montana/22-010445-001-original/2022
+A/chicken/Wyoming/22-010378-001-original/2022
+A/turkey/South Dakota/22-010346-002-original/2022
+A/turkey/South Dakota/22-010346-001-original/2022
+A/turkey/Wisconsin/22-010325-003-original/2022
+A/chicken/Wisconsin/22-010325-001-original/2022
+A/domestic duck/New York/22-010321-003-original/2022
+A/chicken/New York/22-010321-002-original/2022
+A/chicken/New York/22-010321-001-original/2022
+A/turkey/Minnesota/22-010312-004-original/2022
+A/turkey/Minnesota/22-010312-001-original/2022
+A/chicken/North Carolina/22-010299-002-original/2022
+A/chicken/North Carolina/22-010298-002-original/2022
+A/chicken/North Carolina/22-010298-001-original/2022
+A/turkey/Missouri/22-010296-001-original/2022
+A/guinea fowl/New York/22-010200-003-original/2022
+A/chicken/New York/22-010200-002-original/2022
+A/goose/Maine/22-010181-002-original/2022
+A/guinea fowl/Maine/22-010181-001-original/2022
+A/chicken/Wyoming/22-010157-002-original/2022
+A/chicken/Wyoming/22-010157-001-original/2022
+A/chicken/Nebraska/22-010155-001-original/2022
+A/turkey/North Carolina/22-010146-002-original/2022
+A/turkey/North Carolina/22-010146-001-original/2022
+A/turkey/North Carolina/22-010145-002-original/2022
+A/turkey/North Carolina/22-010145-001-original/2022
+A/turkey/North Carolina/22-010144-002-original/2022
+A/turkey/North Carolina/22-010144-001-original/2022
+A/turkey/Missouri/22-010142-001-original/2022
+A/chicken/North Dakota/22-010141-001-original/2022
+A/turkey/South Dakota/22-010139-002-original/2022
+A/turkey/South Dakota/22-010139-001-original/2022
+A/turkey/South Dakota/22-010138-002-original/2022
+A/turkey/South Dakota/22-010138-001-original/2022
+A/turkey/South Dakota/22-010137-002-original/2022
+A/turkey/South Dakota/22-010137-001-original/2022
+A/turkey/South Dakota/22-010135-002-original/2022
+A/turkey/South Dakota/22-010135-001-original/2022
+A/turkey/Iowa/22-010132-002-original/2022
+A/turkey/Iowa/22-010132-001-original/2022
+A/turkey/Minnesota/22-010127-002-original/2022
+A/turkey/Minnesota/22-010127-001-original/2022
+A/turkey/Minnesota/22-010126-002-original/2022
+A/turkey/Minnesota/22-010126-001-original/2022
+A/turkey/Minnesota/22-010125-002-original/2022
+A/turkey/Minnesota/22-010125-001-original/2022
+A/turkey/Minnesota/22-010124-002-original/2022
+A/turkey/Minnesota/22-010124-001-original/2022
+A/turkey/Minnesota/22-010123-004-original/2022
+A/turkey/Minnesota/22-010123-001-original/2022
+A/turkey/Minnesota/22-010122-002-original/2022
+A/turkey/Minnesota/22-010122-001-original/2022
+A/turkey/Minnesota/22-009996-002-original/2022
+A/turkey/Iowa/22-010094-002-original/2022
+A/turkey/Iowa/22-010094-001-original/2022
+A/turkey/Minnesota/22-010092-003-original/2022
+A/turkey/Minnesota/22-010092-002-original/2022
+A/turkey/Minnesota/22-010085-002-original/2022
+A/turkey/Minnesota/22-010085-001-original/2022
+A/turkey/North Dakota/22-010015-002-original/2022
+A/turkey/North Dakota/22-010015-001-original/2022
+A/turkey/South Dakota/22-010013-002-original/2022
+A/turkey/South Dakota/22-010013-001-original/2022
+A/pheasant/Texas/22-010008-002-original/2022
+A/pheasant/Texas/22-010008-001-original/2022
+A/turkey/Minnesota/22-009999-002-original/2022
+A/turkey/Minnesota/22-010000-001-original/2022
+A/turkey/Minnesota/22-009999-001-original/2022
+A/turkey/Minnesota/22-009998-001-original/2022
+A/turkey/Minnesota/22-009997-002-original/2022
+A/turkey/Minnesota/22-009997-001-original/2022
+A/turkey/Minnesota/22-009996-001-original/2022
+A/turkey/Iowa/22-009986-002-original/2022
+A/turkey/Iowa/22-009986-001-original/2022
+A/chicken/Iowa/22-009985-001-original/2022
+A/pheasant/Texas/22-009984-001-original/2022
+A/turkey/North Carolina/22-009983-008-original/2022
+A/turkey/North Carolina/22-009983-007-original/2022
+A/turkey/North Carolina/22-009982-002-original/2022
+A/turkey/North Carolina/22-009982-001-original/2022
+A/turkey/North Carolina/22-009981-004-original/2022
+A/turkey/North Carolina/22-009981-001-original/2022
+A/turkey/South Dakota/22-009980-002-original/2022
+A/turkey/South Dakota/22-009980-001-original/2022
+A/chicken/Michigan/24_009582-003/2024
+A/chicken/Texas/24_009654-004/2024
+A/chicken/Texas/24_009654-001/2024
+A/chicken/Ohio/24_005334-002/2024
+A/chicken/Ohio/24_005334-001/2024
+A/chicken/Minnesota/24_005907-001/2024
+A/chicken/Maryland/24_005539-002/2024
+A/chicken/Maryland/24_005539-001/2024
+A/chicken/Kansas/24_010482-001/2024
+A/chicken/Indiana/24_005716-006/2024
+A/chicken/Indiana/24_005716-003/2024
+A/chicken/Indiana/24_005716-002/2024
+A/chicken/Michigan/24_009582-001/2024
+A/chicken/Michigan/24_009582-002/2024
+A/chicken/Michigan/24_010308-007/2024
+A/chicken/Michigan/24_010308-012/2024
+A/chicken/Minnesota/24_007263-002/2024
+A/chicken/Minnesota/24_007263-003/2024
+A/chicken/Oregon/24_007557-001/2024
+A/chicken/Texas/24_007264-001/2024
+A/chicken/Texas/24_007264-003/2024
+A/chicken/California/24-000494-001-original/2024
+A/chicken/North Dakota/23-034577-002-original/2023
+A/chicken/Arkansas/23-033113-001-original/2023
+A/chicken/Idaho/22-012045-002-original/2022
+A/chicken/Idaho/22-012045-001-original/2022
+A/chicken/Montana/22-012040-001-original/2022
+A/chicken/New York/NYCVH-168127/2023 
+A/wood duck/Georgia/W24_017/2023
+A/duck/Minnesota/24_005907-002/2024
+A/mallard/Minnesota/24_006961-018/2024
+A/wood duck/Georgia/W24-017/2023
+A/blue-winged teal/Louisiana/UGAI23-893/2023
+A/Muscovy duck/New Jersey/23-027703-003-original/2023
+A/Gadwall/South Carolina/USDA-001743-007/2022
+A/Gadwall/South Carolina/USDA-001743-008/2022
+A/Gadwall/Virginia/USDA-003923-001/2022
+A/Lesser Scaup/Florida/USDA-009057-002/2022
+A/Mallard/New Hampshire/USDA-003417-032/2022
+A/Mallard/Minnesota/USDA-009930-002/2022
+A/Lesser Scaup/Georgia/USDA-006543-001/2022
+A/Mallard/New Hampshire/USDA-003417-039/2022
+A/Mallard/Minnesota/USDA-010035-001/2022
+A/Mallard/New Hampshire/USDA-003417-043/2022
+A/Lesser Scaup/Georgia/USDA-006543-002/2022
+A/Mallard/New Hampshire/USDA-003417-047/2022
+A/Lesser Scaup/Georgia/USDA-006543-004/2022
+A/Mallard/New Hampshire/USDA-003417-048/2022
+A/Lesser Scaup/Georgia/USDA-006543-005/2022
+A/Mallard/New Hampshire/USDA-003417-053/2022
+A/Lesser Scaup/Georgia/USDA-006543-006/2022
+A/Mallard/New Hampshire/USDA-003417-054/2022
+A/Lesser Scaup/Maryland/USDA-003098-003/2022
+A/Mallard/New Jersey/USDA-005110-003/2022
+A/Lesser Scaup/Wisconsin/USDA-009407-001/2022
+A/Mallard/New Jersey/USDA-005110-004/2022
+A/Mallard/New Jersey/USDA-005110-014/2022
+A/Hooded Merganser/Wisconsin/USDA-011814-001/2022
+A/Mallard/North Carolina/USDA-003441-001/2022
+A/Hooded Merganser/Wisconsin/USDA-011029-002/2022
+A/Mallard/North Carolina/USDA-004008-002/2022
+A/Hooded Merganser/Wisconsin/USDA-011029-001/2022
+A/Mallard/North Carolina/USDA-004008-006/2022
+A/Mallard/North Carolina/USDA-004008-010/2022
+A/Mallard/North Carolina/USDA-004008-011/2022
+A/duck/Minnesota/UGAI22-3591/2022
+A/duck/North Carolina/W22-1114A/2022
+A/duck/Idaho/22-012046-001-original/2022
+A/mallard/Montana/22-012040-005-original/2022
+A/bald eagle/Virginia/24_006061-001/2023
+A/bald eagle/Washington/24_007953-001/2024
+A/eagle/Virginia/W22-1222/2022
+A/eagle/Tennessee/W23-003/2022
+A/Canada goose/New York/NYCVH-23-453/2023 
+A/Canada goose/New York/NYCVH-22-9190/2022
+A/Canada goose/New York/NYCVH-22-6038/2022 
+A/muscovy duck/Florida/W22-306/2022
+A/bald eagle/Kansas/W22-384/2022
+A/bald eagle/North Carolina/W22-729/2022
+A/bald eagle/Florida/W22-134-OP/2022
+A/bald eagle/North Carolina/W22-186/2022
+A/bald eagle/Virginia/W22-306/2022
+A/Chicken/AB/FAV-0438-02/2022
+A/Broiler chicken/BC/FAV-0228-OS/2022
+A/pigeon/Texas/24_008765-001/2024
+A/American blue-winged teal/South Carolina/AH0195150/2021
+A/turkey/Indiana/22-003707-003/2022
+A/American wigeon/South Carolina/AH0195145/2021

@@ -1,0 +1,112 @@
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anas platyrhynchos/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser caerulescens/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Anser rossii/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_West/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Branta canadensis/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_West/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Bubo virginianus/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_West/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Buteo jamaicensis/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Coragyps atratus/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Corvus brachyrhynchos/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_West/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Gallus gallus - poultry/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/HASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/NASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/NPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/NSSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/PASequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/MPSequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/PB1SequencesForBEAST.fasta
+/Users/meteyuksel/host-constraints-rec-paper-REVISION/analysis/all-beast-stuff/Haliaeetus leucocephalus/_East/SeqsForBEAST/PB2SequencesForBEAST.fasta

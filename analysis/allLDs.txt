@@ -1,0 +1,252 @@
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDEast_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_LDWest_PB1_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_NA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_HA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_NS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NS_NP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NS_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NS_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NS_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NS_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NP_MP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_NP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_MP_PA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_MP_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_MP_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_PA_PB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_PA_PB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_LDEast_PB1_PB2.txt

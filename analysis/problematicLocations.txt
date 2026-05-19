@@ -1,0 +1,52 @@
+3:"North America / Costa Rica / Provincia de Limon / Pococi, Colorado"
+100:North America / United States
+101:North America / United States
+102:North America / United States
+103:North America / United States
+104:North America / United States
+105:North America / United States
+120:North America / United States
+121:North America / United States
+685:A threat from both sides: Multiple introductions of genetically distinct H5 HPAI viruses into Canada via both East Asia-Australasia/Pacific and Atlantic flyways
+733:North America / United States
+740:North America / United States
+741:North America / United States
+742:"North America / Costa Rica / Provincia de Limon / Talamanca, Playa Cocles"
+765:North America / Canada
+770:A threat from both sides: Multiple introductions of genetically distinct H5 HPAI viruses into Canada via both East Asia-Australasia/Pacific and Atlantic flyways
+771:North America / United States
+772:North America / United States
+773:North America / United States
+774:North America / United States
+775:North America / United States
+776:North America / United States
+777:North America / United States
+778:North America / United States
+795:North America / United States
+796:North America / United States
+919:North America / United States
+920:North America / United States
+921:North America / United States
+922:North America / United States
+1583:North America / United States
+1584:North America / United States
+1585:North America / United States
+2203:North America / Mexico / Sonora
+2394:North America
+2396:North America / Panama
+2406:North America / United States
+2426:North America / United States
+2427:North America / United States
+2428:North America / United States
+2429:North America / United States
+2433:North America / United States
+2434:North America / United States
+2551:North America / Guatemala
+2552:North America / Guatemala
+2711:North America / United States
+2712:North America / United States
+2845:North America / Panama
+3172:North America / United States
+3175:North America / United States
+3176:North America / United States
+3177:North America / United States

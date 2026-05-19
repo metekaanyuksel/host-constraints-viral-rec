@@ -1,0 +1,72 @@
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anas platyrhynchos/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser caerulescens/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Anser rossii/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Bubo virginianus/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Buteo jamaicensis/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Coragyps atratus/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_East/_MAF_EastSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Gallus gallus - poultry/_West/_MAF_WestSegPB2.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegHA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegNA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegNP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegNS.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegPA.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegMP.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegPB1.txt
+/Users/meteyuksel/host-constraints-rec-paper/analysis/Haliaeetus leucocephalus/_East/_MAF_EastSegPB2.txt

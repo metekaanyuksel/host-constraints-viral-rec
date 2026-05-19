@@ -1,0 +1,11 @@
+**/*.fasta
+**/.Rhistory
+**/.DS_Store
+
+data/_gisaid_epiflu_isolates.xls
+beast-log-files/*.zip
+beast-network-files/subset_*.trees
+
+XMLs/
+
+!.gitignore

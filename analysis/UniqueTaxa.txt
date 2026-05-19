@@ -1,0 +1,180 @@
+A threat
+African goose
+Amazon parrot
+American Black Duck
+American blue-winged teal
+American Buff goose
+American Crow
+American Green-winged Teal
+American Pelican
+American raven
+American White Pelican
+American Wigeon
+American_Crow
+american_white_pelican
+American_Wigeon
+avian
+Backyard bird
+Baikal Teal
+Bald Eagle
+Bald_Eagle
+barn owl
+Barn_Owl
+Barred Owl
+Barred_Owl
+Barrow_s_Goldeneye
+Black Swift
+Black Vulture
+Black-Billed Magpie
+black-legged kittiwake
+blackbird
+Black_Vulture
+Blue Winged teal
+Blue-winged Teal
+Broiler Chicken
+Brown Pelican
+cackling goose
+Cackling_Goose
+Canada Goose
+Canada_Goose
+cape teal
+Cascade duck
+Caspian tern
+Catalina macaw
+Chicken
+Chinese ringneck pheasant
+common eider
+common eiders
+Common Goldeneye
+common grackle
+Common Loon
+Common Raven
+common tern
+Cooper's Hawk
+Cooper's s hawk
+Cooper'ss hawk
+coopers_hawk
+Cooper_s_Hawk
+Cormorant
+crested jay
+crow
+domestic duck
+domestic goose
+double-crested cormorant
+Duck
+Dunlin
+Eagle
+eared grebe
+Egyptian goose
+Embden goose
+emu
+falcon
+Fancy chicken
+Fish Crow
+Franklin's Gull
+Gadwall
+gadwall duck
+glaucous gull
+glaucous-winged_gull
+Glaucous_Winged_Gull
+goose
+grackle
+Graylag Goose
+great black-backed gull
+Great Blue Heron
+Great Horned Owl
+great-tailed grackle
+Greater White-fronted Goose
+Great_Blue_Heron
+Great_Horned_Owl
+green winged teal
+Green-winged Teal
+green-winged_teal
+Green_Winged_Teal
+guinea fowl
+Guineafowl
+Gull
+gyrfalcon
+Hawk
+Heron
+Herring Gull
+Hooded Merganser
+Indian Runner duck
+king vulture
+Lady Amherst's pheasant
+layer_chicken
+Lesser Scaup
+lesser snow goose
+Lesser Snow Goose Blue
+Lesser Snow Goose White
+Lesser_Snow_Goose
+Long_Eared_Owl
+Magpie
+Mallard
+mallard duck
+manx shearwater
+Merganser
+Mergus
+Muscovy Duck
+Mute Swan
+neotropic cormorant
+northern gannet
+Northern Pintail
+Northern Shoveler
+northern_shoveler
+northwestern_crow
+osprey
+Owl
+Parrot
+peacock
+peafowl
+Pekin duck
+Pelican
+Peregrine Falcon
+Peregrine_Falcon
+Pheasant
+pigeon
+pintail
+Poultry
+quail
+Red tailed hawk
+red-breasted_merganser
+Red-shouldered Hawk
+Red-tailed Hawk
+Redhead
+redhead duck
+Red_Tailed_Hawk
+rhea
+Ring-billed Gull
+Ring-necked Duck
+Ring-necked Pheasant
+Ross's Goose
+rough-legged_hawk
+Royal Tern
+RT-Hawk
+Ruddy turnstone
+Sanderling
+Sandhill Crane
+Sebastopol goose
+Sharp-shinned Hawk
+silkie chicken
+silver pheasant
+Snow Goose
+snowy egret
+Snowy Owl
+Snow_Goose
+Swainson's hawk
+Swan
+Trumpeter Swan
+Trumpeter_Swan
+Tundra Swan
+Turkey
+Turkey Vulture
+Vulture
+waterfowl
+western gull
+western sandpiper
+Western screech owl
+Wild turkey
+Wood Duck
+Wood_Duck
