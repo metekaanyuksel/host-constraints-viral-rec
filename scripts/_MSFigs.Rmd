@@ -193,6 +193,7 @@ Dat |>
   ) -> Fig4
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig4.pdf", width = 7, height = 4)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig4.png", width = 7, height = 4)
 ```
 
 Plot values of LD stats for each segment pair.
@@ -266,6 +267,8 @@ final_plot <- plot_grid(
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS6.pdf", 
        final_plot, width = 7, height = 5)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS6.png", 
+       final_plot, width = 7, height = 5)
 ```
 
 Analyze reassortment network analyses.
@@ -300,8 +303,8 @@ p_lhs <-
   geom_point(size = 3) +
   stat_smooth(method = "lm", color = "black") +
   labs(
-    x = "body size (g)",
-    y = "posterior mean reassortment rate",
+    x = "host body size (g)",
+    y = "pairwise reassortment rate (posterior mean)",
     color = "host species"
   ) +
   scale_color_manual(values = host_colors) +
@@ -591,6 +594,55 @@ Fig5_annotated <- ggdraw(Fig5) +
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig5.pdf", 
        Fig5_annotated, width = 6, height = 6)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig5.png", 
+       Fig5_annotated, width = 6, height = 6)
+
+### time-calibrated networks
+
+networks_to_viz <-
+  # filtered_data |> 
+  dataaaa |>
+  distinct(host, flyway, seg_pair) |> 
+  select(host, flyway, seg_pair)
+
+time_cal_networks <- function(j){
+  host <- as.character(networks_to_viz[j,"host"])
+  flyway <- as.character(networks_to_viz[j,"flyway"])
+  seg_pair <- as.character(networks_to_viz[j,"seg_pair"])
+  
+  network_to_plot_dated <-
+    plotz$network[plotz$host == host & plotz$flyway == flyway & plotz$segment_pair == seg_pair]
+  
+  seg_pair <- plotz$segment_pair_plus[plotz$segment_pair == seg_pair][1]
+  
+  units <- 365
+  dates <- as.Date(sub(".*\\|", "",  network_to_plot_dated[[1]]$tip.label))
+  most_recent_sampling_date <- max(dates, na.rm = TRUE)
+  
+  plot(network_to_plot_dated[[1]], show.tip.label = F)
+  lp <- get("last_plot.phylo", envir = .PlotPhyloEnv)
+  xmax <- max(lp$xx[1:Ntip(network_to_plot_dated[[1]])])
+  
+  at  <- pretty(c(most_recent_sampling_date - (xmax-min(lp$xx))*units, 
+                  most_recent_sampling_date), n = 10)
+  
+  axis(1, at = xmax - as.numeric(most_recent_sampling_date - at) / units, 
+       labels = format(as.Date(at, origin = "1970-01-01"), "%Y"), 
+       cex.axis = 1)
+  title(main = bquote(atop(italic(.(host)), .(paste(flyway, seg_pair, sep = ", ")))), cex.main = 0.9)
+}
+
+graphics.off()
+
+pdf(file.path("~/host-constraints-rec-paper-REVISION/figures", "FigS7.pdf"), 
+    idth = 11, height = 16)
+
+for (h in unique(networks_to_viz$host)) {
+  par(mfrow = c(7, 4), mar = c(3, 1, 3, 1))
+  for (j in which(networks_to_viz$host == h)) time_cal_networks(j)
+}
+
+dev.off()
 ```
 
 ### Model
@@ -823,6 +875,8 @@ rbind(DAT, APPROX) |>
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS2.pdf", QLE_vs_I, 
        width = 7, height = 3)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS2.png", QLE_vs_I, 
+       width = 7, height = 3)
 
 rbind(DAT,APPROX) |>
   dplyr::mutate(sigma = factor(sigma, levels = rev(sort(unique(sigma))))) |>
@@ -885,6 +939,7 @@ rbind(DAT,APPROX) |>
 QLE_vs_sims / QLE_infections -> p
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig3.pdf", p, width = 7, height = 4)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/Fig3.png", p, width = 7, height = 4)
 ```
 
 ```{r}
@@ -955,6 +1010,8 @@ rbind(DAT, APPROX) |>
   ) -> heatmap_turnover_sigma
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1a.pdf", 
+       heatmap_turnover_sigma, width = 5, height = 4)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1a.png", 
        heatmap_turnover_sigma, width = 5, height = 4)
 ```
 
@@ -1028,6 +1085,8 @@ rbind(DAT, APPROX) |>
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1b.pdf", 
        heatmap_Gamma_Delta, width = 5, height = 4)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS1b.png", 
+       heatmap_Gamma_Delta, width = 5, height = 4)
 
 ###
 
@@ -1091,7 +1150,11 @@ rbind(DAT, APPROX) |>
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3a.pdf", 
        QLE_vs_sims_Gamma, width = 7, height = 3)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3a.png", 
+       QLE_vs_sims_Gamma, width = 7, height = 3)
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3b.pdf", 
+       QLE_vs_sims_Delta, width = 7, height = 3)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS3b.png", 
        QLE_vs_sims_Delta, width = 7, height = 3)
 ```
 
@@ -1219,6 +1282,7 @@ do.call(rbind, regression_output)[sims_keep,] |>
   labs(x = "p-value of regression", y = "effect of log lifespan on log absolute LD") -> p
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS4.pdf", p, width = 7, height = 5)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS4.png", p, width = 7, height = 5)
 
 do.call(rbind, data_ALL) |> 
   mutate(I = IG00+IG10+IG01+IG11, 
@@ -1238,4 +1302,5 @@ do.call(rbind, data_ALL) |>
   scale_y_log10() + labs(y = "|D| at equilibrium", x = "lifespan") -> q
 
 ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS5.pdf", q,  width = 7, height = 5)
+ggsave("~/host-constraints-rec-paper-REVISION/figures/FigS5.png", q,  width = 7, height = 5)
 ```
